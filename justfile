@@ -20,3 +20,7 @@ server:
 # Remove local generated caches
 clean:
     rm -rf resources .cache
+
+# Generate A4 article PDFs via the isolated pdf/ Pandoc + Typst pipeline
+pdfs:
+    python3 pdf/build.py

@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Norwegia · Maxwell Jensen</title>
-    <link>https://maxwelljensen.eu/tags/norwegia/</link>
+    <link>http://localhost:1313/tags/norwegia/</link>
     <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
     <generator>Hugo</generator>
     <language>pl-PL</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</lastBuildDate>
-    <atom:link href="https://maxwelljensen.eu/tags/norwegia/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/tags/norwegia/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Norwegia kontra UE: strzał we własną stopę?</title>
-      <link>https://maxwelljensen.eu/posts/norway_vs_eu/</link>
+      <link>http://localhost:1313/posts/norway_vs_eu/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/posts/norway_vs_eu/</guid>
+      <guid>http://localhost:1313/posts/norway_vs_eu/</guid>
       <description>Czy pozostanie Norwegii poza UE ostatecznie kłóci się z jej własnym celem – »niezależnością« i »wolnością«? Moim zdaniem tak. Oto dlaczego.</description>
     </item>
   </channel>

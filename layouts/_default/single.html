@@ -1,5 +1,11 @@
 {{ define "main" }}
 {{- $hasToc := strings.Contains .TableOfContents "<a " -}}
+{{- $pdfURL := "" -}}
+{{- with .File -}}
+  {{- $pdfPath := printf "pdf/%s/%s.pdf" site.Language.Lang .ContentBaseName -}}
+  {{- with resources.Get $pdfPath }}{{ $pdfURL = .RelPermalink }}{{ end -}}
+{{- end -}}
+{{- $hasRail := or $hasToc (ne $pdfURL "") -}}
 {{- $backLabel := i18n "back_to_posts" -}}
 <main id="main" class="shell page article-page">
   <article class="article">
@@ -34,14 +40,26 @@
       </figure>
       {{- end -}}{{- end }}
     </header>
-    <div class="article-grid{{ if not $hasToc }} article-grid--solo{{ end }}">
-      {{- if $hasToc }}
-      <aside class="article-toc" aria-label="{{ i18n "table_of_contents" }}">
-        <details class="toc" open>
-          <summary>{{ i18n "table_of_contents" }}</summary>
-          <div class="toc-body">{{ .TableOfContents }}</div>
-        </details>
-      </aside>
+    <div class="article-grid{{ if not $hasRail }} article-grid--solo{{ end }}">
+      {{- if $hasRail }}
+      <div class="article-rail">
+        {{- with $pdfURL }}
+        <div class="article-pdf">
+          <a class="button btn-secondary" href="{{ . }}" target="_blank" rel="noopener">
+            {{ partial "icon.html" (dict "name" "file-text" "class" "icon icon-sm") }}
+            <span>{{ i18n "open_pdf" }}</span>
+          </a>
+        </div>
+        {{- end }}
+        {{- if $hasToc }}
+        <aside class="article-toc" aria-label="{{ i18n "table_of_contents" }}">
+          <details class="toc" open>
+            <summary>{{ i18n "table_of_contents" }}</summary>
+            <div class="toc-body">{{ .TableOfContents }}</div>
+          </details>
+        </aside>
+        {{- end }}
+      </div>
       {{- end }}
       <div class="article-body prose">{{ .Content }}</div>
     </div>

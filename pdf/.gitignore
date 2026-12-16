@@ -1,0 +1,4 @@
+.pdf-stage-*/
+.pdf-work-*/
+.dbg/
+__pycache__/

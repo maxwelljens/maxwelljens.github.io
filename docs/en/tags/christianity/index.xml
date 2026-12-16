@@ -2,32 +2,32 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Christianity · Maxwell Jensen</title>
-    <link>https://maxwelljensen.eu/en/tags/christianity/</link>
+    <link>http://localhost:1313/en/tags/christianity/</link>
     <description>Maxwell Jensen&#39;s personal site — writing on technology, culture, and faith.</description>
     <generator>Hugo</generator>
     <language>en-GB</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</lastBuildDate>
-    <atom:link href="https://maxwelljensen.eu/en/tags/christianity/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/en/tags/christianity/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Atlas Turns</title>
-      <link>https://maxwelljensen.eu/en/posts/atlas_turns/</link>
+      <link>http://localhost:1313/en/posts/atlas_turns/</link>
       <pubDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/atlas_turns/</guid>
+      <guid>http://localhost:1313/en/posts/atlas_turns/</guid>
       <description>A short story detailing the dramatic encounter between Pontius Pilatus and Jesus Christ.</description>
     </item>
     <item>
       <title>&#34;I Died Yesterday&#34;</title>
-      <link>https://maxwelljensen.eu/en/posts/i_died_yesterday/</link>
+      <link>http://localhost:1313/en/posts/i_died_yesterday/</link>
       <pubDate>Sun, 05 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/i_died_yesterday/</guid>
+      <guid>http://localhost:1313/en/posts/i_died_yesterday/</guid>
       <description>A short story detailing the relationship between an Eastern Orthodox layman and his priest, culminating in something beyond this world.</description>
     </item>
     <item>
       <title>Age of Weimarica</title>
-      <link>https://maxwelljensen.eu/en/posts/age_of_weimarica/</link>
+      <link>http://localhost:1313/en/posts/age_of_weimarica/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/age_of_weimarica/</guid>
+      <guid>http://localhost:1313/en/posts/age_of_weimarica/</guid>
       <description>With the assassination of Charlie Kirk, I sensed the start of a great evil to come.</description>
     </item>
   </channel>
