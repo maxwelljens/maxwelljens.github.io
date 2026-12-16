@@ -1,0 +1,12 @@
+@import "tailwindcss" source(none);
+@import "./vendor/fonts.css";
+@import "./vendor/oat.css";
+@import "./theme.css";
+@import "./base.css";
+@import "./components.css";
+@import "./prose.css";
+@import "./shortcodes.css";
+
+@source "../../layouts/**/*.html";
+@source "../../layouts/**/*.xml";
+@source "../js/**/*.js";

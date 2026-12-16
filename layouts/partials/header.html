@@ -1,0 +1,38 @@
+{{- $current := .RelPermalink -}}
+<header class="site-header">
+  <div class="shell header-inner">
+    {{- partial "brand.html" . }}
+    <nav class="main-nav hidden lg:flex" aria-label="{{ i18n "primary_navigation" }}">
+      {{- range site.Menus.main }}
+        {{- $active := false -}}
+        {{- if eq .Identifier "home" -}}
+          {{- $active = $.IsHome -}}
+        {{- else if hasPrefix $current .URL -}}
+          {{- $active = true -}}
+        {{- end -}}
+        <a class="nav-link{{ if $active }} is-active{{ end }}" href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{- end }}
+    </nav>
+    <div class="header-actions">
+      {{- partial "language-switch.html" . }}
+      {{- partial "theme-toggle.html" . }}
+      <details class="mobile-nav lg:hidden">
+        <summary aria-label="{{ i18n "menu" }}" title="{{ i18n "menu" }}">
+          <span class="nav-icon-open">{{ partial "icon.html" (dict "name" "menu" "class" "icon") }}</span>
+          <span class="nav-icon-close">{{ partial "icon.html" (dict "name" "x" "class" "icon") }}</span>
+        </summary>
+        <nav class="mobile-panel" aria-label="{{ i18n "primary_navigation" }}">
+          {{- range site.Menus.main }}
+            {{- $active := false -}}
+            {{- if eq .Identifier "home" -}}
+              {{- $active = $.IsHome -}}
+            {{- else if hasPrefix $current .URL -}}
+              {{- $active = true -}}
+            {{- end -}}
+            <a class="mobile-link{{ if $active }} is-active{{ end }}" href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
+          {{- end }}
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>

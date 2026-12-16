@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="{{ site.Language.Locale }}">
+<head>
+  {{- partial "head.html" . }}
+</head>
+<body id="top" data-copy-label="{{ i18n "copy_code" }}" data-copied-label="{{ i18n "copied" }}">
+  <a class="skip-link" href="#main">{{ i18n "skip_to_content" }}</a>
+  <div class="bg-element" aria-hidden="true"></div>
+  {{- partial "header.html" . }}
+  {{- block "main" . }}{{ end }}
+  {{- partial "footer.html" . }}
+  {{- $script := resources.Get "js/site.js" | minify | fingerprint }}
+  <script src="{{ $script.RelPermalink }}" integrity="{{ $script.Data.Integrity }}" defer></script>
+  {{- if eq .Layout "search" }}
+  {{- $search := resources.Get "js/search.js" | minify | fingerprint }}
+  <script src="{{ $search.RelPermalink }}" integrity="{{ $search.Data.Integrity }}" defer></script>
+  {{- end }}
+</body>
+</html>

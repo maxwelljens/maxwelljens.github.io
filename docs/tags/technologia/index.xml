@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Technologia · Maxwell Jensen</title>
+    <link>http://localhost:1313/tags/technologia/</link>
+    <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
+    <generator>Hugo</generator>
+    <language>pl-PL</language>
+    <copyright>Maxwell Jensen</copyright>
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 &#43;0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/technologia/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Czy kod powinien podlegać prawu autorskiemu?</title>
+      <link>http://localhost:1313/posts/should_code_be_copyrighted/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/posts/should_code_be_copyrighted/</guid>
+      <description>Rozważania nad tym, czy prawo autorskie, stworzone z myślą o dziełach twórczych, powinno mieć zastosowanie do czegoś tak funkcjonalnego i matematycznego jak kod źródłowy.</description>
+    </item>
+  </channel>
+</rss>

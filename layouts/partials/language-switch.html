@@ -1,0 +1,16 @@
+{{- $currentLang := site.Language.Lang -}}
+{{- $targetLang := cond (eq $currentLang "pl") "en" "pl" -}}
+{{- $targetURL := cond (eq $currentLang "pl") "/en/" "/" -}}
+{{- if .IsTranslated -}}
+  {{- range .Translations -}}
+    {{- if eq .Lang $targetLang -}}
+      {{- $targetURL = .RelPermalink -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- $flag := cond (eq $targetLang "en") "🇬🇧" "🇵🇱" -}}
+{{- $code := upper $targetLang -}}
+<a class="lang-switch" href="{{ $targetURL }}" hreflang="{{ $targetLang }}" lang="{{ $targetLang }}" aria-label="{{ i18n "switch_language" }}">
+  <span class="lang-flag" aria-hidden="true">{{ $flag }}</span>
+  <span class="lang-code">{{ $code }}</span>
+</a>

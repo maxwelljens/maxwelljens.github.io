@@ -1,145 +1,82 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
-<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Tags on Maxwell Jensen&#39;s Personal Website</title>
-    <link>https://maxwelljensen.eu/tags/</link>
-    <description>Recent content in Tags on Maxwell Jensen&#39;s Personal Website</description>
-    <generator>Hugo -- 0.162.1</generator>
-    <language>en</language>
+    <title>Tags · Maxwell Jensen</title>
+    <link>http://localhost:1313/tags/</link>
+    <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
+    <generator>Hugo</generator>
+    <language>pl-PL</language>
     <copyright>Maxwell Jensen</copyright>
-    <lastBuildDate>Wed, 15 Jul 2026 09:20:00 +0200</lastBuildDate>
-    <atom:link href="https://maxwelljensen.eu/tags/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 &#43;0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>Culture</title>
-      <link>https://maxwelljensen.eu/tags/culture/</link>
-      <pubDate>Wed, 15 Jul 2026 09:20:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/culture/</guid>
+      <title>Technologia</title>
+      <link>http://localhost:1313/tags/technologia/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/technologia/</guid>
       <description></description>
     </item>
     <item>
-      <title>Poland</title>
-      <link>https://maxwelljensen.eu/tags/poland/</link>
-      <pubDate>Wed, 15 Jul 2026 09:20:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/poland/</guid>
+      <title>Polityka</title>
+      <link>http://localhost:1313/tags/polityka/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/polityka/</guid>
       <description></description>
     </item>
     <item>
-      <title>Politics</title>
-      <link>https://maxwelljensen.eu/tags/politics/</link>
-      <pubDate>Wed, 15 Jul 2026 09:20:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/politics/</guid>
+      <title>Oprogramowanie</title>
+      <link>http://localhost:1313/tags/oprogramowanie/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/oprogramowanie/</guid>
       <description></description>
     </item>
     <item>
-      <title>Ukraine</title>
-      <link>https://maxwelljensen.eu/tags/ukraine/</link>
-      <pubDate>Wed, 15 Jul 2026 09:20:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/ukraine/</guid>
+      <title>Twórczość</title>
+      <link>http://localhost:1313/tags/tw%C3%B3rczo%C5%9B%C4%87/</link>
+      <pubDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/tw%C3%B3rczo%C5%9B%C4%87/</guid>
       <description></description>
     </item>
     <item>
-      <title>Economics</title>
-      <link>https://maxwelljensen.eu/tags/economics/</link>
-      <pubDate>Wed, 24 Jun 2026 10:55:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/economics/</guid>
+      <title>Chrześcijaństwo</title>
+      <link>http://localhost:1313/tags/chrze%C5%9Bcija%C5%84stwo/</link>
+      <pubDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/chrze%C5%9Bcija%C5%84stwo/</guid>
       <description></description>
     </item>
     <item>
-      <title>Gaming</title>
-      <link>https://maxwelljensen.eu/tags/gaming/</link>
-      <pubDate>Wed, 24 Jun 2026 10:55:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/gaming/</guid>
+      <title>Kultura</title>
+      <link>http://localhost:1313/tags/kultura/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/kultura/</guid>
       <description></description>
     </item>
     <item>
-      <title>Technology</title>
-      <link>https://maxwelljensen.eu/tags/technology/</link>
-      <pubDate>Wed, 24 Jun 2026 10:55:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/technology/</guid>
+      <title>Unia Europejska</title>
+      <link>http://localhost:1313/tags/unia-europejska/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/unia-europejska/</guid>
       <description></description>
     </item>
     <item>
-      <title>Doom</title>
-      <link>https://maxwelljensen.eu/tags/doom/</link>
-      <pubDate>Wed, 24 Jun 2026 10:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/doom/</guid>
+      <title>Norwegia</title>
+      <link>http://localhost:1313/tags/norwegia/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/norwegia/</guid>
       <description></description>
     </item>
     <item>
-      <title>AI</title>
-      <link>https://maxwelljensen.eu/tags/ai/</link>
-      <pubDate>Fri, 15 May 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/ai/</guid>
+      <title>Ekonomia</title>
+      <link>http://localhost:1313/tags/ekonomia/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/tags/ekonomia/</guid>
       <description></description>
     </item>
     <item>
-      <title>Software</title>
-      <link>https://maxwelljensen.eu/tags/software/</link>
-      <pubDate>Thu, 14 May 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/software/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Guide</title>
-      <link>https://maxwelljensen.eu/tags/guide/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/guide/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Internet</title>
-      <link>https://maxwelljensen.eu/tags/internet/</link>
-      <pubDate>Mon, 11 May 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/internet/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Programming</title>
-      <link>https://maxwelljensen.eu/tags/programming/</link>
-      <pubDate>Sat, 02 May 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/programming/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Christianity</title>
-      <link>https://maxwelljensen.eu/tags/christianity/</link>
-      <pubDate>Fri, 24 Apr 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/christianity/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Creative</title>
-      <link>https://maxwelljensen.eu/tags/creative/</link>
-      <pubDate>Fri, 24 Apr 2026 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/creative/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Gamedev</title>
-      <link>https://maxwelljensen.eu/tags/gamedev/</link>
-      <pubDate>Mon, 23 Mar 2026 00:00:00 +0100</pubDate>
-      <guid>https://maxwelljensen.eu/tags/gamedev/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Godot</title>
-      <link>https://maxwelljensen.eu/tags/godot/</link>
-      <pubDate>Mon, 23 Mar 2026 00:00:00 +0100</pubDate>
-      <guid>https://maxwelljensen.eu/tags/godot/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>European Union</title>
-      <link>https://maxwelljensen.eu/tags/european-union/</link>
-      <pubDate>Mon, 28 Jul 2025 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/european-union/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Norway</title>
-      <link>https://maxwelljensen.eu/tags/norway/</link>
-      <pubDate>Mon, 28 Jul 2025 00:00:00 +0200</pubDate>
-      <guid>https://maxwelljensen.eu/tags/norway/</guid>
+      <title>Poradnik</title>
+      <link>http://localhost:1313/tags/poradnik/</link>
+      <pubDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</pubDate>
+      <guid>http://localhost:1313/tags/poradnik/</guid>
       <description></description>
     </item>
   </channel>

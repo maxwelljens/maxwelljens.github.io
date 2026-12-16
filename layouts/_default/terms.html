@@ -1,0 +1,14 @@
+{{ define "main" }}
+{{- $tagsPage := site.GetPage "/tags" -}}
+<main id="main" class="shell page tags-page">
+  <header class="page-header">
+    <h1 class="page-title">{{ i18n "tags" }}</h1>
+    <p class="page-lead">{{ i18n "tags_intro" }}</p>
+  </header>
+  <ul class="tag-grid">
+    {{- range .Pages.ByTitle }}
+    <li>{{ partial "tag-card.html" . }}</li>
+    {{- end }}
+  </ul>
+</main>
+{{ end }}

@@ -1,0 +1,14 @@
+{{- $page := .page -}}
+{{- $description := .description -}}
+{{- $image := .image -}}
+{{- if $page.IsHome -}}
+  {{- $sameAs := slice -}}
+  {{- range site.Params.socials -}}{{- $sameAs = $sameAs | append .url -}}{{- end -}}
+  {{- $schema := dict "@context" "https://schema.org" "@type" "Person" "name" "Maxwell Jensen" "url" site.Home.Permalink "image" $image "description" $description "sameAs" $sameAs -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{- else if and $page.IsPage (eq $page.Section "posts") -}}
+  {{- $keywords := slice -}}
+  {{- range $page.GetTerms "tags" -}}{{- $keywords = $keywords | append .LinkTitle -}}{{- end -}}
+  {{- $schema := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" $page.Title "description" $description "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00") "inLanguage" site.Language.Locale "url" $page.Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink) "author" (dict "@type" "Person" "name" "Maxwell Jensen" "url" site.Home.Permalink) "image" $image "keywords" (delimit $keywords ", ") -}}
+<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
+{{- end -}}

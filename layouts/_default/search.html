@@ -1,0 +1,29 @@
+{{ define "main" }}
+<main id="main" class="shell page search-page" data-search data-index="{{ "index.json" | relLangURL }}">
+  <header class="page-header">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{- with .Params.lead }}
+    <p class="page-lead">{{ . }}</p>
+    {{- end }}
+  </header>
+  <form class="search-form" role="search" data-search-form>
+    <label class="sr-only" for="search-input">{{ i18n "search_label" }}</label>
+    <span class="search-field-icon" aria-hidden="true">{{ partial "icon.html" (dict "name" "search" "class" "icon") }}</span>
+    <input id="search-input" class="search-input" name="q" type="search" placeholder="{{ i18n "search_placeholder" }}" autocomplete="off" autocapitalize="off" spellcheck="false">
+  </form>
+  <h2 class="sr-only">{{ i18n "search_results_label" }}</h2>
+  <p class="search-hint" id="search-hint">{{ i18n "search_hint" }}</p>
+  <p class="search-status" data-search-status aria-live="polite"></p>
+  <ol class="search-results" data-search-results aria-describedby="search-hint"></ol>
+  <div class="search-meta" data-search-meta
+    data-loading="{{ i18n "search_loading" }}"
+    data-error="{{ i18n "search_error" }}"
+    data-empty="{{ i18n "search_empty" }}"
+    data-result-one="{{ i18n "result_one" }}"
+    data-result-many="{{ i18n "result_many" }}">
+  </div>
+  <noscript>
+    <p class="search-noscript">{{ i18n "search_noscript" }}</p>
+  </noscript>
+</main>
+{{ end }}

@@ -1,20 +1,62 @@
-baseURL: https://maxwelljensen.eu/
-title: Maxwell Jensen's Personal Website
-theme: [PaperMod]
-timezone: Europe/Warsaw
-copyright: "© Maxwell Jensen"
-module:
-  imports:
-    - path: github.com/martignoni/hugo-notice
+baseURL: "https://maxwelljensen.eu/"
+title: "Maxwell Jensen"
+copyright: "Maxwell Jensen"
+timezone: "Europe/Warsaw"
 
-enableInlineShortcodes: true
+publishDir: "docs"
+build:
+  cleanDestinationDir:
+    enable: true
+
+module:
+  mounts:
+    - source: archetypes
+      target: archetypes
+    - source: assets
+      target: assets
+    - source: content
+      target: content
+    - source: data
+      target: data
+    - source: i18n
+      target: i18n
+    - source: layouts
+      target: layouts
+    - source: static
+      target: static
+    - source: static
+      target: assets
+
 enableRobotsTXT: true
+defaultContentLanguage: "pl"
+defaultContentLanguageInSubdir: false
 buildDrafts: false
 buildFuture: false
 buildExpired: false
-enableEmoji: true
-pygmentsUseClasses: true
-mainsections: ["posts", "curios", "testimonial"]
+summaryLength: 40
+
+pagination:
+  pagerSize: 8
+
+taxonomies:
+  tag: tags
+
+outputs:
+  home:
+    - HTML
+    - RSS
+    - JSON
+  section:
+    - HTML
+    - RSS
+  taxonomy:
+    - HTML
+    - RSS
+  term:
+    - HTML
+    - RSS
+  page:
+    - HTML
 
 minify:
   disableXML: true
@@ -24,423 +66,77 @@ markup:
     renderer:
       unsafe: true
   highlight:
+    codeFences: true
+    guessSyntax: false
     noClasses: false
-
-outputs:
-  home:
-    - HTML
-    - RSS
-    - JSON
-
-defaultContentLanguage: en
-languages:
-  en:
-    label: "English"
-    weight: 1
-    taxonomies:
-      category: categories
-      tag: tags
-      series: series
-    menu:
-      main:
-        - name: Posts
-          url: /posts
-          weight: 5
-        - name: Curios
-          url: /curios
-          weight: 10
-        - name: Search
-          url: search/
-          weight: 15
-        - name: Tags
-          url: tags/
-          weight: 20
-    params:
-      profileMode:
-        enabled: true
-        title: Maxwell Jensen
-        imageUrl: "/me.jpg"
-        imageTitle: Portrait
-        buttons:
-          - name: Posts
-            url: posts
-          - name: Tags
-            url: tags
-        secondImageUrl: "st_tsar_nicholas_ii_icon.jpg"
-        secondImageTitle: "Orthodox icon of St. Tsar Nicholas II of the Romanov Dynasty"
-        secondImageWidth: 350
-        secondText: "**St. Tsar Nicholas II Romanov**<br>My patron saint."
-      workExperience:
-        - company: "P.P.H. HAMOT"
-          jobTitle: "Sales Manager"
-          startDate: "2025-07-01"
-          endDate: "2026-02-01"
-          description: "Managing the sale of petrochemicals to and from abroad.
-          Negotiating terms with Asian suppliers, and reviewing product
-          availability and customer availability in Poland."
-          url: ""
-          logo: "/images/hamot-logo.png"
-        - company: "Noroff"
-          jobTitle: "Network & IT Security Teacher"
-          startDate: "2023-01-01"
-          endDate: "2025-05-01"
-          description: "Vocational school teacher at Noroff VOC. Course lead
-          for Linux and introductory course. Created a new Linux course, as it
-          required modernisation and a better pedagogic experience for the
-          students."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - company: "UPS"
-          jobTitle: "Warehouse Assistant"
-          startDate: "2018-12-01"
-          endDate: "2019-01-01"
-          description: "Processing and archiving of shipment bills, correction
-          of shipment errors, help on the conveyor belt, and general assistance
-          at the office."
-          url: "https://www.ups.com"
-          logo: "/images/ups-logo.png"
-      education:
-        - institution: "Noroff"
-          field: "Network & IT Security"
-          startDate: "2024-01-01"
-          endDate: "2025-01-01"
-          degree: "Higher Professional Degree"
-          grade: "B"
-          description: "IT education focused on the practice and theory of
-          securing information systems; programming, ethical hacking, and
-          digital forensics."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - institution: "Noroff"
-          field: "Network & Systems Administration"
-          startDate: "2021-01-01"
-          endDate: "2022-01-01"
-          degree: "Professional Degree"
-          grade: "B"
-          description: "Practical IT education in administration of networks
-          and systems. Studies centred around Microsoft- and UNIX-based
-          technologies, alongside network and server infrastructure, with focus
-          on IT security."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - institution: "Noroff High School"
-          field: "Media & Communications"
-          startDate: "2012-01-01"
-          endDate: "2015-01-01"
-          degree: "High School Diploma"
-          grade: "5.0"
-          description: "Specialisation projects: social media, graphic design"
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-      hobbies:
-        - title: "Game Developer"
-          icon: "fa-solid fa-gamepad"
-          tagline: "Creating immersive experiences and digital worlds"
-          heading: "Bringing joy to everyone"
-          description: "As a hobbyist game developer, I create games using
-          Godot Engine. My focus is on building unique gameplay mechanics and
-          delivering memorable experiences. I believe games have the power to
-          tell stories and evoke emotions in ways no other medium can."
-          images:
-            - "/images/hobby_1.png"
-            - "/images/hobby_5.png"
-            - "/images/hobby_4.png"
-        - title: "Free Software"
-          icon: "fa-solid fa-code"
-          tagline: "Empowering the community with open contributions"
-          heading: "Liberty or death"
-          description: "As a free software enthusiast, I am fueled by the
-          collaborative spirit and the boundless opportunities it offers.
-          I believe that all software should be free for everyone to modify,
-          distribute, and run."
-          link:
-            text: "See Projects"
-            url: "https://codeberg.org/maxwelljensen"
-          images:
-            - "/images/hobby_2.png"
-            - "/images/hobby_3.png"
-        - title: "Writing"
-          icon: "fa-solid fa-pen-nib"
-          tagline: "Exploring ideas through the written word"
-          heading: "Waking emotions"
-          description: "As a writer, I explore ideas and share perspectives
-          through essays, articles, and short stories. Whether discussing
-          technology, culture, or faith, I hope to spark thoughtful
-          conversations and provide valuable insights to readers."
-          link:
-            text: "My Prose"
-            url: "/posts"
-      software:
-        - name: "bibel"
-          description: "A MOTD for Scripture. Shows today's Gospel reading when you open your terminal."
-          extended_description: "bibel isn't another all-purpose Bible app. It's a small CLI/TUI utility with one main job: showing today's reading from the Gospels when you open your terminal. Think of it as a MOTD for Scripture: just 12 verses a day, based on the calendar, without menus, search, or bloat. Most of its behaviour can be customised via a configuration file, including reading from the entire New Testament, Old Testament, or the full Bible."
-          url: "https://codeberg.org/maxwelljensen/bibel"
-          topics:
-            - go
-            - cli
-            - tui
-        - name: "gibman"
-          description: "A DOOM WAD manager for nerds"
-          extended_description: "gibman is a simple command-line utility whose sole purpose is to run presets for your favourite DOOM engine. It's built around a single YAML file where you declare your engines (GZDoom, Woof!, Eternity Engine, etc.), your IWADs and WADs, and presets that tie them together. When you invoke a preset, gibman assembles the full command and executes it in your shell. Platform-agnostic — works on Windows, Linux, and macOS."
-          url: "https://github.com/maxwelljens/gibman"
-          topics:
-            - nim
-            - cli
-            - doom
-        - name: "llm_aggregator"
-          description: "A CLI tool to aggregate RSS feeds and summarise them with LLMs"
-          extended_description: "llm_aggregator fetches articles from multiple RSS, Atom, and JSON feeds, filters and processes the content, and sends it to any OpenAI-compatible LLM to produce a concise summary — so you don't have to read dozens or hundreds of posts yourself. It features an interactive TUI with a progress bar, concurrent feed fetching with rate limiting, keyword and date-based filtering, multiple output formats, and flexible configuration via CLI flags, environment variables, or config file."
-          url: "https://codeberg.org/maxwelljensen/llm_aggregator"
-          topics:
-            - go
-            - cli
-            - rss
-        - name: "mdget"
-          description: "Fetches a webpage and converts HTML to clean Markdown"
-          extended_description: "mdget is a simple command-line utility that fetches a webpage via HTTP GET and converts the HTML content to clean, readable Markdown using the html-to-markdown library. It's designed for quick, scriptable extraction of web content into a portable text format. Output goes to STDOUT by default or to a file with the --output flag. Includes configurable timeout, custom User-Agent, and a no-clobber flag to prevent overwriting existing files."
-          url: "https://codeberg.org/maxwelljensen/mdget"
-          topics:
-            - go
-            - cli
-            - markdown
-  pl:
-    label: "Polski"
-    weight: 2
-    taxonomies:
-      category: categories
-      tag: tags
-      series: series
-    menu:
-      main:
-        - name: Posty
-          url: /posts
-          weight: 5
-        - name: Szukaj
-          url: search/
-          weight: 10
-        - name: Tagi
-          url: tags/
-          weight: 15
-    params:
-      profileMode:
-        enabled: true
-        title: Maxwell Jensen
-        imageUrl: "/me.jpg"
-        imageTitle: Zdjęcie
-        buttons:
-          - name: Posty
-            url: posts
-          - name: Tagi
-            url: tags
-        secondImageUrl: "st_tsar_nicholas_ii_icon.jpg"
-        secondImageTitle: "Ikona św. Cara Mikołaja II Romanowa"
-        secondImageWidth: 350
-        secondText: "**Św. Car Mikołaj II Romanow**<br>Mój patron."
-      workExperience:
-        - company: "P.P.H. HAMOT"
-          jobTitle: "Kierownik sprzedaży"
-          startDate: "2025-07-01"
-          endDate: "2026-02-01"
-          description: "Zarządzanie sprzedażą środków petrochemicznych z i do
-          zagranicy. Rozmowy i uzgodnienia warunków z dostawcami z Azji,
-          rozpatrywanie dostępności towarów i klientów w Polsce."
-          url: ""
-          logo: "/images/hamot-logo.png"
-        - company: "Noroff"
-          jobTitle: "Nauczyciel bezpieczeństwa sieci i systemów informatycznych"
-          startDate: "2023-01-01"
-          endDate: "2025-05-01"
-          description: "Nauczyciel w kolegium zawodowym Noroff. Główny
-          nauczyciel Linuxa i kursu wstępnego. Stworzyłem całkowicie nowy kurs
-          Linuxa, ponieważ wymagał on modernizacji i lepszej pedagogiki."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - company: "UPS"
-          jobTitle: "Asystent magazynowy"
-          startDate: "2018-12-01"
-          endDate: "2019-01-01"
-          description: "Przetwarzanie i archiwizowanie listów przewozowych,
-          korygowanie błędów w przesyłkach, pomoc przy taśmie produkcyjnej i
-          ogólne wsparcie w biurze."
-          url: "https://www.ups.com"
-          logo: "/images/ups-logo.png"
-      education:
-        - institution: "Noroff"
-          field: "Bezpieczeństwo sieci i systemów informatycznych"
-          startDate: "2024-01-01"
-          endDate: "2025-01-01"
-          degree: "Wyższy stopień zawodowy"
-          grade: "B"
-          description: "Wykształcenie informatyczne skupione na praktyce i
-          teorii zabezpieczania systemów informatycznych; programowaniu,
-          etycznym hakowaniu i kryminalistyce cyfrowej."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - institution: "Noroff"
-          field: "Administracja sieci i systemów"
-          startDate: "2021-01-01"
-          endDate: "2022-01-01"
-          degree: "Stopień zawodowy"
-          grade: "B"
-          description: "Praktyczna edukacja informatyczna w zakresie
-          administrowania sieciami i systemami. Studia skupione wokół
-          technologii opartych na Microsoft i UNIX; infrastruktury sieciowej i
-          serwerowej, ze szczególnym uwzględnieniem bezpieczeństwa tych sieci."
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-        - institution: "Liceum Noroff"
-          field: "Media i komunikacje"
-          startDate: "2012-01-01"
-          endDate: "2015-01-01"
-          degree: "Dyplom szkoły średniej"
-          grade: "5,0"
-          description: "Projekty specjalizacji: media społecznościowe,
-          projektowanie graficzne"
-          url: "https://www.noroff.no"
-          logo: "/images/noroff-logo.png"
-      hobbies:
-        - title: "Twórca gier"
-          icon: "fa-solid fa-gamepad"
-          tagline: "Tworzenie immersyjnych doświadczeń i cyfrowych światów"
-          heading: "Przynoszenie radości wszystkim"
-          description: "Jako hobbystyczny twórca gier tworzę gry w silniku
-          Godot. Moim celem jest budowanie unikalnych mechanik gameplayu i
-          dostarczanie niezapomnianych wrażeń. Wierzę, że gry mają moc
-          opowiadania historii i wywoływania emocji w sposób, w jaki żaden inny
-          medium nie jest w stanie."
-          images:
-            - "/images/hobby_1.png"
-            - "/images/hobby_5.png"
-            - "/images/hobby_4.png"
-        - title: "Wolne oprogramowanie"
-          icon: "fa-solid fa-code"
-          tagline: "Wspieranie społeczności otwartymi kontrybucjami"
-          heading: "Wolność albo śmierć"
-          description: "Jako entuzjasta wolnego oprogramowania jestem napędzany
-          duchem współpracy i nieograniczone możliwości, jakie ono oferuje.
-          Wierzę, że wszelkie oprogramowanie powinno być wolne dla każdego do
-          modyfikowania, dystrybuowania i uruchamiania."
-          link:
-            text: "Zobacz projekty"
-            url: "https://codeberg.org/maxwelljensen"
-          images:
-            - "/images/hobby_2.png"
-            - "/images/hobby_3.png"
-        - title: "Pisanie"
-          icon: "fa-solid fa-pen-nib"
-          tagline: "Badanie idei poprzez pisane słowo"
-          heading: "Wzbudzanie emocji"
-          description: "Jako pisarz badam idee i dzielę się perspektywami
-          poprzez eseje, artykuły i opowiadania. Niezależnie od tego, czy
-          dyskutuję o technologii, kulturze czy wierze, dążę do wywołania
-          przemyślanych rozmów i dostarczenia cennych spostrzeżeń czytelnikom."
-          link:
-            text: "Moja proza"
-            url: "/posts"
-      software:
-        - name: "bibel"
-          description: "MOTD dla Pisma. Wyświetla dzisiejsze czytanie z Ewangelii po otwarciu terminala."
-          extended_description: "bibel to nie kolejna uniwersalna aplikacja biblijna. To małe narzędzie CLI/TUI, którego jedynym zadaniem jest wyświetlanie dzisiejszego czytania z Ewangelii po otwarciu terminala. Pomyśl o tym jak o MOTD dla Pisma Świętego: 12 wersetów dziennie, opartych na kalendarzu, bez menu, wyszukiwania czy zbędnych funkcji. Większość zachowania można dostosować przez plik konfiguracyjny, w tym czytanie z całego Nowego Testamentu, Starego Testamentu lub całej Biblii."
-          url: "https://codeberg.org/maxwelljensen/bibel"
-          topics:
-            - go
-            - cli
-            - tui
-        - name: "gibman"
-          description: "Menadżer WADów DOOM-a dla nerdów"
-          extended_description: "gibman to proste narzędzie CLI, którego jedynym celem jest uruchamianie presetów dla twojego ulubionego enginu DOOM-a. Opiera się na pojedynczym pliku YAML, w którym deklarujesz enginy (GZDoom, Woof!, Eternity Engine itp.), IWAD-y i WAD-y oraz presety łączące je w całość. Po wywołaniu preset gibman składa pełne polecenie i wykonuje je w shellu. Niezależny od platformy — działa na Windows, Linux i macOS."
-          url: "https://github.com/maxwelljens/gibman"
-          topics:
-            - nim
-            - cli
-            - doom
-        - name: "llm_aggregator"
-          description: "CLI do agregacji kanałów RSS i podsumowywania ich za pomocą LLM"
-          extended_description: "llm_aggregator pobiera artykuły z wielu kanałów RSS, Atom i JSON, filtruje i przetwarza treść, a następnie wysyła ją do dowolnego LLM zgodnego z API OpenAI, aby wygenerować zwięzłe podsumowanie — dzięki czemu nie musisz czytać dziesiątek czy setek postów samodzielnie. Oferuje interaktywny TUI z paskiem postępu, współbieżne pobieranie z limitowaniem szybkości, filtrowanie po słowach kluczowych i dacie, wiele formatów wyjściowych oraz elastyczną konfigurację przez flagi CLI, zmienne środowiskowe lub plik konfiguracyjny."
-          url: "https://codeberg.org/maxwelljensen/llm_aggregator"
-          topics:
-            - go
-            - cli
-            - rss
-        - name: "mdget"
-          description: "Pobiera stronę i konwertuje HTML na czysty Markdown"
-          extended_description: "mdget to proste narzędzie CLI, które pobiera stronę przez HTTP GET i konwertuje HTML na czysty, czytelny Markdown. Zaprojektowane do szybkiego, skryptowalnego wyciągania treści z sieci w przenośnym formacie tekstowym. Wynik trafia na STDOUT lub do pliku z flagą --output. Oferuje konfigurowalny timeout, własny User-Agent i flagę no-clobber zapobiegającą nadpisywaniu istniejących plików."
-          url: "https://codeberg.org/maxwelljensen/mdget"
-          topics:
-            - go
-            - cli
-            - markdown
+    lineNos: false
+    tabWidth: 2
+  tableOfContents:
+    startLevel: 2
+    endLevel: 4
+    ordered: false
 
 params:
-  env: production # to enable google analytics, opengraph, twitter-cards and schema.
-  description: "My website"
   author: "Maxwell Jensen"
-  defaultTheme: auto
-  # disableThemeToggle: true
-  DateFormat: "2 Jan 2006"
-  ShowShareButtons: true
-  ShowReadingTime: true
-  # disableSpecial1stPost: true
-  displayFullLangName: true
-  ShowPostNavLinks: true
-  ShowBreadCrumbs: true
-  ShowCodeCopyButtons: true
-  ShowRssButtonInSectionTermList: true
-  ShowAllPagesInArchive: true
-  ShowPageNums: true
-  ShowToc: true
-  comments: true
-  # images: ["images/papermod-cover.png"]
-
-  homeInfoParams:
-    Title: "PaperMod's Demo"
-    Content: >
-      👋 Welcome
-
-  socialIcons:
-    - name: linkedin
-      title: LinkedIn Page
+  socials:
+    - label: "LinkedIn"
       url: "https://www.linkedin.com/in/maxwelljensen/"
-    - name: whatsapp
-      title: WhatsApp Number
+      icon: "briefcase"
+    - label: "WhatsApp"
       url: "https://wa.me/48726777465"
-    - name: codeberg
-      title: Codeberg Page
-      url: "https://codeberg.org/maxwelljensen"
+      icon: "message-circle"
+    - label: "GitHub"
+      url: "https://github.com/maxwelljens"
+      icon: "github"
 
-  # editPost:
-  #   URL: "https://github.com/adityatelange/hugo-PaperMod/tree/exampleSite/content"
-  #   Text: "Suggest Changes" # edit text
-  #   appendFilePath: true # to append file path to Edit link
-
-  # label:
-  # iconSVG: '<svg xmlns="http://www.w3.org/2000/svg" height="25" viewBox="0 -960 960 960" fill="currentColor"><path d="M320-240h320v-80H320v80Zm0-160h320v-80H320v80ZM240-80q-33 0-56.5-23.5T160-160v-640q0-33 23.5-56.5T240-880h320l240 240v480q0 33-23.5 56.5T720-80H240Zm280-520v-200H240v640h480v-440H520ZM240-800v200-200 640-640Z"/></svg>'
-  # text: "Home"
-  # icon: icon.png
-  # iconHeight: 35
-
-  # analytics:
-  #     google:
-  #         SiteVerificationTag: "XYZabc"
-
-  assets:
-    disableHLJS: true
-    favicon: "/favicon/favicon.svg"
-    favicon16x16: "/favicon/favicon16x16"
-    favicon32x32: "/favicon/favicon32x32"
-    # apple_touch_icon: "<link / abs url>"
-    # safari_pinned_tab: "<link / abs url>"
-
-  # cover:
-  #     hidden: true # hide everywhere but not in structured data
-  #     hiddenInList: true # hide on list pages and home
-  #     hiddenInSingle: true # hide on single page
-
-  # fuseOpts:
-  #     isCaseSensitive: false
-  #     shouldSort: true
-  #     location: 0
-  #     distance: 1000
-  #     threshold: 0.4
-  #     minMatchCharLength: 0
-  #     keys: ["title", "permalink", "summary", "content"]
+languages:
+  pl:
+    label: "Polski"
+    locale: "pl-PL"
+    weight: 1
+    params:
+      description: "Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze."
+      dateFormat: "2 January 2006"
+    menu:
+      main:
+        - identifier: home
+          name: "Start"
+          pageRef: "/"
+          weight: 10
+        - identifier: posts
+          name: "Teksty"
+          pageRef: "/posts"
+          weight: 20
+        - identifier: experience
+          name: "Doświadczenie"
+          pageRef: "/experience"
+          weight: 30
+        - identifier: search
+          name: "Szukaj"
+          pageRef: "/search"
+          weight: 50
+  en:
+    label: "English"
+    locale: "en-GB"
+    weight: 2
+    params:
+      description: "Maxwell Jensen's personal site — writing on technology, culture, and faith."
+      dateFormat: "2 January 2006"
+    menu:
+      main:
+        - identifier: home
+          name: "Home"
+          pageRef: "/"
+          weight: 10
+        - identifier: posts
+          name: "Posts"
+          pageRef: "/posts"
+          weight: 20
+        - identifier: experience
+          name: "Experience"
+          pageRef: "/experience"
+          weight: 30
+        - identifier: search
+          name: "Search"
+          pageRef: "/search"
+          weight: 50

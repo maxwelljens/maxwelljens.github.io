@@ -1,0 +1,10 @@
+{{- $url := "" -}}
+{{- with . -}}
+  {{- $path := strings.TrimPrefix "/" . -}}
+  {{- with resources.Get $path -}}
+    {{- $url = (.Fill "480x320 Center webp q80").RelPermalink -}}
+  {{- else -}}
+    {{- $url = printf "/%s" $path -}}
+  {{- end -}}
+{{- end -}}
+{{- return $url -}}

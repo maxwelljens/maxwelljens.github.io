@@ -1,0 +1,44 @@
+{{- $tagsPage := site.GetPage "/tags" -}}
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-brand">
+      {{- partial "brand.html" . }}
+      <p class="footer-note">{{ i18n "footer_note" }}</p>
+    </div>
+    <nav class="footer-col" aria-label="{{ i18n "footer_nav" }}">
+      <p class="footer-label">{{ i18n "primary_navigation" }}</p>
+      <ul class="footer-list">
+        {{- range site.Menus.main }}
+        <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{- end }}
+        {{- with $tagsPage }}
+        <li><a href="{{ .RelPermalink }}">{{ i18n "tags" }}</a></li>
+        {{- end }}
+        {{- with site.Home.OutputFormats.Get "rss" }}
+        <li><a href="{{ .RelPermalink }}">{{ i18n "rss" }}</a></li>
+        {{- end }}
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <p class="footer-label">{{ i18n "footer_social" }}</p>
+      <ul class="footer-list footer-socials">
+        {{- range site.Params.socials }}
+        <li>
+          <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">
+            {{ partial "icon.html" (dict "name" .icon "class" "icon icon-sm") }}
+            <span>{{ .label }}</span>
+            {{ partial "icon.html" (dict "name" "arrow-up-right" "class" "icon icon-xs") }}
+          </a>
+        </li>
+        {{- end }}
+      </ul>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>© {{ now.Year }} {{ site.Params.author }}</p>
+    <a class="footer-top" href="#top">
+      <span>{{ i18n "back_to_top" }}</span>
+      {{ partial "icon.html" (dict "name" "arrow-right" "class" "icon icon-xs rotate-up") }}
+    </a>
+  </div>
+</footer>

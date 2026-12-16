@@ -1,0 +1,20 @@
+{{ define "main" }}
+{{- $pages := .Paginator.Pages -}}
+{{- $count := len .Pages -}}
+<main id="main" class="shell page tag-page">
+  {{- with site.GetPage "/tags" }}
+  <a class="back-link" href="{{ .RelPermalink }}">
+    {{ partial "icon.html" (dict "name" "arrow-left" "class" "icon icon-sm") }}
+    <span>{{ i18n "all_tags" }}</span>
+  </a>
+  {{- end }}
+  <header class="page-header">
+    <h1 class="page-title">{{ .LinkTitle }}</h1>
+    <p class="page-lead">{{ $count }} {{ if eq $count 1 }}{{ i18n "tag_one" }}{{ else }}{{ i18n "tag_many" }}{{ end }}</p>
+  </header>
+  <div class="post-list">
+    {{- range $pages }}{{ partial "post-card.html" (dict "page" . "level" 2) }}{{ end }}
+  </div>
+  {{- partial "pagination.html" . }}
+</main>
+{{ end }}

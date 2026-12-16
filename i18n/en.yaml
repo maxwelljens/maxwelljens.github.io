@@ -1,18 +1,62 @@
-work_experience:
-  other: Work Experience
-present:
-  other: Present
-education:
-  other: Education
-grade:
-  other: Grade
-hobbies:
-  other: Hobbies
-software:
-  other: Software
-programming_languages:
-  other: Programming languages I like
-view_all_repositories:
-  other: View All Repositories
-recommendations:
-  other: Recommendations
+skip_to_content: "Skip to content"
+primary_navigation: "Primary navigation"
+open_menu: "Open menu"
+menu: "Menu"
+theme_toggle: "Toggle light or dark theme"
+switch_language: "Przełącz na polski"
+home: "Home"
+posts: "Posts"
+experience: "Experience"
+search: "Search"
+tags: "Tags"
+rss: "RSS feed"
+all_posts: "All posts"
+recent_posts: "Recent writing"
+patron_alt: "Orthodox icon of St. Tsar Nicholas II of the Romanov Dynasty"
+portrait_alt: "Portrait of Maxwell Jensen"
+poster_kicker: "Personal site"
+read_posts: "Read the writing"
+read_experience: "Experience"
+back_to_posts: "Back to posts"
+min_read: "min read"
+table_of_contents: "Table of contents"
+published: "Published"
+updated: "Updated"
+tags_label: "Tags"
+previous: "Previous"
+next: "Next"
+older_posts: "Older"
+newer_posts: "Newer"
+pagination_label: "Pagination"
+no_posts: "No posts yet."
+all_tags: "All tags"
+tags_intro: "Topics I write about."
+tag_one: "post"
+tag_many: "posts"
+post_one: "post"
+post_many: "posts"
+search_label: "Search"
+search_placeholder: "Search the writing…"
+search_hint: "Type a word or phrase. We search titles, descriptions, tags, and full text."
+search_results_label: "Search results"
+search_empty: "No results for"
+search_loading: "Loading index…"
+search_error: "The search index could not be loaded."
+search_noscript: "Search requires JavaScript."
+result_one: "result"
+result_many: "results"
+work: "Work experience"
+education: "Education"
+recommendations: "Recommendations"
+present: "present"
+grade: "Grade"
+recommendation_profile: "Profile"
+copy_code: "Copy code"
+copied: "Copied"
+footer_note: "Built with Hugo and Tailwind CSS."
+footer_nav: "Footer navigation"
+footer_social: "External links"
+back_to_top: "Back to top"
+not_found_title: "Page not found"
+not_found_text: "This page does not exist or has been moved."
+go_home: "Back to the home page"

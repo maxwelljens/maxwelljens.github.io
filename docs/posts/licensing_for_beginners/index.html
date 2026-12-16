@@ -1,871 +1,587 @@
-<!DOCTYPE html>
-<html lang="en" dir="auto">
-
-<head><meta charset="utf-8">
-<meta http-equiv="X-UA-Compatible" content="IE=edge">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<meta name="robots" content="index, follow">
-<title>Licensing for Beginners | Maxwell Jensen&#39;s Personal Website</title>
-<meta name="keywords" content="guide, software">
-<meta name="description" content="Here&#39;s how to correctly licence your software, and what licensing means to begin with.">
+<!doctype html>
+<html lang="pl-PL">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Licencjonowanie dla początkujących · Maxwell Jensen</title>
+<meta name="description" content="Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.">
 <meta name="author" content="Maxwell Jensen">
-<link rel="canonical" href="https://maxwelljensen.eu/posts/licensing_for_beginners/">
-<link crossorigin="anonymous" href="/assets/css/stylesheet.89dc6310db7df7bfd81258b15608f5d8d49e34c225be420f81f75473d6212b37.css" integrity="sha256-idxjENt997/YElixVgj12NSeNMIlvkIPgfdUc9YhKzc=" rel="preload stylesheet" as="style">
-<link rel="icon" href="https://maxwelljensen.eu/favicon/favicon.svg">
-<link rel="icon" type="image/png" sizes="16x16" href="https://maxwelljensen.eu/favicon/favicon16x16">
-<link rel="icon" type="image/png" sizes="32x32" href="https://maxwelljensen.eu/favicon/favicon32x32">
-<link rel="apple-touch-icon" href="https://maxwelljensen.eu/apple-touch-icon.png">
-<link rel="mask-icon" href="https://maxwelljensen.eu/safari-pinned-tab.svg">
-<meta name="theme-color" content="#2e2e33">
-<meta name="msapplication-TileColor" content="#2e2e33">
-<link rel="alternate" hreflang="en" href="https://maxwelljensen.eu/posts/licensing_for_beginners/">
-<noscript>
-    <style>
-        #theme-toggle,
-        .top-link {
-            display: none;
-        }
-
-    </style>
-    <style>
-        @media (prefers-color-scheme: dark) {
-            :root {
-                --theme: rgb(29, 30, 32);
-                --entry: rgb(46, 46, 51);
-                --primary: rgb(218, 218, 219);
-                --secondary: rgb(155, 156, 157);
-                --tertiary: rgb(65, 66, 68);
-                --content: rgb(196, 196, 197);
-                --code-block-bg: rgb(46, 46, 51);
-                --code-bg: rgb(55, 56, 62);
-                --border: rgb(51, 51, 51);
-            }
-
-            .list {
-                background: var(--theme);
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-track {
-                background: 0 0;
-            }
-
-            .list:not(.dark)::-webkit-scrollbar-thumb {
-                border-color: var(--theme);
-            }
-        }
-
-    </style>
-</noscript><link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@100..900&display=swap" rel="stylesheet">
-<script src="https://kit.fontawesome.com/e674bba739.js" crossorigin="anonymous"></script>
-<meta property="og:url" content="https://maxwelljensen.eu/posts/licensing_for_beginners/">
-  <meta property="og:site_name" content="Maxwell Jensen&#39;s Personal Website">
-  <meta property="og:title" content="Licensing for Beginners">
-  <meta property="og:description" content="Here&#39;s how to correctly licence your software, and what licensing means to begin with.">
-  <meta property="og:locale" content="en">
-  <meta property="og:type" content="article">
-    <meta property="article:section" content="posts">
-    <meta property="article:published_time" content="2022-03-22T00:00:00+01:00">
-    <meta property="article:modified_time" content="2025-02-02T00:00:00+01:00">
-    <meta property="article:tag" content="Guide">
-    <meta property="article:tag" content="Software">
-    <meta property="og:image" content="https://maxwelljensen.eu/licensing_for_beginners/card.webp">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://maxwelljensen.eu/licensing_for_beginners/card.webp">
-<meta name="twitter:title" content="Licensing for Beginners">
-<meta name="twitter:description" content="Here&#39;s how to correctly licence your software, and what licensing means to begin with.">
-
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position":  1 ,
-      "name": "Posts",
-      "item": "https://maxwelljensen.eu/posts/"
-    }, 
-    {
-      "@type": "ListItem",
-      "position":  2 ,
-      "name": "Licensing for Beginners",
-      "item": "https://maxwelljensen.eu/posts/licensing_for_beginners/"
-    }
-  ]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BlogPosting",
-  "headline": "Licensing for Beginners",
-  "name": "Licensing for Beginners",
-  "description": "Here's how to correctly licence your software, and what licensing means to begin with.",
-  "keywords": [
-    "guide", "software"
-  ],
-  "articleBody": "The most fundamental, yet seriously overlooked aspect of any software is licensing. Whether we like it or not, the fact is that anything we create or want to use is subject to copyright. Worst of all, legal illiteracy is a major issue in the free software sphere.\nThe amount of developers who do not understand licensing is staggering, and it has serious consequences; a lot of corporate exploitation. Developers after developers keep getting tricked.\n⚠️THIS ARTICLE IS NOT LEGAL ADVICE. I am not a lawyer, neither former nor currently practising. If you are uncertain about this topic, and valuable assets are at stake, come into contact with qualified legal counsel. Copyright The basis of licensing is copyright. If you wish to understand licensing, you need to understand the basics of copyright law. What is copyright? Encyclopedia Britannica defines it as follows:\ncopyright, the exclusive, legally secured right to reproduce, distribute, and perform a literary, musical, dramatic, or artistic work.\nNow commonly subsumed under the broader category of legal regulations known as intellectual-property law, copyright is designed primarily to protect an artist, a publisher, or another owner against specific unauthorized uses of his work (e.g., reproducing the work in any material form, publishing it, performing it in public, filming it, broadcasting it, or making an adaptation of it).\nIn summary, the goal of copyright is to protect the author of a work. The person who owns the copyright is called a copyright holder.\nHow is copyright established and put into effect? Historically, centuries ago, this used to vary by national jurisdiction. It was not guaranteed that a book author would have his creative work of art protected in every country. Today, however, most nations on the planet, including North Korea, are signatories of the International Convention for the Protection of Literary and Artistic Works, or Berne Convention for short. Signatories of the Berne Convention constitute the Berne Copyright Union, which as of 2025 totals 181 nations.\nThe practical effect of the Berne Convention for the normal person is that the strictest possible copyright protection applies, by default, to any creative work they create. This means that if you write a book in USA, Germany, China, or any other of the Berne Copyright Union countries, all rights of the work are reserved to you, and nobody is legally allowed to derive from or distribute your work. This applies to software, musical composition, or any other work that the local jurisdiction considers “creative”. Violating copyright is called copyright infringement.\nThere exists an unfortunate but widespread pop myth: that lack of monetisation of derivative copyrighted work makes you immune to legal prosecution. This is wrong. It is still copyright infringement. If you create “fan art” of Warhammer 40,000 or Star Wars, not taking money for the work has no legal impact. Warhammer 40,000 and Star Wars are copyright of Games Workshop and Disney, respectively, and you are legally obliged to ask for permission from these copyright holders if you may create derivative work of their work. The only reason why “fan communities” of popular media franchises are allowed to operate is because they are a net benefit to the copyright holders. Fans create hype, and so it is sound business to let their copyright infringement slide. This strange symbiotic relationship has an unfortunate effect of distorting people’s understanding of copyright law.\nLicensing As you might imagine, reserving all rights for copyright to yourself is good, but it is not very useful without allowing others to see and maybe even distribute the work, in exchange for financial benefit to you. This is where licensing comes in. It allows us to make our project useful on GitHub, GitLab, Gitea, or any other git repository where others can pull the project and commit changes to it.\nAlthough film theatres do not own the copyright of Star Wars, they are still allowed to screen films, at least for a time, from the Star Wars franchise. This is because Disney is giving film theatre companies the licence to play the films. Usually this comes at a fee. Usually licences come with many terms that dictate what the licensee is allowed to do with licensed work. In this way, Disney allows the general public – in a controlled way – to consume their copyrighted work. Disney might stipulate that the latest Star Wars film shall be in theatres for only six months, or most of any other stipulation, as long as it is legally enforceable and not in violation of contract law.\nSoftware As explained earlier, when you create a work, all rights are automatically reserved to you, per Berne Convention. This includes software. Nobody is allowed to use your software without your explicit permission when you first create it. Licensing is a legal avenue of providing permission to others of when and how they may use your software. Therefore it is essential that you understand how to select and employ a licence for your program that makes it free.\nBefore we get to that, we should look at one last thing: free software versus proprietary software. Encyclopedia Britannica defines free software as follows:\nfree software, principle supporting the freedom of users to fully control their software. Software is considered “free” if it is offered by a developer without legal restriction against its study, redistribution, modification, or redistribution in modified form.\nThe promotion and propagation of free software is the chief aim of the free-software movement. The movement began in 1983, when programmer Richard Stallman announced his intention to create a free-software operating system named the GNU Project. Stallman went on to launch the Free Software Foundation (FSF) in 1985, an organization that remains a leading voice in the movement today.\n📝Disambiguation“Open source” is often used as a synonym for free software, which is incorrect. To learn more, read “Why Open Source Misses the Point of Free Software” by Richard Stallman. 📝Gratis vs LibreThe word “free” in this context means freedom, not absence of price. When we talk about free software, we talk about software that respects freedom of the individual, for fair competition and transparency. The English language just has an unfortunate limitation, where the word “free” can mean two things. Often, in other languages, there is a difference between something being free and something being gratis. The question of free software and proprietary software continues to cause controversy in the tech world. Proponents of free software claim that copyright law is outdated, and not fit for modern demands.\nNow, this page might read less like documentation and more like an essay on a blog, but we need to understand that law is not an exact science. At the same time, it is very much important when developing software. Therefore, we will have to get through some essay-like material before arriving at a conclusion that satisfies the technically minded.\nProprietary software Software that is proprietary, or closed source, cannot be modified and freely distributed. This is the most common type of software, since it is in line with the traditional ways of copyrighted work: reserving most of all rights, allowing access only for direct financial benefit.\nThis is understandable, but at the same time it poses philosophical and ethical questions. To take the most obvious example: Windows is the most widely used proprietary software on the planet. If you have Windows 10 installed on your computer, do you know what your computer is doing at any given time? No, because you do not have access to the source code of Windows 10. It is also doing not very good things, as illustrated by Edward Snowden, who exposed PRISM. Microsoft and many other large US-based tech companies forward information about you to the US federal government’s National Security Agency, or other intelligence agencies in the west. To many people that came as a shock, but to most proponents of free software it was exactly to be expected. Free software proponents are deeply distrustful of proprietary software for this reason, and many other reasons.\nThese concerns are entirely unique to software. Copyright law is on the side of Microsoft in spying on its users and even sending data to intelligence agencies without their consent. Songs, books, prose, newspapers, paintings, sculptures, and so on cannot spy on you. This is why the issue of software licensing is not just legally complicated, but also philosophically complex.\nFree software In contrast, free source software is software that can be freely modified and distributed by its users. You are entitled to view the source of the program, modify it, and distribute it however you desire, without restriction. Otherwise it is not considered free software.\nCompare this to proprietary software, which most of us understand intuitively, as part of growing up in an industrialised western society. You make a thing, you own it, and you are the sole proprietor of the thing. Private ownership is essential for a functional society, but this does not work with software. Depending on who you are, the reason might be confusing. In case you struggle with understanding why software should absolutely be free without any exceptions, it is recommended to read “Why Software Should Not Have Owners” by Richard Stallman.\nThis raises an obvious question: why make your software free? There are many reasons for why it is beneficial, even if it’s not immediately obvious why.\nYou don’t have to do everything yourself. Volunteer programmers will contribute to a free software project in exchange for absolutely nothing. Their sole incentive is seeing a project come to life that they think will benefit not just them but also others. It also tests their skill as a programmer, and allows them further work opportunities. Free software facilitates security. All serious private people, companies, and institutions that have need for cryptographic solutions will use only free software solutions. USA’s National Security Agency uses the Advanced Encryption Standard, or AES, to encrypt secret and top secret documents in the government. AES is open to the general public. Anybody is free to review and test AES for security errors. AES is therefore one of the safest cryptographic solutions in existence, as the entire planet has looked at the code and no errors have been found. Free software can be monetised. Common misconception of free software is that free software cannot be monetised. This is false. It is entirely possible to make software free, but ask for money in exchange for it. There are already a few major projects where this is done. DOOM: The code base of the game is free, but the art assets are still copyrighted and not free (both in price and freedom). You still have to pay for the art assets, in other words. Mindustry: The game is free, but you may purchase a licence of the game on Steam for additional features. Zrhythm: Free, but the executable files have to be paid for. This means that if you are sufficiently tech-savvy, you can simply compile the executable files yourself, and you skip the costs. Free software protects end-user rights. In most cases one is forced to use, and be dependent on, a producer’s continual support for a purchased product. For instance, if one purchases a Mercedes-Benz, it is likely that one will be forced to drive to the nearest Mercedes-Benz workshop if something breaks in the car. With free software, the end-user does not have just the possibility to solve software errors on their own, but also see if the software does exactly what it is supposed to do. With proprietary software this is usually impossible to verify. If something is wrong with proprietary software, you are at the mercy of the company behind the software. These are just some of the reasons why free software proponents choose to make their software free. You simply have to explore GitHub. It is the largest website for free software.\nFree software licences Contrary to proprietary licences, free software licences allow conditional access to the source code for everyone. Free software licences are applicable to all forms of media, but are typically used for software. The European Union maintains an interactive list of the various known free software licences. Here is a curated list of the three best licences that preserve the rights of both the author and end-users of their software:\nGNU General Public License v3 (GPL-3.0) Can: Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty Must: Incl. Copyright, State changes, Disclose source, Copyleft/Share a., Include licence European Union Public Licence 1.2 (EUPL-1.2) Can: Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty Must: Incl. Copyright, Royalty free, State changes, Disclose source, Copyleft/Share a., SaaS/network, Include licence Mozilla Public License 2.0 (MPL-2.0) Can: Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty Must: Incl. Copyright, Disclose source, Copyleft/Share a., Lesser copyleft, Include licence There are a few legally acknowledged, or “correct,” ways of licensing a program. To learn more about that, read this. Information on that page is applicable to any other licence you use for software. If you follow the directions, your software should be legally protected. Make your licence as easily visible as possible, so that both end-users and abusers understand that your rights are protected.\nSoftware and present copyright law If you do not care about the particulars of licensing, and want to secure your software, using the licences mentioned above is enough. Otherwise, there are important issues to be known with how licensing of software works with today’s copyright law. As mentioned earlier, software is unusual as a medium, and copyright law was not designed to fairly process it – fairly for the consumer, anyway.\nThe key to understanding free software licences is that they are an ugly jury-rig. A hack, if you will, of copyright law. It glues together modern demands of software and the Internet with old, rigid, outdated legislation from over one hundred years in the past. Here’s what that means:\nTechnically, the copyright holder of the Linux kernel is still Linus Torvalds. However, he, through the GNU General Public License 2.0 (GPL-2.0), allows conditional access to the kernel code. The biggest condition of the licence is that a person, who redistributes or performs a modification on the kernel, has to license his distribution or modification under the GPL-2.0 licence. In this way, all derivative versions of the kernel become licensed under the licence, because it is itself a licence term. This “legal virality” is how the kernel is legally protected, and retains its protection across all modifications. Where does Linus Torvalds as a copyright holder fit in this? That’s the thing: he doesn’t, at least not in any serious capacity. Him being a copyright holder is irrelevant, because the licence terms do not give him any special treatment. There is no clause that allows him to revoke licensed access to the kernel. The kernel is going to be free, forever.\nYet, he is required to be a copyright holder, because legally the copyright holder cannot be “nobody”. It’s simply a legal concept that does not exist in copyright law, as there was never a time in history where that was useful for any scenario.\nIdiotic licensing Not all licences are created equal, and you should be wary of certain ones. GPL-3.0, EUPL-1.2, and MPL-2.0 are the best, as they secure the largest amount of rights for both the author and the author’s end-users. There are, however, licences that do none of these things. Here’s a few of them, but the list is by no means exhaustive:\nApache License, Version 2.0 BSD Zero Clause License BSD 2-Clause “Simplified” License BSD 3-Clause Clear License MIT License What is wrong with these licences? The issue is rather simple: the terms of these licences do not include that all modifications of the software fall under terms of the same licence. What this means is that if one were to for instance take code licensed under MIT License, and perform modifications on it, one would be allowed to apply all modifications under any licence; regardless of whether they’re proprietary or not. This is what’s called a permissive licence, or idiotic licence, because it misses the entire point of making a software’s source open to begin with. Put another way, they are simply not free software. They do not fit the definition of free software.\nTo underline how catastrophically useless an idiotic licence can be, one should look no further than the story of Andrew Tanenbaum and his MINIX venture. MINIX is an operating system, and was licensed under some form of BSD licence and, to Tanenbaum’s utter obliviousness, was used by Intel in their Management Engine. The Management Engine, or ME for short, is a micro operating system that runs on any modern Intel CPU. Nobody knows what it does, and theoretically can be used by governments or sufficiently savvy hackers to steal cryptographic keys, or do other nefarious things no sane person would consent to. Intel was entirely justified in appropriating MINIX to build ME from. None of the terms in the BSD licence force Intel to reveal source, its modifications, or even license modifications under the same licence. Tanenbaum did not even know that MINIX was used for this purpose until several years after the fact.\nTanenbaum has been in personal conflict on this issue, since he got to know that MINIX is now world’s leading spyware. He regrets choosing an idiotic licence to license his software, but occasionally copes with the catastrophic, ill-advised decision as being inevitable:\nMany people (including me) don’t like the idea of an all-powerful management engine in there at all (since it is a possible security hole and a dangerous idea in the first place), but that is Intel’s business decision and a separate issue from the code it runs. A company as big as Intel could obviously write its own OS if it had to.\n— Andrew Tanenbaum\nTanenbaum is correct in that Intel would, at some point, write their own operating system to become hardware-level spyware on all of their products, but it doesn’t change the fact that one person is responsible for the origin of ME: Tanenbaum. If MINIX had been licensed under, for example, GPL-3.0, Intel would have been forced to disclose source code of ME, all of its modifications, reveal Tanenbaum as the copyright holder, and many other important conditions. If Intel did not wish to face this immense legal liability, they would have been forced to spend their own cash, time, and manpower to develop a new, proprietary alternative. It would have been a lot of money, but, because of Tanenbaum, they were spared all of that. Very cool, Tanenbaum.\nAll in all, everyone who develops any kind of software has to avoid idiotic licences. MIT Licence is the most commonly used licence, which should speak for itself of how serious legal illiteracy is in software engineering. Do not make the same mistake, and pick an appropriate licence for your work.\n",
-  "wordCount" : "3156",
-  "inLanguage": "en",
-  "image":"https://maxwelljensen.eu/licensing_for_beginners/card.webp","datePublished": "2022-03-22T00:00:00+01:00",
-  "dateModified": "2025-02-02T00:00:00+01:00",
-  "author":{
-    "@type": "Person",
-    "name": "Maxwell Jensen"
-  },
-  "mainEntityOfPage": {
-    "@type": "WebPage",
-    "@id": "https://maxwelljensen.eu/posts/licensing_for_beginners/"
-  },
-  "publisher": {
-    "@type": "Organization",
-    "name": "Maxwell Jensen's Personal Website",
-    "logo": {
-      "@type": "ImageObject",
-      "url": "https://maxwelljensen.eu/favicon/favicon.svg"
-    }
-  }
-}
-</script>
-</head>
-
-<body class="" id="top">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#282828" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="http://localhost:1313/posts/licensing_for_beginners/">
+<link rel="alternate" hreflang="pl" href="http://localhost:1313/posts/licensing_for_beginners/">
+<link rel="alternate" hreflang="en" href="http://localhost:1313/en/posts/licensing_for_beginners/">
+<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/favicon/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-sans-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-serif-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
 <script>
-    if (localStorage.getItem("pref-theme") === "dark") {
-        document.body.classList.add('dark');
-    } else if (localStorage.getItem("pref-theme") === "light") {
-        document.body.classList.remove('dark')
-    } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
-        document.body.classList.add('dark');
-    }
-
+  (function () {
+    var root = document.documentElement;
+    try {
+      var stored = localStorage.getItem("theme");
+      var dark = stored === "dark" || (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      root.classList.toggle("dark", dark);
+      root.style.colorScheme = dark ? "dark" : "light";
+    } catch (error) {}
+  })();
 </script>
+<link rel="stylesheet" href="/css/site.658bd43fba8760b078ce71308137f79728c0217ceb872fb144a48bbd9e97aa9a.css" integrity="sha256-ZYvUP7qHYLB4znEwgTf3lyjAIXzrhy&#43;xRKSLvZ6Xqpo=">
+<meta property="og:site_name" content="Maxwell Jensen">
+<meta property="og:title" content="Licencjonowanie dla początkujących">
+<meta property="og:description" content="Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.">
+<meta property="og:url" content="http://localhost:1313/posts/licensing_for_beginners/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="http://localhost:1313/licensing_for_beginners/card.webp">
+<meta property="article:published_time" content="2022-03-22T00:00:00&#43;01:00">
+<meta property="article:modified_time" content="2025-02-02T00:00:00&#43;01:00">
+<meta property="article:tag" content="Poradnik">
+<meta property="article:tag" content="Oprogramowanie">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Licencjonowanie dla początkujących">
+<meta name="twitter:description" content="Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.">
+<meta name="twitter:image" content="http://localhost:1313/licensing_for_beginners/card.webp"><script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","author":{"@type":"Person","name":"Maxwell Jensen","url":"http://localhost:1313/"},"dateModified":"2025-02-02T00:00:00+01:00","datePublished":"2022-03-22T00:00:00+01:00","description":"Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.","headline":"Licencjonowanie dla początkujących","image":"http://localhost:1313/licensing_for_beginners/card.webp","inLanguage":"pl-PL","keywords":"Poradnik, Oprogramowanie","mainEntityOfPage":{"@id":"http://localhost:1313/posts/licensing_for_beginners/","@type":"WebPage"},"url":"http://localhost:1313/posts/licensing_for_beginners/"}</script>
 
-<header class="header">
-    <nav class="nav">
-        <div class="logo">
-            <a href="https://maxwelljensen.eu/" accesskey="h" title="Maxwell Jensen&#39;s Personal Website (Alt + H)">Maxwell Jensen&#39;s Personal Website</a>
-            <div class="logo-switches">
-                <button id="theme-toggle" accesskey="t" title="(Alt + T)" aria-label="Toggle theme">
-                    <svg id="moon" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-                    </svg>
-                    <svg id="sun" xmlns="http://www.w3.org/2000/svg" width="24" height="18" viewBox="0 0 24 24"
-                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                        stroke-linejoin="round">
-                        <circle cx="12" cy="12" r="5"></circle>
-                        <line x1="12" y1="1" x2="12" y2="3"></line>
-                        <line x1="12" y1="21" x2="12" y2="23"></line>
-                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-                        <line x1="1" y1="12" x2="3" y2="12"></line>
-                        <line x1="21" y1="12" x2="23" y2="12"></line>
-                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-                    </svg>
-                </button>
-                <ul class="lang-switch"><li>|</li>
-                    <li>
-                        <a href="https://maxwelljensen.eu/pl/" title="Polski"
-                            aria-label="Polski">Polski</a>
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <ul id="menu">
-            <li>
-                <a href="https://maxwelljensen.eu/posts" title="Posts">
-                    <span>Posts</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://maxwelljensen.eu/curios" title="Curios">
-                    <span>Curios</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://maxwelljensen.eu/search/" title="Search (Alt &#43; /)" accesskey=/>
-                    <span>Search</span>
-                </a>
-            </li>
-            <li>
-                <a href="https://maxwelljensen.eu/tags/" title="Tags">
-                    <span>Tags</span>
-                </a>
-            </li>
-        </ul>
+</head>
+<body id="top" data-copy-label="Kopiuj kod" data-copied-label="Skopiowano">
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <div class="bg-element" aria-hidden="true"></div><header class="site-header">
+  <div class="shell header-inner"><a class="brand" href="/" aria-label="Maxwell Jensen — Start">
+  <span class="brand-mark" aria-hidden="true">
+    <img class="brand-logo brand-logo-light" src="/favicon/favicon.svg" alt="" width="32" height="32">
+    <img class="brand-logo brand-logo-dark" src="/favicon/favicon-dark.svg" alt="" width="32" height="32">
+  </span>
+  <span class="brand-text">Maxwell Jensen</span>
+</a>
+
+    <nav class="main-nav hidden lg:flex" aria-label="Nawigacja główna"><a class="nav-link" href="/">Start</a><a class="nav-link is-active" href="/posts/" aria-current="page">Teksty</a><a class="nav-link" href="/doswiadczenie/">Doświadczenie</a><a class="nav-link" href="/szukaj/">Szukaj</a>
     </nav>
-</header>
-<main class="main">
+    <div class="header-actions"><a class="lang-switch" href="/en/posts/licensing_for_beginners/" hreflang="en" lang="en" aria-label="Switch to English">
+  <span class="lang-flag" aria-hidden="true">🇬🇧</span>
+  <span class="lang-code">EN</span>
+</a>
+<button class="theme-toggle" type="button" data-theme-toggle aria-label="Przełącz motyw jasny lub ciemny" title="Przełącz motyw jasny lub ciemny">
+  <span class="theme-icon theme-icon-sun"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></span>
+  <span class="theme-icon theme-icon-moon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span>
+</button>
 
-<article class="post-single">
-  <header class="post-header">
-    <div class="breadcrumbs"><a href="https://maxwelljensen.eu/">Home</a>&nbsp;»&nbsp;<a href="https://maxwelljensen.eu/posts/">Posts</a></div>
-    <h1 class="post-title entry-hint-parent">
-      Licensing for Beginners
-    </h1>
-    <div class="post-description">
-      Here&#39;s how to correctly licence your software, and what licensing means to begin with.
+      <details class="mobile-nav lg:hidden">
+        <summary aria-label="Menu" title="Menu">
+          <span class="nav-icon-open"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg></span>
+          <span class="nav-icon-close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></span>
+        </summary>
+        <nav class="mobile-panel" aria-label="Nawigacja główna"><a class="mobile-link" href="/">Start</a><a class="mobile-link is-active" href="/posts/" aria-current="page">Teksty</a><a class="mobile-link" href="/doswiadczenie/">Doświadczenie</a><a class="mobile-link" href="/szukaj/">Szukaj</a>
+        </nav>
+      </details>
     </div>
-    <div class="post-meta"><span title='2022-03-22 00:00:00 +0100 CET'>22 Mar 2022</span>&nbsp;·&nbsp;15 min&nbsp;·&nbsp;Maxwell Jensen
-
-</div>
-  </header> 
-<figure class="entry-cover">
-        <img loading="eager" src="https://maxwelljensen.eu/licensing_for_beginners/card.webp" alt="">
-        
-</figure><details class="floating-toc" open>
-    <summary accesskey="c" title="(Alt + C)">
-        <span class="details">Table of Contents</span>
-    </summary>
-    <div class="inner">
-        <nav id="TableOfContents">
+  </div>
+</header>
+<main id="main" class="shell page article-page">
+  <article class="article">
+    <header class="article-header">
+      <a class="back-link" href="/posts/">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="m12 19-7-7 7-7" /> <path d="M19 12H5" /></svg>
+        <span>Wróć do tekstów</span>
+      </a>
+      <p class="article-meta">
+        <time datetime="2022-03-22">22 marca 2022</time>
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span>14 min czytania</span>
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span>Zaktualizowano <time datetime="2025-02-02">2 lutego 2025</time></span>
+      </p>
+      <h1 class="article-title">Licencjonowanie dla początkujących</h1>
+      <p class="article-lede">Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.</p>
+      <div class="article-tags">
+        <a class="tag badge" href="/tags/poradnik/">#Poradnik</a>
+        <a class="tag badge" href="/tags/oprogramowanie/">#Oprogramowanie</a>
+      </div>
+      <figure class="article-cover">
+        <img src="/licensing_for_beginners/card.webp" alt="Licencjonowanie dla początkujących" width="1600" height="900" fetchpriority="high" decoding="async">
+      </figure>
+    </header>
+    <div class="article-grid">
+      <aside class="article-toc" aria-label="Spis treści">
+        <details class="toc" open>
+          <summary>Spis treści</summary>
+          <div class="toc-body"><nav id="TableOfContents">
   <ul>
-    <li><a href="#copyright">Copyright</a></li>
-    <li><a href="#licensing">Licensing</a>
+    <li><a href="#prawo-autorskie">Prawo autorskie</a></li>
+    <li><a href="#licencjonowanie">Licencjonowanie</a>
       <ul>
-        <li><a href="#software">Software</a></li>
+        <li><a href="#oprogramowanie">Oprogramowanie</a></li>
       </ul>
     </li>
-    <li><a href="#proprietary-software">Proprietary software</a></li>
-    <li><a href="#free-software">Free software</a></li>
-    <li><a href="#free-software-licences">Free software licences</a></li>
-    <li><a href="#software-and-present-copyright-law">Software and present copyright law</a></li>
-    <li><a href="#idiotic-licensing">Idiotic licensing</a></li>
+    <li><a href="#oprogramowanie-własnościowe">Oprogramowanie własnościowe</a></li>
+    <li><a href="#wolne-oprogramowanie">Wolne oprogramowanie</a></li>
+    <li><a href="#licencje-wolnego-oprogramowania">Licencje wolnego oprogramowania</a></li>
+    <li><a href="#oprogramowanie-a-współczesne-prawo-autorskie">Oprogramowanie a współczesne prawo autorskie</a></li>
+    <li><a href="#idiotyczne-licencje">Idiotyczne licencje</a></li>
   </ul>
-</nav>
-    </div>
-</details>
-  <div class="post-content"><p>The most fundamental, yet seriously overlooked aspect of any software is
-licensing. Whether we like it or not, the fact is that anything we create or
-want to use is subject to copyright. Worst of all, legal illiteracy is a major
-issue in the free software sphere.</p>
-<p>The amount of developers who do not understand licensing is staggering, and it
-has serious consequences; a lot of corporate exploitation. Developers after
-developers keep getting tricked.</p>
-<div class="callout callout-warning">
-  <div class="callout-inner"><div class="callout-icon callout-emoji">⚠️</div><div class="callout-content"><div class="callout-text">THIS ARTICLE IS NOT LEGAL ADVICE. I am not a lawyer, neither
-former nor currently practising. If you are uncertain about this topic, and
-valuable assets are at stake, come into contact with qualified legal counsel.</div>
-    </div>
+</nav></div>
+        </details>
+      </aside>
+      <div class="article-body prose"><p>Najbardziej fundamentalnym, a zarazem poważnie lekceważonym aspektem każdego
+oprogramowania jest jego licencjonowanie. Czy nam się to podoba, czy nie,
+faktem jest, że wszystko, co tworzymy lub z czego chcemy korzystać, podlega
+prawu autorskiemu. Co gorsza, analfabetyzm prawny stanowi ogromny problem w
+środowisku wolnego oprogramowania.</p>
+<p>Liczba programistów, którzy nie rozumieją licencjonowania, jest zatrważająca,
+a niesie to ze sobą poważne konsekwencje: powszechne wykorzystywanie przez
+korporacje. Kolejni twórcy raz po raz dają się nabrać.</p>
+<aside class="callout callout-warning" role="note">
+  <span class="callout-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3" /> <path d="M12 9v4" /> <path d="M12 17h.01" /></svg></span>
+  <div class="callout-body">
+    <div class="callout-text">TEN ARTYKUŁ NIE STANOWI PORADY PRAWNEJ. Nie jestem prawnikiem – ani byłym,
+ani obecnie praktykującym. Jeśli masz wątpliwości w tej kwestii, a w grę
+wchodzą wartościowe zasoby, skontaktuj się z wykwalifikowanym doradcą prawnym.</div>
   </div>
-</div>
-<h2 id="copyright">Copyright<a hidden class="anchor" aria-hidden="true" href="#copyright">#</a></h2>
-<p>The basis of licensing is copyright. If you wish to understand licensing, you
-need to understand the basics of copyright law. What is copyright? Encyclopedia
-Britannica <a href="https://www.britannica.com/topic/copyright">defines it</a> as follows:</p>
+</aside>
+
+<h2 id="prawo-autorskie">Prawo autorskie</h2>
+<p>Podstawą licencjonowania jest prawo autorskie. Jeśli chcesz zrozumieć
+licencje, musisz poznać podstawy prawa autorskiego. Czym ono właściwie jest?
+Encyklopedia Britannica <a href="https://www.britannica.com/topic/copyright">definiuje je</a>
+następująco:</p>
 <blockquote>
-<p><strong>copyright</strong>, the exclusive, legally secured right to reproduce, distribute,
-and perform a literary, musical, dramatic, or artistic work.</p>
-<p>Now commonly subsumed under the broader category of legal regulations known
-as intellectual-property law, copyright is designed primarily to protect an
-artist, a publisher, or another owner against specific unauthorized uses of
-his work (e.g., reproducing the work in any material form, publishing it,
-performing it in public, filming it, broadcasting it, or making an adaptation
-of it).</p>
+<p><strong>prawo autorskie</strong> (<em>copyright</em>) – wyłączne, chronione prawem uprawnienie
+do powielania, rozpowszechniania oraz wykonywania utworu literackiego,
+muzycznego, dramatycznego lub artystycznego.</p>
+<p>Obecnie włączane zazwyczaj do szerszej kategorii regulacji znanych jako
+prawo własności intelektualnej; prawo autorskie ma na celu przede wszystkim
+ochronę artysty, wydawcy lub innego uprawnionego przed określonym,
+nieuprawnionym wykorzystaniem jego dzieła (np. powielaniem utworu w
+jakiejkolwiek formie materialnej, publikowaniem, publicznym wykonywaniem,
+filmowaniem, nadawaniem czy dokonywaniem jego adaptacji).</p>
 </blockquote>
-<p>In summary, the goal of copyright is to protect the author of a work. The
-person who owns the copyright is called a <em>copyright holder</em>.</p>
-<p>How is copyright established and put into effect? Historically, centuries ago,
-this used to vary by national jurisdiction. It was not guaranteed that a book
-author would have his creative work of art protected in every country. Today,
-however, most nations on the planet, including North Korea, are signatories of
-the <a href="https://www.britannica.com/topic/Berne-Convention"><em>International Convention for the Protection of Literary and Artistic
-Works</em></a>, or <em>Berne
-Convention</em> for short. Signatories of the <em>Berne Convention</em> constitute the
-<em>Berne Copyright Union</em>, which as of 2025 totals 181 nations.</p>
-<p>The practical effect of the <em>Berne Convention</em> for the normal person is that
-the strictest possible copyright protection applies, by default, to any
-creative work they create. This means that if you write a book in USA, Germany,
-China, or any other of the <em>Berne Copyright Union</em> countries, all rights of the
-work are reserved to you, and nobody is legally allowed to derive from or
-distribute your work. This applies to software, musical composition, or any
-other work that the local jurisdiction considers &ldquo;creative&rdquo;. Violating
-copyright is called copyright infringement.</p>
-<p>There exists an unfortunate but widespread pop myth: that lack of monetisation
-of derivative copyrighted work makes you immune to legal prosecution. This is
-wrong. It is still copyright infringement. If you create &ldquo;fan art&rdquo; of Warhammer
-40,000 or Star Wars, not taking money for the work has no legal impact.
-Warhammer 40,000 and Star Wars are copyright of Games Workshop and Disney,
-respectively, and you are legally obliged to ask for permission from these
-copyright holders if you may create derivative work of their work. The only
-reason why &ldquo;fan communities&rdquo; of popular media franchises are allowed to operate
-is because they are a net benefit to the copyright holders. Fans create hype,
-and so it is sound business to let their copyright infringement slide. This
-strange symbiotic relationship has an unfortunate effect of distorting people&rsquo;s
-understanding of copyright law.</p>
-<h2 id="licensing">Licensing<a hidden class="anchor" aria-hidden="true" href="#licensing">#</a></h2>
-<p>As you might imagine, reserving all rights for copyright to yourself is good,
-but it is not very useful without allowing others to see and maybe even
-distribute the work, in exchange for financial benefit to you. This is where
-licensing comes in. It allows us to make our project useful on GitHub, GitLab,
-Gitea, or any other git repository where others can pull the project and commit
-changes to it.</p>
-<p>Although film theatres do not own the copyright of Star Wars, they are still
-allowed to screen films, at least for a time, from the Star Wars franchise.
-This is because Disney is giving film theatre companies the <em>licence</em> to play
-the films. Usually this comes at a fee. Usually licences come with many terms
-that dictate what the licensee is allowed to do with licensed work. In this
-way, Disney allows the general public &ndash; in a controlled way &ndash; to consume
-their copyrighted work. Disney might stipulate that the latest Star Wars film
-shall be in theatres for only six months, or most of any other stipulation, as
-long as it is legally enforceable and not in violation of contract law.</p>
-<h3 id="software">Software<a hidden class="anchor" aria-hidden="true" href="#software">#</a></h3>
-<p>As explained earlier, when you create a work, all rights are automatically
-reserved to you, per <em>Berne Convention</em>. This includes software. Nobody is
-allowed to use your software without your explicit permission when you first
-create it. Licensing is a legal avenue of providing permission to others of
-when and how they may use your software. Therefore it is essential that you
-understand how to select and employ a licence for your program that makes it
-free.</p>
-<p>Before we get to that, we should look at one last thing: free software versus
-proprietary software. Encyclopedia Britannica <a href="https://www.britannica.com/science/free-software">defines free
-software</a> as follows:</p>
+<p>Podsumowując, celem prawa autorskiego jest ochrona twórcy dzieła. Osobę
+posiadającą prawa autorskie nazywa się <em>właścicielem praw autorskich</em>
+(uprawnionym z tytułu praw autorskich).</p>
+<p>Jak powstają prawa autorskie i jak wchodzą w życie? Historycznie, przed
+wiekami, różniło się to w zależności od krajowej jurysdykcji. Autor książki nie
+miał gwarancji, że jego twórcze dzieło będzie chronione w każdym kraju. Dziś
+jednak większość państw na świecie – w tym nawet Korea Północna – to
+sygnatariusze <a href="https://www.britannica.com/topic/Berne-Convention"><em>Konwencji berneńskiej o ochronie dzieł literackich i
+artystycznych</em></a>, zwanej w
+skrócie <em>konwencją berneńską</em>. Sygnatariusze <em>konwencji berneńskiej</em> tworzą
+<em>Związek Berneński</em>, który według stanu na 2025 rok liczy 181 państw.</p>
+<p>Praktyczny skutek <em>konwencji berneńskiej</em> dla zwykłego człowieka jest taki, że
+do każdego stworzonego przez niego dzieła twórczego domyślnie stosuje się
+najsurowszą możliwą ochronę prawnoautorską. Oznacza to, że jeśli napiszesz
+książkę w USA, Niemczech, Chinach lub dowolnym innym państwie <em>Związku
+Berneńskiego</em>, wszelkie prawa do tego utworu są zastrzeżone dla ciebie i
+nikomu nie wolno zgodnie z prawem tworzyć na jego podstawie utworów zależnych
+ani go rozpowszechniać. Dotyczy to oprogramowania, kompozycji muzycznych oraz
+wszelkich innych dzieł, które lokalna jurysdykcja uznaje za „twórcze”.
+Złamanie prawa autorskiego nazywa się naruszeniem praw autorskich.</p>
+<p>Krąży jednak niefortunny, choć bardzo rozpowszechniony popkulturowy mit, że
+brak monetyzacji utworu zależnego chroni przed odpowiedzialnością prawną. To
+nieprawda. Nadal jest to naruszenie praw autorskich. Jeśli tworzysz „fan art”
+ze świata Warhammera 40,000 albo Gwiezdnych Wojen, fakt, że nie bierzesz za to
+pieniędzy, nie ma żadnego znaczenia prawnego. Prawa autorskie do Warhammera
+40,000 i Gwiezdnych Wojen należą odpowiednio do firm Games Workshop i Disney, i
+z punktu widzenia prawa masz obowiązek poprosić właścicieli praw o zgodę na
+stworzenie utworu zależnego. Jedynym powodem, dla którego „społeczności
+fanowskie” popularnych marek mogą swobodnie działać, jest fakt, że przynoszą
+właścicielom praw korzyści netto. Fani nakręcają zainteresowanie, więc z
+biznesowego punktu widzenia opłaca się przymykać oko na ich naruszenia. Ta
+dziwna relacja symbiotyczna ma jednak przykry skutek uboczny: wypacza ludzkie
+rozumienie prawa autorskiego.</p>
+<h2 id="licencjonowanie">Licencjonowanie</h2>
+<p>Jak łatwo sobie wyobrazić, zastrzeżenie wszelkich praw autorskich dla siebie
+jest w porządku, ale nie jest zbyt użyteczne, jeśli nie pozwolisz innym
+zobaczyć – a może nawet rozpowszechniać – swojego dzieła w zamian za korzyści
+finansowe. W tym miejscu wkracza licencjonowanie. To dzięki niemu możemy
+udostępniać nasze projekty na GitHubie, GitLabie, Gitea czy w dowolnym innym
+repozytorium Git, skąd inni mogą pobierać kod i wprowadzać do niego zmiany.</p>
+<p>Choć kina nie posiadają praw autorskich do Gwiezdnych Wojen, wciąż mogą
+wyświetlać filmy z tej serii – przynajmniej przez określony czas. Dzieje się
+tak dlatego, że Disney udziela sieciom kinowym <em>licencji</em> na wyświetlanie
+filmów. Zazwyczaj wiąże się to z opłatą. Licencje zawierają też zwykle szereg
+warunków określających, co licencjobiorca może zrobić z licencjonowanym
+dziełem. W ten sposób Disney pozwala szerokiej publiczności – w kontrolowany
+sposób – konsumować swoją własność chronioną prawem autorskim. Disney może
+zastrzec, że najnowszy film z serii Gwiezdnych Wojen będzie grany w kinach
+tylko przez sześć miesięcy, albo narzucić niemal dowolny inny warunek, o ile
+jest on prawnie wykonalny i nie narusza prawa umów.</p>
+<h3 id="oprogramowanie">Oprogramowanie</h3>
+<p>Jak wyjaśniono wcześniej, w chwili stworzenia dzieła wszelkie prawa są
+automatycznie zastrzeżone dla ciebie na mocy <em>konwencji berneńskiej</em>. Dotyczy
+to również oprogramowania. W momencie gdy napiszesz program, nikt nie ma
+prawa z niego korzystać bez twojej wyraźnej zgody. Licencja jest prawnym
+sposobem udzielenia innym pozwolenia określającego, kiedy i jak mogą używać
+twojego oprogramowania. Dlatego kluczowe jest, abyś wiedział, jak wybrać i
+zastosować dla swojego programu licencję, która uczyni go wolnym.</p>
+<p>Zanim jednak do tego przejdziemy, spójrzmy na ostatnią rzecz: wolne
+oprogramowanie kontra oprogramowanie własnościowe. Encyklopedia Britannica
+<a href="https://www.britannica.com/science/free-software">definiuje wolne
+oprogramowanie</a> następująco:</p>
 <blockquote>
-<p><strong>free software</strong>, principle supporting the freedom of users to fully control
-their software. Software is considered “free” if it is offered by a developer
-without legal restriction against its study, redistribution, modification, or
-redistribution in modified form.</p>
-<p>The promotion and propagation of free software is the chief aim of the
-free-software movement. The movement began in 1983, when programmer Richard
-Stallman announced his intention to create a free-software operating system
-named the GNU Project. Stallman went on to launch the Free Software
-Foundation (FSF) in 1985, an organization that remains a leading voice in the
-movement today.</p>
+<p><strong>wolne oprogramowanie</strong> (<em>free software</em>) – zasada wspierająca wolność
+użytkowników do pełnego kontrolowania swojego oprogramowania. Oprogramowanie
+uznaje się za „wolne”, jeśli twórca udostępnia je bez prawnych ograniczeń
+dotyczących jego analizowania, rozpowszechniania, modyfikowania lub
+rozpowszechniania w zmodyfikowanej formie.</p>
+<p>Promowanie i upowszechnianie wolnego oprogramowania jest głównym celem ruchu
+wolnego oprogramowania. Ruch ten narodził się w 1983 roku, kiedy programista
+Richard Stallman ogłosił zamiar stworzenia wolnego systemu operacyjnego o
+nazwie Projekt GNU. W 1985 roku Stallman założył organizację Free Software
+Foundation (FSF), która do dziś pozostaje wiodącym głosem tego ruchu.</p>
 </blockquote>
-<div class="callout callout-info">
-  <div class="callout-inner"><div class="callout-icon callout-emoji">📝</div><div class="callout-content"><div class="callout-title">Disambiguation</div><div class="callout-text">&ldquo;Open source&rdquo; is often used as a synonym for free software, which is incorrect.
-To learn more, read <a href="https://www.gnu.org/philosophy/open-source-misses-the-point.html">&ldquo;Why Open Source Misses the Point of Free
-Software&rdquo;</a> by Richard
-Stallman.</div>
-    </div>
+<aside class="callout callout-info" role="note">
+  <span class="callout-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></svg></span>
+  <div class="callout-body">
+    <p class="callout-title">Uściślenie pojęć</p>
+    <div class="callout-text">Określenie „open source” bywa często używane jako synonim wolnego
+oprogramowania, co jest błędem. Aby dowiedzieć się więcej, przeczytaj tekst
+Richarda Stallmana <a href="https://www.gnu.org/philosophy/open-source-misses-the-point.html">„Why Open Source Misses the Point of Free
+Software”</a>.</div>
   </div>
-</div>
-<div class="callout callout-info">
-  <div class="callout-inner"><div class="callout-icon callout-emoji">📝</div><div class="callout-content"><div class="callout-title">Gratis vs Libre</div><div class="callout-text"><strong>The word &ldquo;free&rdquo; in this context means freedom, not absence of price.</strong>
-When we talk about free software, we talk about software that respects freedom
-of the individual, for fair competition and transparency. The English language
-just has an unfortunate limitation, where the word &ldquo;free&rdquo; can mean two things.
-Often, in other languages, there is a difference between something being free
-and something being
-<a href="https://dictionary.cambridge.org/dictionary/english/gratis">gratis</a>.</div>
-    </div>
+</aside>
+
+<aside class="callout callout-info" role="note">
+  <span class="callout-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></svg></span>
+  <div class="callout-body">
+    <p class="callout-title">Gratis a libre</p>
+    <div class="callout-text"><strong>Słowo „wolne” (ang. <em>free</em>) oznacza w tym kontekście wolność, a nie brak
+ceny.</strong> Mówiąc o wolnym oprogramowaniu, mówimy o oprogramowaniu, które szanuje
+wolność jednostki, na rzecz uczciwej konkurencji i przejrzystości. Język
+angielski ma tu po prostu niefortunne ograniczenie, przez które słowo „free”
+może oznaczać dwie różne rzeczy. W innych językach często istnieje wyraźne
+rozróżnienie między tym, co wolne, a tym, co darmowe, czyli
+<a href="https://dictionary.cambridge.org/dictionary/english/gratis"><em>gratis</em></a>.</div>
   </div>
-</div>
-<p>The question of free software and proprietary software continues to cause
-controversy in the tech world. Proponents of free software claim that
-copyright law is outdated, and not fit for modern demands.</p>
-<p>Now, this page might read less like documentation and more like an essay on a
-blog, but we need to understand that law is not an exact science. At the same
-time, it is very much important when developing software. Therefore, we will
-have to get through some essay-like material before arriving at a conclusion
-that satisfies the technically minded.</p>
-<h2 id="proprietary-software">Proprietary software<a hidden class="anchor" aria-hidden="true" href="#proprietary-software">#</a></h2>
-<p>Software that is proprietary, or closed source, cannot be modified and freely
-distributed. This is the most common type of software, since it is in line with
-the traditional ways of copyrighted work: reserving most of all rights,
-allowing access only for direct financial benefit.</p>
-<p>This is understandable, but at the same time it poses philosophical and ethical
-questions. To take the most obvious example: Windows is the most widely used
-proprietary software on the planet. If you have Windows 10 installed on your
-computer, do you know what your computer is doing at any given time? No,
-because you do not have access to the source code of Windows 10. It is also
-doing not very good things, as illustrated by Edward Snowden, who exposed
-PRISM. Microsoft and many other large US-based tech companies forward
-information about you to the US federal government&rsquo;s National Security Agency,
-or other intelligence agencies in the west. To many people that came as a
-shock, but to most proponents of free software it was exactly to be expected.
-Free software proponents are deeply distrustful of proprietary software for
-this reason, and many other reasons.</p>
-<p>These concerns are entirely unique to software. Copyright law is on the side of
-Microsoft in spying on its users and even sending data to intelligence agencies
-without their consent. Songs, books, prose, newspapers, paintings, sculptures,
-and so on cannot spy on you. This is why the issue of software licensing is
-not just legally complicated, but also philosophically complex.</p>
-<h2 id="free-software">Free software<a hidden class="anchor" aria-hidden="true" href="#free-software">#</a></h2>
-<p>In contrast, free source software is software that can be freely modified and
-distributed by its users. You are entitled to view the source of the program,
-modify it, and distribute it however you desire, without restriction. Otherwise
-it is not considered free software.</p>
-<p>Compare this to proprietary software, which most of us understand intuitively,
-as part of growing up in an industrialised western society. You make a thing,
-you own it, and you are the sole proprietor of the thing. Private ownership is
-essential for a functional society, but this does not work with software.
-Depending on who you are, the reason might be confusing. In case you struggle
-with understanding why software should absolutely be free without any
-exceptions, it is recommended to read <a href="https://www.gnu.org/philosophy/why-free.html">&ldquo;Why Software Should Not Have
-Owners&rdquo;</a> by Richard Stallman.</p>
-<p>This raises an obvious question: why make your software free? There are
-many reasons for why it is beneficial, even if it&rsquo;s not immediately obvious
-why.</p>
+</aside>
+
+<p>Kwestia wolnego oprogramowania i oprogramowania własnościowego wciąż budzi
+kontrowersje w świecie technologii. Zwolennicy wolnego oprogramowania twierdzą,
+że prawo autorskie jest przestarzałe i nie przystaje do współczesnych realiów.</p>
+<p>Ten tekst może brzmieć mniej jak dokumentacja techniczna, a bardziej jak
+felieton na blogu, ale musimy zrozumieć, że prawo nie jest nauką ścisłą.
+Jednocześnie ma ono ogromne znaczenie przy tworzeniu oprogramowania. Będziemy
+więc musieli przebrnąć przez trochę bardziej eseistyczny materiał, zanim
+dojdziemy do konkluzji, która zadowoli umysły techniczne.</p>
+<h2 id="oprogramowanie-własnościowe">Oprogramowanie własnościowe</h2>
+<p>Oprogramowanie własnościowe (lub o zamkniętym kodzie źródłowym) nie może być
+modyfikowane ani swobodnie rozpowszechniane. To najpowszechniejszy rodzaj
+oprogramowania, ponieważ wpisuje się w tradycyjne podejście do dzieł
+chronionych prawem autorskim: zachowanie niemal wszystkich praw dla siebie i
+dopuszczanie dostępu wyłącznie za bezpośrednią korzyścią finansową.</p>
+<p>Jest to zrozumiałe, lecz jednocześnie rodzi pytania filozoficzne i etyczne.
+Weźmy najbardziej oczywisty przykład: Windows to najczęściej używany program
+własnościowy na świecie. Jeśli masz na komputerze zainstalowanego Windowsa 10,
+czy wiesz, co twój komputer robi w danej chwili? Nie, ponieważ nie masz
+dostępu do kodu źródłowego systemu Windows 10. A przy tym robi on niezbyt
+dobre rzeczy, co pokazał Edward Snowden, ujawniając program PRISM. Microsoft i
+wiele innych amerykańskich gigantów technologicznych przekazuje informacje o
+tobie amerykańskiej Agencji Bezpieczeństwa Narodowego (NSA) lub innym
+zachodnim służbom wywiadowczym. Dla wielu ludzi było to szokiem, ale dla
+większości zwolenników wolnego oprogramowania – dokładnie tym, czego należało
+się spodziewać. Z tego i wielu innych powodów zwolennicy wolnego
+oprogramowania podchodzą do programów własnościowych z głęboką nieufnością.</p>
+<p>Obawy te są całkowicie specyficzne dla oprogramowania. Prawo autorskie stoi po
+stronie Microsoftu, gdy ten szpieguje użytkowników, a nawet wysyła ich dane
+agencjom wywiadowczym bez ich zgody. Piosenki, książki, proza, gazety, obrazy
+czy rzeźby nie potrafią cię szpiegować. Dlatego właśnie problem
+licencjonowania oprogramowania jest złożony nie tylko pod względem prawnym,
+ale i filozoficznym.</p>
+<h2 id="wolne-oprogramowanie">Wolne oprogramowanie</h2>
+<p>Dla kontrastu, wolne oprogramowanie to oprogramowanie, które może być
+swobodnie modyfikowane i rozpowszechniane przez swoich użytkowników. Masz
+prawo zajrzeć do kodu źródłowego programu, zmieniać go i przekazywać dalej
+według własnego uznania, bez żadnych ograniczeń. W przeciwnym razie nie jest
+ono uznawane za wolne oprogramowanie.</p>
+<p>Porównaj to z oprogramowaniem własnościowym, które większość z nas rozumie
+intuicyjnie, dorastając w uprzemysłowionym społeczeństwie Zachodu. Tworzysz
+rzecz, jest twoja i jesteś jej wyłącznym właścicielem. Własność prywatna jest
+niezbędna dla sprawnego funkcjonowania społeczeństwa, ale w przypadku
+oprogramowania ten model nie działa. Zależnie od osoby, przyczyna tego może
+wydawać się niejasna. Jeśli masz trudność ze zrozumieniem, dlaczego
+oprogramowanie powinno być absolutnie wolne bez żadnych wyjątków, warto
+przeczytać esej Richarda Stallmana <a href="https://www.gnu.org/philosophy/why-free.html">„Why Software Should Not Have Owners”
+(„Dlaczego oprogramowanie nie powinno mieć
+właścicieli”)</a>.</p>
+<p>Nasuwa się tu oczywiste pytanie: dlaczego właściwie miałbyś czynić swój
+program wolnym? Istnieje wiele powodów, dla których jest to korzystne, nawet
+jeśli nie widać tego na pierwszy rzut oka.</p>
 <ul>
-<li><strong>You don&rsquo;t have to do everything yourself.</strong> Volunteer programmers will
-contribute to a free software project in exchange for absolutely nothing. Their
-sole incentive is seeing a project come to life that they think will benefit
-not just them but also others. It also tests their skill as a programmer, and
-allows them further work opportunities.</li>
-<li><strong>Free software facilitates security.</strong> All serious private people,
-companies, and institutions that have need for cryptographic solutions will use
-only free software solutions. USA&rsquo;s National Security Agency uses the <a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Advanced
-Encryption
-Standard</a>, or AES,
-to encrypt secret and top secret documents in the government. AES is open to
-the general public. Anybody is free to review and test AES for security errors.
-AES is therefore one of the safest cryptographic solutions in existence, as the
-entire planet has looked at the code and no errors have been found.</li>
-<li><strong>Free software can be monetised.</strong> Common misconception of free software is
-that free software cannot be monetised. This is false. It is entirely possible
-to make software free, but ask for money in exchange for it. There are already
-a few major projects where this is done.
+<li><strong>Nie musisz robić wszystkiego sam.</strong> Programiści-ochotnicy będą rozwijać
+projekt wolnego oprogramowania zupełnie za darmo. Ich jedyną motywacją jest
+chęć zobaczenia, jak powstaje narzędzie, które przysłuży się nie tylko im, ale
+i innym. To także sprawdzian własnych umiejętności programistycznych oraz
+szansa na przyszłe możliwości zawodowe.</li>
+<li><strong>Wolne oprogramowanie sprzyja bezpieczeństwu.</strong> Wszystkie poważne osoby
+prywatne, firmy i instytucje potrzebujące rozwiązań kryptograficznych
+korzystają wyłącznie z rozwiązań opartych na wolnym oprogramowaniu.
+Amerykańska NSA używa algorytmu <a href="https://en.wikipedia.org/wiki/Advanced_Encryption_Standard">Advanced Encryption
+Standard</a> (AES) do
+szyfrowania tajnych i ściśle tajnych dokumentów rządowych. AES jest jawny i
+otwarty dla wszystkich. Każdy może go przeanalizować i przetestować pod kątem
+luk bezpieczeństwa. Dzięki temu AES należy do najbezpieczniejszych istniejących
+rozwiązań kryptograficznych – cały świat przyglądał się jego budowie i nie
+znaleziono żadnych błędów.</li>
+<li><strong>Na wolnym oprogramowaniu można zarabiać.</strong> Powszechnym mitem jest
+przekonanie, że wolnego oprogramowania nie da się spieniężyć. To nieprawda.
+Jak najbardziej można udostępnić program jako wolny, a jednocześnie pobierać za
+niego pieniądze. Istnieje już kilka dużych projektów działających w ten
+sposób:
 <ul>
-<li><a href="https://github.com/id-Software/DOOM">DOOM</a>: The code base of the game is
-free, but the art assets are still copyrighted and not free (both in price
-and freedom). You still have to pay for the art assets, in other words.</li>
-<li><a href="https://github.com/Anuken/Mindustry">Mindustry</a>: The game is free, but you
-may purchase a licence of the game on Steam for additional features.</li>
-<li><a href="https://www.zrythm.org/en/index.html">Zrhythm</a>: Free, but the executable
-files have to be paid for. This means that if you are sufficiently
-tech-savvy, you can simply compile the executable files yourself, and you
-skip the costs.</li>
+<li><a href="https://github.com/id-Software/DOOM">DOOM</a>: Kod gry jest wolny, ale
+zasoby graficzne i dźwiękowe wciąż są objęte prawem autorskim i nie są wolne
+(ani pod względem ceny, ani swobody użycia). Innymi słowy, za oprawę
+artystyczną nadal trzeba zapłacić.</li>
+<li><a href="https://github.com/Anuken/Mindustry">Mindustry</a>: Gra jest wolna, ale
+możesz kupić jej licencję na Steamie, by uzyskać dodatkowe funkcje.</li>
+<li><a href="https://www.zrythm.org/en/index.html">Zrhythm</a>: Program jest wolny, ale za
+gotowe pliki wykonywalne trzeba zapłacić. Oznacza to, że jeśli masz
+odpowiednią wiedzę techniczną, możesz po prostu skompilować pliki wykonywalne
+samodzielnie i uniknąć kosztów.</li>
 </ul>
 </li>
-<li><strong>Free software protects end-user rights.</strong> In most cases one is forced to
-use, and be dependent on, a producer&rsquo;s continual support for a purchased
-product. For instance, if one purchases a Mercedes-Benz, it is likely that one
-will be forced to drive to the nearest Mercedes-Benz workshop if something
-breaks in the car. With free software, the end-user does not have just
-the possibility to solve software errors on their own, but also see if the
-software does exactly what it is supposed to do. With proprietary software this
-is usually impossible to verify. If something is wrong with proprietary
-software, you are at the mercy of the company behind the software.</li>
+<li><strong>Wolne oprogramowanie chroni prawa użytkownika końcowego.</strong> W większości
+przypadków po zakupie produktu jesteś zmuszony polegać na ciągłym wsparciu
+producenta. Na przykład jeśli kupisz Mercedesa i coś się w nim zepsuje,
+najpewniej będziesz musiał udać się do najbliższego autoryzowanego serwisu
+Mercedesa. W przypadku wolnego oprogramowania użytkownik końcowy nie tylko
+może samodzielnie naprawić błędy programu, ale też sprawdzić, czy program robi
+dokładnie to, co powinien. Przy oprogramowaniu własnościowym jest to
+zazwyczaj niemożliwe do zweryfikowania. Jeśli z programem własnościowym dzieje
+się coś złego, jesteś na łasce firmy, która za nim stoi.</li>
 </ul>
-<p>These are just some of the reasons why free software proponents choose to make
-their software free. You simply have to explore <a href="https://github.com/">GitHub</a>.
-It is the largest website for free software.</p>
-<h2 id="free-software-licences">Free software licences<a hidden class="anchor" aria-hidden="true" href="#free-software-licences">#</a></h2>
-<p>Contrary to proprietary licences, free software licences allow conditional
-access to the source code for everyone. Free software licences are applicable
-to all forms of media, but are typically used for software. The European Union
-maintains an <a href="https://joinup.ec.europa.eu/collection/eupl/solution/joinup-licensing-assistant/jla-find-and-compare-software-licenses">interactive
-list</a>
-of the various known free software licences. Here is a curated list of the
-three best licences that preserve the rights of both the author and end-users
-of their software:</p>
+<p>To tylko niektóre powody, dla których zwolennicy wolnego oprogramowania
+wybierają ten model. Wystarczy zajrzeć na <a href="https://github.com/">GitHuba</a> – to
+największy serwis z wolnym oprogramowaniem na świecie.</p>
+<h2 id="licencje-wolnego-oprogramowania">Licencje wolnego oprogramowania</h2>
+<p>W przeciwieństwie do licencji własnościowych, licencje wolnego oprogramowania
+dają każdemu warunkowy dostęp do kodu źródłowego. Licencje te można stosować
+do wszelkich rodzajów twórczości, ale zazwyczaj używa się ich dla
+oprogramowania. Unia Europejska prowadzi <a href="https://joinup.ec.europa.eu/collection/eupl/solution/joinup-licensing-assistant/jla-find-and-compare-software-licenses">interaktywną
+listę</a>
+różnych znanych licencji wolnego oprogramowania. Oto wyselekcjonowane
+zestawienie trzech najlepszych licencji, które chronią prawa zarówno autora,
+jak i użytkowników końcowych:</p>
 <ul>
 <li><strong><a href="https://www.gnu.org/licenses/gpl-3.0.en.html">GNU General Public License v3</a> (GPL-3.0)</strong>
 <ul>
-<li><strong>Can:</strong> Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty</li>
-<li><strong>Must:</strong> Incl. Copyright, State changes, Disclose source, Copyleft/Share a., Include licence</li>
+<li><strong>Można:</strong> Używanie/powielanie, Rozpowszechnianie, Modyfikowanie/łączenie, Użytek komercyjny, Korzystanie z patentów, Udzielanie gwarancji</li>
+<li><strong>Trzeba:</strong> Informacja o prawach autorskich, Wskazanie zmian, Ujawnienie kodu źródłowego, Copyleft / na tych samych warunkach, Dołączenie licencji</li>
 </ul>
 </li>
 <li><strong><a href="https://www.eupl.eu/1.2/en">European Union Public Licence 1.2</a> (EUPL-1.2)</strong>
 <ul>
-<li><strong>Can:</strong> Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty</li>
-<li><strong>Must:</strong> Incl. Copyright, Royalty free, State changes, Disclose source, Copyleft/Share a., SaaS/network, Include
-licence</li>
+<li><strong>Można:</strong> Używanie/powielanie, Rozpowszechnianie, Modyfikowanie/łączenie, Użytek komercyjny, Korzystanie z patentów, Udzielanie gwarancji</li>
+<li><strong>Trzeba:</strong> Informacja o prawach autorskich, Brak tantiem, Wskazanie zmian, Ujawnienie kodu źródłowego, Copyleft / na tych samych warunkach, SaaS/sieć, Dołączenie licencji</li>
 </ul>
 </li>
 <li><strong><a href="https://www.mozilla.org/en-US/MPL/">Mozilla Public License 2.0</a> (MPL-2.0)</strong>
 <ul>
-<li><strong>Can:</strong> Use/reproduce, Distribute, Modify/merge, Commercial use, Use patents, Place warranty</li>
-<li><strong>Must:</strong> Incl. Copyright, Disclose source, Copyleft/Share a., Lesser copyleft, Include licence</li>
+<li><strong>Można:</strong> Używanie/powielanie, Rozpowszechnianie, Modyfikowanie/łączenie, Użytek komercyjny, Korzystanie z patentów, Udzielanie gwarancji</li>
+<li><strong>Trzeba:</strong> Informacja o prawach autorskich, Ujawnienie kodu źródłowego, Copyleft / na tych samych warunkach, Słabszy copyleft, Dołączenie licencji</li>
 </ul>
 </li>
 </ul>
-<p>There are a few legally acknowledged, or &ldquo;correct,&rdquo; ways of licensing a
-program. To learn more about that, <a href="https://www.gnu.org/licenses/gpl-howto.html">read
-this</a>. Information on that page is
-applicable to any other licence you use for software. If you follow the
-directions, your software should be legally protected. Make your licence as
-easily visible as possible, so that both end-users and abusers understand that
-your rights are protected.</p>
-<h2 id="software-and-present-copyright-law">Software and present copyright law<a hidden class="anchor" aria-hidden="true" href="#software-and-present-copyright-law">#</a></h2>
-<p>If you do not care about the particulars of licensing, and want to secure your
-software, using the licences mentioned above is enough. Otherwise, there are
-important issues to be known with how licensing of software works with today&rsquo;s
-copyright law. As mentioned earlier, software is unusual as a medium, and
-copyright law was not designed to fairly process it &ndash; fairly for the consumer,
-anyway.</p>
-<p>The key to understanding free software licences is that they are an ugly
-jury-rig. A hack, if you will, of copyright law. It glues together modern
-demands of software and the Internet with old, rigid, outdated legislation from
-over one hundred years in the past. Here&rsquo;s what that means:</p>
-<p>Technically, the copyright holder of the Linux kernel is still Linus Torvalds.
-However, he, through the GNU General Public License 2.0 (GPL-2.0), allows
-conditional access to the kernel code. The biggest condition of the licence is
-that a person, who redistributes or performs a modification on the kernel, has
-to license his distribution or modification under the GPL-2.0 licence. In this
-way, all derivative versions of the kernel become licensed under the licence,
-because it is itself a licence term. This &ldquo;legal virality&rdquo; is how the kernel is
-legally protected, and retains its protection across all modifications. Where
-does Linus Torvalds as a copyright holder fit in this? That&rsquo;s the thing: he
-doesn&rsquo;t, at least not in any serious capacity. Him being a copyright holder is
-irrelevant, because the licence terms do not give him any special treatment.
-There is no clause that allows him to revoke licensed access to the kernel. The
-kernel is going to be free, forever.</p>
-<p>Yet, he is required to be a copyright holder, because legally the copyright
-holder cannot be &ldquo;nobody&rdquo;. It&rsquo;s simply a legal concept that does not exist in
-copyright law, as there was never a time in history where that was useful for
-any scenario.</p>
-<h2 id="idiotic-licensing">Idiotic licensing<a hidden class="anchor" aria-hidden="true" href="#idiotic-licensing">#</a></h2>
-<p>Not all licences are created equal, and you should be wary of certain ones.
-GPL-3.0, EUPL-1.2, and MPL-2.0 are the best, as they secure the largest amount
-of rights for both the author and the author&rsquo;s end-users. There are, however,
-licences that do none of these things. Here&rsquo;s a few of them, but the list is by
-no means exhaustive:</p>
+<p>Istnieje kilka prawnie uznanych – czyli „poprawnych” – sposobów licencjonowania
+programu. Aby dowiedzieć się więcej, <a href="https://www.gnu.org/licenses/gpl-howto.html">przeczytaj ten
+poradnik</a>. Zawarte tam wskazówki
+odnoszą się do każdej innej licencji, której używasz do oprogramowania. Jeśli
+zastosujesz się do tych zaleceń, twój program powinien być prawnie
+zabezpieczony. Zadbaj o to, aby licencja była jak najlepiej widoczna, tak by
+zarówno użytkownicy końcowi, jak i osoby próbujące nadużywać twojej pracy
+rozumieli, że twoje prawa są chronione.</p>
+<h2 id="oprogramowanie-a-współczesne-prawo-autorskie">Oprogramowanie a współczesne prawo autorskie</h2>
+<p>Jeśli nie obchodzą cię szczegóły licencjonowania i chcesz po prostu
+zabezpieczyć swój program, użycie jednej z wymienionych wyżej licencji w
+zupełności wystarczy. W przeciwnym razie warto znać istotne problemy wynikające
+z tego, jak licencjonowanie oprogramowania funkcjonuje w ramach dzisiejszego
+prawa autorskiego. Jak wspomniałem wcześniej, oprogramowanie jest nietypowym
+medium, a prawo autorskie nie zostało zaprojektowane tak, by traktować je
+sprawiedliwie – przynajmniej sprawiedliwie z perspektywy odbiorcy.</p>
+<p>Kluczem do zrozumienia licencji wolnego oprogramowania jest świadomość, że to
+niezdarna prowizorka. Swoisty hak na prawo autorskie. Skleja ona współczesne
+potrzeby programowania i internetu ze starymi, sztywnymi, przestarzałymi
+przepisami sprzed ponad stu lat. Oto co to oznacza w praktyce:</p>
+<p>Technicznie rzecz biorąc, właścicielem praw autorskich do jądra Linux wciąż
+jest Linus Torvalds. Jednak za pośrednictwem licencji GNU General Public
+License 2.0 (GPL-2.0) udziela on warunkowego dostępu do kodu jądra.
+Najważniejszym warunkiem tej licencji jest to, że każda osoba rozpowszechniająca
+lub modyfikująca jądro musi udostępniać swoją wersję lub modyfikacje również
+na licencji GPL-2.0. W ten sposób wszystkie wersje pochodne jądra automatycznie
+podlegają tej samej licencji, bo wymaga tego sama treść umowy licencyjnej. Ta
+„prawna wirusowość” sprawia, że jądro jest chronione i zachowuje tę ochronę
+przy wszelkich kolejnych modyfikacjach. Jaką rolę w tym wszystkim odgrywa Linus
+Torvalds jako właściciel praw autorskich? Właśnie o to chodzi, że żadną – a
+przynajmniej żadną istotną. Fakt posiadania przez niego praw autorskich nie ma
+znaczenia, bo warunki licencji nie dają mu żadnych specjalnych przywilejów. Nie
+ma tam klauzuli pozwalającej mu cofnąć udzieloną licencję na dostęp do jądra.
+Linux pozostanie wolny na zawsze.</p>
+<p>A mimo to musi figurować jako właściciel praw autorskich, ponieważ z prawnego
+punktu widzenia właścicielem praw nie może być „nikt”. Taka koncepcja po
+prostu nie istnieje w prawie autorskim – nigdy wcześniej w historii nie była
+potrzebna w żadnym scenariuszu.</p>
+<h2 id="idiotyczne-licencje">Idiotyczne licencje</h2>
+<p>Nie wszystkie licencje są sobie równe i na niektóre powinieneś uważać.
+GPL-3.0, EUPL-1.2 i MPL-2.0 są najlepsze, ponieważ gwarantują najszerszy
+zakres praw zarówno autorowi, jak i użytkownikom końcowym. Istnieją jednak
+licencje, które nie robią żadnej z tych rzeczy. Oto kilka z nich, choć lista ta
+w żadnym razie nie jest wyczerpująca:</p>
 <ul>
 <li>Apache License, Version 2.0</li>
 <li>BSD Zero Clause License</li>
-<li>BSD 2-Clause &ldquo;Simplified&rdquo; License</li>
+<li>BSD 2-Clause „Simplified” License</li>
 <li>BSD 3-Clause Clear License</li>
 <li>MIT License</li>
 </ul>
-<p>What is wrong with these licences? The issue is rather simple: the terms of
-these licences <em>do not</em> include that all modifications of the software fall
-under terms of the same licence. What this means is that if one were to for
-instance take code licensed under MIT License, and perform modifications on it,
-one would be allowed to apply <em>all</em> modifications under <em>any</em> licence;
-regardless of whether they&rsquo;re proprietary or not. This is what&rsquo;s called a
-<em>permissive licence</em>, or <em>idiotic licence</em>, because it misses <a href="https://www.gnu.org/philosophy/open-source-misses-the-point.en.html">the entire
-point</a> of
-making a software&rsquo;s source open to begin with. Put another way, they are simply
-not free software. They do not fit the definition of free software.</p>
-<p>To underline how catastrophically useless an idiotic licence can be, one should
-look no further than the story of Andrew Tanenbaum and his MINIX venture. MINIX
-is an operating system, and was licensed under some form of BSD licence and, to
-Tanenbaum&rsquo;s utter obliviousness, was used by Intel in their <a href="https://www.fsf.org/blogs/sysadmin/the-management-engine-an-attack-on-computer-users-freedom">Management
+<p>Co jest nie tak z tymi licencjami? Problem jest dość prosty: ich warunki <em>nie
+wymagają</em>, aby wszystkie modyfikacje programu podlegały tej samej licencji.
+Oznacza to, że jeśli ktoś weźmie na przykład kod na licencji MIT i wprowadzi
+do niego zmiany, może objąć <em>wszystkie</em> swoje modyfikacje <em>dowolną</em> licencją –
+niezależnie od tego, czy będzie ona własnościowa, czy nie. Nazywa się to
+<em>licencją permisywną</em> albo <em>idiotyczną licencją</em>, ponieważ gubi ona <a href="https://www.gnu.org/philosophy/open-source-misses-the-point.en.html">cały
+sens</a>
+otwierania kodu źródłowego. Inaczej mówiąc, takie programy po prostu nie są
+wolnym oprogramowaniem. Nie spełniają definicji wolnego oprogramowania.</p>
+<p>Aby unaocznić, jak katastrofalnie bezużyteczna potrafi być idiotyczna
+licencja, wystarczy spojrzeć na historię Andrew Tanenbauma i jego projektu
+MINIX. MINIX to system operacyjny udostępniony na jednej z odmian licencji BSD
+i – przy całkowitej nieświadomości Tanenbauma – został wykorzystany przez firmę
+Intel w jej układzie <a href="https://www.fsf.org/blogs/sysadmin/the-management-engine-an-attack-on-computer-users-freedom">Management
 Engine</a>.
-The Management Engine, or ME for short, is a micro operating system that runs
-on any modern Intel CPU. Nobody knows what it does, and theoretically can be
-used by governments or sufficiently savvy hackers to steal cryptographic keys,
-or do other nefarious things no sane person would consent to. Intel was
-entirely justified in appropriating MINIX to build ME from. None of the terms
-in the BSD licence force Intel to reveal source, its modifications, or even
-license modifications under the same licence. Tanenbaum did not even know that
-MINIX was used for this purpose until several years after the fact.</p>
-<p>Tanenbaum has been in personal conflict on this issue, since he got to know
-that MINIX is now world&rsquo;s leading spyware. He regrets choosing an idiotic
-licence to license his software, but occasionally copes with the catastrophic,
-ill-advised decision as being inevitable:</p>
+Management Engine, w skrócie ME, to mikrosystem operacyjny działający na
+każdym współczesnym procesorze Intela. Nikt nie wie, co dokładnie robi, a
+teoretycznie może być używany przez rządy lub wystarczająco biegłych hakerów
+do wykradania kluczy kryptograficznych bądź innych niecnych działań, na które
+żaden zdrowy na umyśle człowiek by się nie zgodził. Intel miał pełne prawo
+wykorzystać MINIX-a do zbudowania na nim ME. Żaden zapis licencji BSD nie zmusza
+Intela do ujawnienia kodu źródłowego, swoich poprawek ani nawet licencjonowania
+zmian na tej samej licencji. Tanenbaum nie miał pojęcia, że MINIX został użyty
+do tego celu, aż do kilku lat po fakcie.</p>
+<p>Tanenbaum odczuwał z tego powodu wewnętrzny konflikt, odkąd dowiedział się, że
+MINIX stał się czołowym narzędziem szpiegowskim na świecie. Żałuje wyboru
+idiotycznej licencji dla swojego oprogramowania, choć niekiedy próbuje
+tłumaczyć tę katastrofalną, nieprzemyślaną decyzję jako coś nieuniknionego:</p>
 <blockquote>
-<p>Many people (including me) don&rsquo;t like the idea of an all-powerful management
-engine in there at all (since it is a possible security hole and a dangerous
-idea in the first place), but that is Intel&rsquo;s business decision and a
-separate issue from the code it runs. A company as big as Intel could
-obviously write its own OS if it had to.</p>
+<p>Wielu ludziom (w tym mnie) w ogóle nie podoba się pomysł istnienia tam
+wszechpotężnego modułu zarządzającego (ponieważ to potencjalna luka
+bezpieczeństwa i już u podstaw niebezpieczny pomysł), ale to decyzja
+biznesowa Intela i osobna kwestia względem samego kodu, na którym działa.
+Tak duża firma jak Intel z pewnością napisałaby własny system operacyjny,
+gdyby musiała.</p>
 <p>&mdash; Andrew Tanenbaum</p>
 </blockquote>
-<p>Tanenbaum is correct in that Intel would, at some point, write their own
-operating system to become hardware-level spyware on all of their products, but
-it doesn&rsquo;t change the fact that one person is responsible for the origin of ME:
-Tanenbaum. If MINIX had been licensed under, for example, GPL-3.0, Intel would
-have been forced to disclose source code of ME, all of its modifications,
-reveal Tanenbaum as the copyright holder, and many other important conditions.
-If Intel did not wish to face this immense legal liability, they would have
-been forced to spend their own cash, time, and manpower to develop a new,
-proprietary alternative. It would have been a lot of money, but, because of
-Tanenbaum, they were spared all of that. Very cool, Tanenbaum.</p>
-<p>All in all, everyone who develops any kind of software has to avoid idiotic
-licences. MIT Licence is <a href="https://github.blog/2015-03-09-open-source-license-usage-on-github-com/">the most commonly
-used</a>
-licence, which should speak for itself of how serious legal illiteracy is in
-software engineering. Do not make the same mistake, and pick an appropriate
-licence for your work.</p>
-
-
-  </div>
-
-  <footer class="post-footer">
-    <ul class="post-tags">
-      <li><a href="https://maxwelljensen.eu/tags/guide/">Guide</a></li>
-      <li><a href="https://maxwelljensen.eu/tags/software/">Software</a></li>
-    </ul>
-<nav class="paginav">
-  <a class="prev" href="https://maxwelljensen.eu/testimonial/marco_hoyvang/">
-    <span class="title">« Prev</span>
-    <br>
-    <span>Student at Network and IT Security programme at Noroff</span>
-  </a>
-</nav>
-
-
-<ul class="share-buttons">
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on x"
-            href="https://x.com/intent/tweet/?text=Licensing%20for%20Beginners&amp;url=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f&amp;hashtags=guide%2csoftware">
-            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M512 62.554 L 512 449.446 C 512 483.97 483.97 512 449.446 512 L 62.554 512 C 28.03 512 0 483.97 0 449.446 L 0 62.554 C 0 28.03 28.029 0 62.554 0 L 449.446 0 C 483.971 0 512 28.03 512 62.554 Z M 269.951 190.75 L 182.567 75.216 L 56 75.216 L 207.216 272.95 L 63.9 436.783 L 125.266 436.783 L 235.9 310.383 L 332.567 436.783 L 456 436.783 L 298.367 228.367 L 432.367 75.216 L 371.033 75.216 Z M 127.633 110 L 164.101 110 L 383.481 400.065 L 349.5 400.065 Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on linkedin"
-            href="https://www.linkedin.com/shareArticle?mini=true&amp;url=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f&amp;title=Licensing%20for%20Beginners&amp;summary=Licensing%20for%20Beginners&amp;source=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f">
-            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-288.985,423.278l0,-225.717l-75.04,0l0,225.717l75.04,0Zm270.539,0l0,-129.439c0,-69.333 -37.018,-101.586 -86.381,-101.586c-39.804,0 -57.634,21.891 -67.617,37.266l0,-31.958l-75.021,0c0.995,21.181 0,225.717 0,225.717l75.02,0l0,-126.056c0,-6.748 0.486,-13.492 2.474,-18.315c5.414,-13.475 17.767,-27.434 38.494,-27.434c27.135,0 38.007,20.707 38.007,51.037l0,120.768l75.024,0Zm-307.552,-334.556c-25.674,0 -42.448,16.879 -42.448,39.002c0,21.658 16.264,39.002 41.455,39.002l0.484,0c26.165,0 42.452,-17.344 42.452,-39.002c-0.485,-22.092 -16.241,-38.954 -41.943,-39.002Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on reddit"
-            href="https://reddit.com/submit?url=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f&title=Licensing%20for%20Beginners">
-            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-3.446,265.638c0,-22.964 -18.616,-41.58 -41.58,-41.58c-11.211,0 -21.361,4.457 -28.841,11.666c-28.424,-20.508 -67.586,-33.757 -111.204,-35.278l18.941,-89.121l61.884,13.157c0.756,15.734 13.642,28.29 29.56,28.29c16.407,0 29.706,-13.299 29.706,-29.701c0,-16.403 -13.299,-29.702 -29.706,-29.702c-11.666,0 -21.657,6.792 -26.515,16.578l-69.105,-14.69c-1.922,-0.418 -3.939,-0.042 -5.585,1.036c-1.658,1.073 -2.811,2.761 -3.224,4.686l-21.152,99.438c-44.258,1.228 -84.046,14.494 -112.837,35.232c-7.468,-7.164 -17.589,-11.591 -28.757,-11.591c-22.965,0 -41.585,18.616 -41.585,41.58c0,16.896 10.095,31.41 24.568,37.918c-0.639,4.135 -0.99,8.328 -0.99,12.576c0,63.977 74.469,115.836 166.33,115.836c91.861,0 166.334,-51.859 166.334,-115.836c0,-4.218 -0.347,-8.387 -0.977,-12.493c14.564,-6.47 24.735,-21.034 24.735,-38.001Zm-119.474,108.193c-20.27,20.241 -59.115,21.816 -70.534,21.816c-11.428,0 -50.277,-1.575 -70.522,-21.82c-3.007,-3.008 -3.007,-7.882 0,-10.889c3.003,-2.999 7.882,-3.003 10.885,0c12.777,12.781 40.11,17.317 59.637,17.317c19.522,0 46.86,-4.536 59.657,-17.321c3.016,-2.999 7.886,-2.995 10.885,0.008c3.008,3.011 3.003,7.882 -0.008,10.889Zm-5.23,-48.781c-16.373,0 -29.701,-13.324 -29.701,-29.698c0,-16.381 13.328,-29.714 29.701,-29.714c16.378,0 29.706,13.333 29.706,29.714c0,16.374 -13.328,29.698 -29.706,29.698Zm-160.386,-29.702c0,-16.381 13.328,-29.71 29.714,-29.71c16.369,0 29.689,13.329 29.689,29.71c0,16.373 -13.32,29.693 -29.689,29.693c-16.386,0 -29.714,-13.32 -29.714,-29.693Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on facebook"
-            href="https://facebook.com/sharer/sharer.php?u=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f">
-            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-106.468,0l0,-192.915l66.6,0l12.672,-82.621l-79.272,0l0,-53.617c0,-22.603 11.073,-44.636 46.58,-44.636l36.042,0l0,-70.34c0,0 -32.71,-5.582 -63.982,-5.582c-65.288,0 -107.96,39.569 -107.96,111.204l0,62.971l-72.573,0l0,82.621l72.573,0l0,192.915l-191.104,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on whatsapp"
-            href="https://api.whatsapp.com/send?text=Licensing%20for%20Beginners%20-%20https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f">
-            <svg version="1.1" viewBox="0 0 512 512" xml:space="preserve" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M449.446,0c34.525,0 62.554,28.03 62.554,62.554l0,386.892c0,34.524 -28.03,62.554 -62.554,62.554l-386.892,0c-34.524,0 -62.554,-28.03 -62.554,-62.554l0,-386.892c0,-34.524 28.029,-62.554 62.554,-62.554l386.892,0Zm-58.673,127.703c-33.842,-33.881 -78.847,-52.548 -126.798,-52.568c-98.799,0 -179.21,80.405 -179.249,179.234c-0.013,31.593 8.241,62.428 23.927,89.612l-25.429,92.884l95.021,-24.925c26.181,14.28 55.659,21.807 85.658,21.816l0.074,0c98.789,0 179.206,-80.413 179.247,-179.243c0.018,-47.895 -18.61,-92.93 -52.451,-126.81Zm-126.797,275.782l-0.06,0c-26.734,-0.01 -52.954,-7.193 -75.828,-20.767l-5.441,-3.229l-56.386,14.792l15.05,-54.977l-3.542,-5.637c-14.913,-23.72 -22.791,-51.136 -22.779,-79.287c0.033,-82.142 66.867,-148.971 149.046,-148.971c39.793,0.014 77.199,15.531 105.329,43.692c28.128,28.16 43.609,65.592 43.594,105.4c-0.034,82.149 -66.866,148.983 -148.983,148.984Zm81.721,-111.581c-4.479,-2.242 -26.499,-13.075 -30.604,-14.571c-4.105,-1.495 -7.091,-2.241 -10.077,2.241c-2.986,4.483 -11.569,14.572 -14.182,17.562c-2.612,2.988 -5.225,3.364 -9.703,1.12c-4.479,-2.241 -18.91,-6.97 -36.017,-22.23c-13.314,-11.876 -22.304,-26.542 -24.916,-31.026c-2.612,-4.484 -0.279,-6.908 1.963,-9.14c2.016,-2.007 4.48,-5.232 6.719,-7.847c2.24,-2.615 2.986,-4.484 4.479,-7.472c1.493,-2.99 0.747,-5.604 -0.374,-7.846c-1.119,-2.241 -10.077,-24.288 -13.809,-33.256c-3.635,-8.733 -7.327,-7.55 -10.077,-7.688c-2.609,-0.13 -5.598,-0.158 -8.583,-0.158c-2.986,0 -7.839,1.121 -11.944,5.604c-4.105,4.484 -15.675,15.32 -15.675,37.364c0,22.046 16.048,43.342 18.287,46.332c2.24,2.99 31.582,48.227 76.511,67.627c10.685,4.615 19.028,7.371 25.533,9.434c10.728,3.41 20.492,2.929 28.209,1.775c8.605,-1.285 26.499,-10.833 30.231,-21.295c3.732,-10.464 3.732,-19.431 2.612,-21.298c-1.119,-1.869 -4.105,-2.99 -8.583,-5.232Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on telegram"
-            href="https://telegram.me/share/url?text=Licensing%20for%20Beginners&amp;url=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f">
-            <svg version="1.1" xml:space="preserve" viewBox="2 2 28 28" height="30px" width="30px" fill="currentColor">
-                <path
-                    d="M26.49,29.86H5.5a3.37,3.37,0,0,1-2.47-1,3.35,3.35,0,0,1-1-2.47V5.48A3.36,3.36,0,0,1,3,3,3.37,3.37,0,0,1,5.5,2h21A3.38,3.38,0,0,1,29,3a3.36,3.36,0,0,1,1,2.46V26.37a3.35,3.35,0,0,1-1,2.47A3.38,3.38,0,0,1,26.49,29.86Zm-5.38-6.71a.79.79,0,0,0,.85-.66L24.73,9.24a.55.55,0,0,0-.18-.46.62.62,0,0,0-.41-.17q-.08,0-16.53,6.11a.59.59,0,0,0-.41.59.57.57,0,0,0,.43.52l4,1.24,1.61,4.83a.62.62,0,0,0,.63.43.56.56,0,0,0,.4-.17L16.54,20l4.09,3A.9.9,0,0,0,21.11,23.15ZM13.8,20.71l-1.21-4q8.72-5.55,8.78-5.55c.15,0,.23,0,.23.16a.18.18,0,0,1,0,.06s-2.51,2.3-7.52,6.8Z" />
-            </svg>
-        </a>
-    </li>
-    <li>
-        <a target="_blank" rel="noopener noreferrer" aria-label="share Licensing for Beginners on ycombinator"
-            href="https://news.ycombinator.com/submitlink?t=Licensing%20for%20Beginners&u=https%3a%2f%2fmaxwelljensen.eu%2fposts%2flicensing_for_beginners%2f">
-            <svg version="1.1" xml:space="preserve" width="30px" height="30px" viewBox="0 0 512 512" fill="currentColor"
-                xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape">
-                <path
-                    d="M449.446 0C483.971 0 512 28.03 512 62.554L512 449.446C512 483.97 483.97 512 449.446 512L62.554 512C28.03 512 0 483.97 0 449.446L0 62.554C0 28.03 28.029 0 62.554 0L449.446 0ZM183.8767 87.9921H121.8427L230.6673 292.4508V424.0079H281.3328V292.4508L390.1575 87.9921H328.1233L256 238.2489z" />
-            </svg>
-        </a>
-    </li>
-</ul>
-
-  </footer><script src="https://giscus.app/client.js"
-        data-repo="maxwelljens/giscus"
-        data-repo-id="R_kgDONvaPWw"
-        data-category="General"
-        data-category-id="DIC_kwDONvaPW84CmVXm"
-        data-mapping="pathname"
-        data-strict="0"
-        data-reactions-enabled="1"
-        data-emit-metadata="0"
-        data-input-position="top"
-        data-theme="gruvbox"
-        data-lang="en"
-        crossorigin="anonymous"
-        async>
-</script>
-
-</article>
-    </main>
-    
-<footer class="footer">
-        <span>© Maxwell Jensen</span> · 
-
-    <span>
-        Powered by
-        <a href="https://gohugo.io/" rel="noopener noreferrer" target="_blank">Hugo</a> &
-        <a href="https://github.com/adityatelange/hugo-PaperMod/" rel="noopener" target="_blank">PaperMod</a>
-    </span>
-</footer>
-<a href="#top" aria-label="go to top" title="Go to Top (Alt + G)" class="top-link" id="top-link" accesskey="g">
-    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 12 6" fill="currentColor">
-        <path d="M12 6H0l6-6z" />
-    </svg>
+<p>Tanenbaum ma rację, że Intel w którymś momencie napisałby własny system
+operacyjny, by uczynić z niego sprzętowy program szpiegujący na wszystkich
+swoich produktach, ale nie zmienia to faktu, że za narodziny ME odpowiada jedna
+osoba: Tanenbaum. Gdyby MINIX był objęty na przykład licencją GPL-3.0, Intel
+byłby zmuszony ujawnić kod źródłowy ME, wszystkie wprowadzone modyfikacje,
+wskazać Tanenbauma jako właściciela praw autorskich oraz spełnić wiele innych
+ważnych wymogów. Gdyby Intel nie chciał brać na siebie tak ogromnego ryzyka
+prawnego, musiałby wydać własne pieniądze, czas i zasoby ludzkie na stworzenie
+nowej, własnościowej alternatywy od zera. Kosztowałoby to mnóstwo pieniędzy,
+ale dzięki Tanenbaumowi zaoszczędzili sobie tego wszystkiego. Brawo,
+Tanenbaum.</p>
+<p>Podsumowując, każdy, kto tworzy jakiekolwiek oprogramowanie, musi unikać
+idiotycznych licencji. Licencja MIT jest <a href="https://github.blog/2015-03-09-open-source-license-usage-on-github-com/">najczęściej
+stosowaną</a>
+licencją, co samo w sobie dobitnie świadczy o tym, jak poważnym problemem w
+inżynierii oprogramowania jest analfabetyzm prawny. Nie popełniaj tego samego
+błędu i wybierz dla swojej pracy odpowiednią licencję.</p>
+</div>
+    </div>
+    <footer class="article-footer">
+      <div class="article-footer-tags">
+        <p class="footer-label">Tagi</p>
+        <ul class="tag-grid article-tag-grid">
+          <li><a class="tag-card" href="/tags/poradnik/">
+  <span class="tag-watermark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></svg></span>
+  <span class="tag-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" /> <path d="m16.24 7.76-1.804 5.411a2 2 0 0 1-1.265 1.265L7.76 16.24l1.804-5.411a2 2 0 0 1 1.265-1.265z" /></svg></span>
+  <span class="tag-name">Poradnik</span>
+  <span class="tag-number">1</span>
 </a>
-<div class="bg-element"></div>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
-  const toc = document.querySelector(".floating-toc");
-  if (!toc) return;
+</li>
+          <li><a class="tag-card" href="/tags/oprogramowanie/">
+  <span class="tag-watermark" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="m16 18 6-6-6-6" /> <path d="m8 6-6 6 6 6" /></svg></span>
+  <span class="tag-symbol" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="m16 18 6-6-6-6" /> <path d="m8 6-6 6 6 6" /></svg></span>
+  <span class="tag-name">Oprogramowanie</span>
+  <span class="tag-number">2</span>
+</a>
+</li>
+        </ul>
+      </div>
+      <nav class="article-nav" aria-label="Paginacja"><span></span>
+        <a class="article-nav-link article-nav-next" href="/posts/norway_vs_eu/">
+          <span class="article-nav-label">Następny</span>
+          <span class="article-nav-title">Norwegia kontra UE: strzał we własną stopę?</span>
+        </a>
+      </nav>
+    </footer>
+  </article>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-brand"><a class="brand" href="/" aria-label="Maxwell Jensen — Start">
+  <span class="brand-mark" aria-hidden="true">
+    <img class="brand-logo brand-logo-light" src="/favicon/favicon.svg" alt="" width="32" height="32">
+    <img class="brand-logo brand-logo-dark" src="/favicon/favicon-dark.svg" alt="" width="32" height="32">
+  </span>
+  <span class="brand-text">Maxwell Jensen</span>
+</a>
 
-  const tocLinks = toc.querySelectorAll('a[href^="#"]');
-  if (tocLinks.length === 0) return;
+      <p class="footer-note">Zbudowane z Hugo i Tailwind CSS.</p>
+    </div>
+    <nav class="footer-col" aria-label="Nawigacja w stopce">
+      <p class="footer-label">Nawigacja główna</p>
+      <ul class="footer-list">
+        <li><a href="/">Start</a></li>
+        <li><a href="/posts/">Teksty</a></li>
+        <li><a href="/doswiadczenie/">Doświadczenie</a></li>
+        <li><a href="/szukaj/">Szukaj</a></li>
+        <li><a href="/tags/">Tagi</a></li>
+        <li><a href="/index.xml">Kanał RSS</a></li>
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <p class="footer-label">Linki zewnętrzne</p>
+      <ul class="footer-list footer-socials">
+        <li>
+          <a href="https://www.linkedin.com/in/maxwelljensen/" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></svg>
+            <span>LinkedIn</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/48726777465" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>
+            <span>WhatsApp</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/maxwelljens" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /></svg>
+            <span>GitHub</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>© 2026 Maxwell Jensen</p>
+    <a class="footer-top" href="#top">
+      <span>Do góry</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs rotate-up" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg>
+    </a>
+  </div>
+</footer>
 
-  const headingIds = Array.from(tocLinks).map((link) => link.getAttribute("href").substring(1));
-  const headings = headingIds.map((id) => document.getElementById(decodeURIComponent(id))).filter(Boolean);
-  if (headings.length === 0) return;
-
-  let currentActiveLink = null;
-  let isHashNavigation = false;
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      if (isHashNavigation) return;
-
-      const visibleHeadings = entries.filter((entry) => entry.isIntersecting).map((entry) => entry.target);
-      if (visibleHeadings.length === 0) return;
-
-      const topMostHeading = visibleHeadings.reduce((closest, heading) => {
-        const headingTop = heading.getBoundingClientRect().top;
-        const closestTop = closest.getBoundingClientRect().top;
-        return Math.abs(headingTop) < Math.abs(closestTop) ? heading : closest;
-      });
-
-      const targetId = encodeURIComponent(topMostHeading.id).toLowerCase();
-      const targetLink = toc.querySelector(`a[href="#${targetId}"]`);
-
-      if (targetLink && targetLink !== currentActiveLink) {
-        if (currentActiveLink) {
-          currentActiveLink.classList.remove("active-toc-link");
-        }
-        targetLink.classList.add("active-toc-link");
-        currentActiveLink = targetLink;
-      }
-    },
-    {
-      rootMargin: "-20px 0px -60% 0px", 
-      threshold:[0, 0.1, 0.5, 1],
-    }
-  );
-
-  headings.forEach((heading) => observer.observe(heading));
-
-  function handleHashNavigation() {
-    const hash = window.location.hash; 
-    if (hash) {
-      const targetLink = toc.querySelector(`a[href="${hash}"]`);
-      if (targetLink) {
-        isHashNavigation = true;
-        if (currentActiveLink) {
-          currentActiveLink.classList.remove("active-toc-link");
-        }
-        targetLink.classList.add("active-toc-link");
-        currentActiveLink = targetLink;
-        setTimeout(() => { isHashNavigation = false; }, 500);
-      }
-    }
-  }
-
-  window.addEventListener("hashchange", handleHashNavigation);
-  setTimeout(handleHashNavigation, 100);
-});
-</script>
-
-
-<script>
-    let menu = document.getElementById('menu')
-    if (menu) {
-        menu.scrollLeft = localStorage.getItem("menu-scroll-position");
-        menu.onscroll = function () {
-            localStorage.setItem("menu-scroll-position", menu.scrollLeft);
-        }
-    }
-
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-        anchor.addEventListener("click", function (e) {
-            e.preventDefault();
-            var id = this.getAttribute("href").substr(1);
-            if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView({
-                    behavior: "smooth"
-                });
-            } else {
-                document.querySelector(`[id='${decodeURIComponent(id)}']`).scrollIntoView();
-            }
-            if (id === "top") {
-                history.replaceState(null, null, " ");
-            } else {
-                history.pushState(null, null, `#${id}`);
-            }
-        });
-    });
-
-</script>
-<script>
-    var mybutton = document.getElementById("top-link");
-    window.onscroll = function () {
-        if (document.body.scrollTop > 800 || document.documentElement.scrollTop > 800) {
-            mybutton.style.visibility = "visible";
-            mybutton.style.opacity = "1";
-        } else {
-            mybutton.style.visibility = "hidden";
-            mybutton.style.opacity = "0";
-        }
-    };
-
-</script>
-<script>
-    document.getElementById("theme-toggle").addEventListener("click", () => {
-        if (document.body.className.includes("dark")) {
-            document.body.classList.remove('dark');
-            localStorage.setItem("pref-theme", 'light');
-        } else {
-            document.body.classList.add('dark');
-            localStorage.setItem("pref-theme", 'dark');
-        }
-    })
-
-</script>
-<script>
-    document.querySelectorAll('pre > code').forEach((codeblock) => {
-        const container = codeblock.parentNode.parentNode;
-
-        const copybutton = document.createElement('button');
-        copybutton.classList.add('copy-code');
-        copybutton.innerHTML = 'copy';
-
-        function copyingDone() {
-            copybutton.innerHTML = 'copied!';
-            setTimeout(() => {
-                copybutton.innerHTML = 'copy';
-            }, 2000);
-        }
-
-        copybutton.addEventListener('click', (cb) => {
-            if ('clipboard' in navigator) {
-                navigator.clipboard.writeText(codeblock.textContent);
-                copyingDone();
-                return;
-            }
-
-            const range = document.createRange();
-            range.selectNodeContents(codeblock);
-            const selection = window.getSelection();
-            selection.removeAllRanges();
-            selection.addRange(range);
-            try {
-                document.execCommand('copy');
-                copyingDone();
-            } catch (e) { };
-            selection.removeRange(range);
-        });
-
-        if (container.classList.contains("highlight")) {
-            container.appendChild(copybutton);
-        } else if (container.parentNode.firstChild == container) {
-            
-        } else if (codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.nodeName == "TABLE") {
-            
-            codeblock.parentNode.parentNode.parentNode.parentNode.parentNode.appendChild(copybutton);
-        } else {
-            
-            codeblock.parentNode.appendChild(copybutton);
-        }
-    });
-</script>
+  <script src="/js/site.min.36696696a158940e22f24cfa65ff7ad32d289829be90dd33716384c1e71296fd.js" integrity="sha256-NmlmlqFYlA4i8kz6Zf960y0omCm&#43;kN0zcWOEwecSlv0=" defer></script>
 </body>
-
 </html>

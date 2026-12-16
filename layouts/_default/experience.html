@@ -1,0 +1,134 @@
+{{ define "main" }}
+{{- $data := index hugo.Data.cv site.Language.Lang -}}
+{{- $recs := hugo.Data.recommendations -}}
+<main id="main" class="shell page experience-page">
+  <header class="page-header">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{- with .Params.lead }}
+    <p class="page-lead">{{ . | plainify | htmlUnescape }}</p>
+    {{- end }}
+  </header>
+
+  <section class="cv-section" aria-labelledby="work-heading">
+    <h2 id="work-heading" class="cv-heading">
+      <span class="cv-index" aria-hidden="true">01</span>
+      <span>{{ i18n "work" }}</span>
+    </h2>
+    <ol class="cv-list">
+      {{- range $data.work }}
+      {{- $company := .company -}}
+      {{- $start := time.Format "2006.01" (time.AsTime .start) -}}
+      {{- $end := "" -}}
+      {{- with .end }}{{ $end = time.Format "2006.01" (time.AsTime .) }}{{ end -}}
+      <li class="cv-item">
+        <div class="cv-side">
+          {{- with .logo }}
+          <img class="cv-logo" src="{{ . }}" alt="" width="48" height="48" loading="lazy">
+          {{- end }}
+          <p class="cv-date">
+            <time datetime="{{ time.Format "2006-01-02" (time.AsTime .start) }}">{{ $start }}</time>
+            <span aria-hidden="true">—</span>
+            {{- if $end }}
+            <time datetime="{{ time.Format "2006-01-02" (time.AsTime .end) }}">{{ $end }}</time>
+            {{- else }}
+            <span>{{ i18n "present" }}</span>
+            {{- end }}
+          </p>
+        </div>
+        <div class="cv-main">
+          <h3 class="cv-title">
+            {{- with .url -}}
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $company }}</a>
+            {{- else -}}
+            {{ $company }}
+            {{- end -}}
+          </h3>
+          <p class="cv-role">{{ .role }}</p>
+          {{- with .description }}
+          <p class="cv-desc">{{ . }}</p>
+          {{- end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <section class="cv-section" aria-labelledby="education-heading">
+    <h2 id="education-heading" class="cv-heading">
+      <span class="cv-index" aria-hidden="true">02</span>
+      <span>{{ i18n "education" }}</span>
+    </h2>
+    <ol class="cv-list">
+      {{- range $data.education }}
+      {{- $institution := .institution -}}
+      {{- $grade := .grade -}}
+      <li class="cv-item">
+        <div class="cv-side">
+          {{- with .logo }}
+          <img class="cv-logo" src="{{ . }}" alt="" width="48" height="48" loading="lazy">
+          {{- end }}
+          <p class="cv-date">
+            <time datetime="{{ time.Format "2006-01-02" (time.AsTime .start) }}">{{ time.Format "2006" (time.AsTime .start) }}</time>
+            <span aria-hidden="true">—</span>
+            {{- with .end }}
+            <time datetime="{{ time.Format "2006-01-02" (time.AsTime .) }}">{{ time.Format "2006" (time.AsTime .) }}</time>
+            {{- else }}
+            <span>{{ i18n "present" }}</span>
+            {{- end }}
+          </p>
+        </div>
+        <div class="cv-main">
+          <h3 class="cv-title">
+            {{- with .url -}}
+            <a href="{{ . }}" target="_blank" rel="noopener noreferrer">{{ $institution }}</a>
+            {{- else -}}
+            {{ $institution }}
+            {{- end -}}
+          </h3>
+          <p class="cv-role">{{ .field }}</p>
+          {{- if or .degree $grade }}
+          <p class="cv-degree">
+            {{- with .degree }}<span>{{ . }}</span>{{ end -}}
+            {{- with $grade }}<span class="cv-grade">{{ i18n "grade" }}: {{ . }}</span>{{ end -}}
+          </p>
+          {{- end }}
+          {{- with .description }}
+          <p class="cv-desc">{{ . }}</p>
+          {{- end }}
+        </div>
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  {{- with $recs }}
+  <section class="cv-section recommendations" aria-labelledby="recommendations-heading">
+    <h2 id="recommendations-heading" class="cv-heading">
+      <span class="cv-index" aria-hidden="true">03</span>
+      <span>{{ i18n "recommendations" }}</span>
+    </h2>
+    <div class="rec-grid">
+      {{- range . }}
+      {{- $person := .name -}}
+      <figure class="rec-card">
+        <span class="rec-quote-mark" aria-hidden="true">{{ partial "icon.html" (dict "name" "quote" "class" "icon") }}</span>
+        <blockquote class="rec-quote">{{ .quote | markdownify }}</blockquote>
+        <figcaption class="rec-author">
+          <img class="rec-avatar" src="{{ .image }}" alt="" width="52" height="52" loading="lazy">
+          <div class="rec-person">
+            <span class="rec-name">{{ .name }}</span>
+            <span class="rec-title">{{ .title }}</span>
+          </div>
+          {{- with .url }}
+          <a class="rec-link" href="{{ . }}" target="_blank" rel="noopener noreferrer" aria-label="{{ i18n "recommendation_profile" }}: {{ $person }}" title="{{ i18n "recommendation_profile" }}">
+            {{ partial "icon.html" (dict "name" "external-link" "class" "icon icon-sm") }}
+          </a>
+          {{- end }}
+        </figcaption>
+      </figure>
+      {{- end }}
+    </div>
+  </section>
+  {{- end }}
+</main>
+{{ end }}

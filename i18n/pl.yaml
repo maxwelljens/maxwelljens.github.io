@@ -1,18 +1,62 @@
-work_experience:
-  other: Doświadczenie Zawodowe
-present:
-  other: Obecnie
-education:
-  other: Wykształcenie
-grade:
-  other: Ocena średnia
-hobbies:
-  other: Hobby
-software:
-  other: Oprogramowanie
-programming_languages:
-  other: Języki programowania, które lubię
-view_all_repositories:
-  other: Zobacz wszystkie repozytoria
-recommendations:
-  other: Rekomendacje
+skip_to_content: "Przejdź do treści"
+primary_navigation: "Nawigacja główna"
+open_menu: "Otwórz menu"
+menu: "Menu"
+theme_toggle: "Przełącz motyw jasny lub ciemny"
+switch_language: "Switch to English"
+home: "Start"
+posts: "Teksty"
+experience: "Doświadczenie"
+search: "Szukaj"
+tags: "Tagi"
+rss: "Kanał RSS"
+all_posts: "Wszystkie teksty"
+recent_posts: "Ostatnie teksty"
+patron_alt: "Ikona św. Cara Mikołaja II Romanowa"
+portrait_alt: "Portret Maxwella Jensena"
+poster_kicker: "Osobista strona"
+read_posts: "Czytaj teksty"
+read_experience: "Doświadczenie"
+back_to_posts: "Wróć do tekstów"
+min_read: "min czytania"
+table_of_contents: "Spis treści"
+published: "Opublikowano"
+updated: "Zaktualizowano"
+tags_label: "Tagi"
+previous: "Poprzedni"
+next: "Następny"
+older_posts: "Starsze"
+newer_posts: "Nowsze"
+pagination_label: "Paginacja"
+no_posts: "Brak tekstów."
+all_tags: "Wszystkie tagi"
+tags_intro: "Tematy, o których piszę."
+tag_one: "tekst"
+tag_many: "tekstów"
+post_one: "tekst"
+post_many: "tekstów"
+search_label: "Szukaj"
+search_placeholder: "Szukaj tekstów…"
+search_hint: "Wpisz słowo lub frazę. Szukamy w tytułach, opisach, tagach i treści."
+search_results_label: "Wyniki wyszukiwania"
+search_empty: "Brak wyników dla"
+search_loading: "Ładowanie indeksu…"
+search_error: "Nie udało się wczytać wyszukiwarki."
+search_noscript: "Wyszukiwarka wymaga JavaScriptu."
+result_one: "wynik"
+result_many: "wyników"
+work: "Doświadczenie zawodowe"
+education: "Wykształcenie"
+recommendations: "Rekomendacje"
+present: "obecnie"
+grade: "Ocena"
+recommendation_profile: "Profil"
+copy_code: "Kopiuj kod"
+copied: "Skopiowano"
+footer_note: "Zbudowane z Hugo i Tailwind CSS."
+footer_nav: "Nawigacja w stopce"
+footer_social: "Linki zewnętrzne"
+back_to_top: "Do góry"
+not_found_title: "Nie znaleziono strony"
+not_found_text: "Ta strona nie istnieje lub została przeniesiona."
+go_home: "Wróć na stronę główną"

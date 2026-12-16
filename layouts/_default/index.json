@@ -1,0 +1,18 @@
+{{- $pages := where site.RegularPages "Section" "posts" -}}
+[
+{{- range $i, $page := $pages -}}
+{{- $tags := slice -}}
+{{- range $page.GetTerms "tags" -}}{{- $tags = $tags | append .LinkTitle -}}{{- end -}}
+{{- if $i }},{{ end }}
+{{- dict
+  "title" $page.Title
+  "permalink" $page.Permalink
+  "description" ($page.Description | default "")
+  "summary" ($page.Summary | plainify | htmlUnescape)
+  "content" ($page.Plain | htmlUnescape)
+  "date" ($page.Date.Format "2006-01-02")
+  "tags" $tags
+  "readingTime" $page.ReadingTime
+  | jsonify | safeJS -}}
+{{- end }}
+]

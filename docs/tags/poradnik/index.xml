@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Poradnik · Maxwell Jensen</title>
+    <link>http://localhost:1313/tags/poradnik/</link>
+    <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
+    <generator>Hugo</generator>
+    <language>pl-PL</language>
+    <copyright>Maxwell Jensen</copyright>
+    <lastBuildDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/poradnik/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Licencjonowanie dla początkujących</title>
+      <link>http://localhost:1313/posts/licensing_for_beginners/</link>
+      <pubDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</pubDate>
+      <guid>http://localhost:1313/posts/licensing_for_beginners/</guid>
+      <description>Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.</description>
+    </item>
+  </channel>
+</rss>

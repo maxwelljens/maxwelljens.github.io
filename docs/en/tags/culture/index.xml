@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Culture · Maxwell Jensen</title>
+    <link>http://localhost:1313/en/tags/culture/</link>
+    <description>Maxwell Jensen&#39;s personal site — writing on technology, culture, and faith.</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <copyright>Maxwell Jensen</copyright>
+    <lastBuildDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/en/tags/culture/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Introduction to the East for Western Friends</title>
+      <link>http://localhost:1313/en/posts/ua_intro/</link>
+      <pubDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/en/posts/ua_intro/</guid>
+      <description>In light of recent events that led to a serious divide between Poland and Ukraine, it is essential to understand cursory history of the region.</description>
+    </item>
+    <item>
+      <title>Age of Weimarica</title>
+      <link>http://localhost:1313/en/posts/age_of_weimarica/</link>
+      <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/en/posts/age_of_weimarica/</guid>
+      <description>With the assassination of Charlie Kirk, I sensed the start of a great evil to come.</description>
+    </item>
+    <item>
+      <title>Prison vs. Public Education</title>
+      <link>http://localhost:1313/en/posts/public_education_prison/</link>
+      <pubDate>Thu, 04 Sep 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/en/posts/public_education_prison/</guid>
+      <description>I have heard statements from ex-convicts that prison is a better environment than public school. I agree.</description>
+    </item>
+  </channel>
+</rss>

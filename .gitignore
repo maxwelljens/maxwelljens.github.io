@@ -1,2 +1,5 @@
 public
+.cache
+.hugo_build.lock
+resources/
 AGENTS.md

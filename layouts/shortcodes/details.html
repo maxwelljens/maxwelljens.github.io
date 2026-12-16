@@ -1,0 +1,5 @@
+{{- $summary := .Get "summary" | default "Details" -}}
+<details class="details">
+  <summary>{{ $summary }}</summary>
+  <div class="details-body">{{ .InnerDeindent | markdownify }}</div>
+</details>

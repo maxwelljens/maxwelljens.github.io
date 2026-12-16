@@ -5,6 +5,8 @@ tags: ["twórczość", "chrześcijaństwo"]
 cover:
  image: /i_died_yesterday/card.jpg
 date: 2026-04-05
+aliases:
+  - "/pl/posts/i_died_yesterday/"
 ---
 
 Niebieskie światło ekranu laptopa było jedynym oświetleniem w pokoju, rzucając

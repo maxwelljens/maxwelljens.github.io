@@ -1,0 +1,117 @@
+:root {
+  color-scheme: light;
+
+  /* Palette — black & white base, moss green and cream accents */
+  --paper: #ffffff;
+  --surface: #f6f1e4;
+  --surface-2: #faf7ef;
+  --ink: #282828;
+  --ink-soft: #5f5b51;
+  --line: #d8d2c2;
+  --cream: #ebdbb2;
+  --on-cream: #282828;
+  --moss: #98961a;
+  --moss-text: #67650c;
+  --moss-on-dark: #c8c63b;
+  --code-bg: #282828;
+  --code-ink: #ebdbb2;
+  --shadow-color: #282828;
+
+  /* Oat UI theme mapping */
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface-2);
+  --card-foreground: var(--ink);
+  --primary: #282828;
+  --primary-foreground: #ffffff;
+  --secondary: var(--cream);
+  --secondary-foreground: #282828;
+  --muted: var(--surface);
+  --muted-foreground: var(--ink-soft);
+  --faint: var(--surface-2);
+  --faint-foreground: var(--ink-soft);
+  --accent: var(--cream);
+  --danger: #a1271e;
+  --danger-foreground: #ffffff;
+  --success: #5c690d;
+  --success-foreground: #ffffff;
+  --warning: #8a5a00;
+  --warning-foreground: #ffffff;
+  --border: var(--line);
+  --input: var(--line);
+  --ring: var(--moss);
+  --radius-small: 1px;
+  --radius-medium: 2px;
+  --radius-large: 4px;
+  --radius-full: 9999px;
+
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+
+.dark {
+  color-scheme: dark;
+
+  --paper: #282828;
+  --surface: #303030;
+  --surface-2: #34312b;
+  --ink: #ebdbb2;
+  --ink-soft: #b8b19f;
+  --line: #4c4840;
+  --cream: #ebdbb2;
+  --on-cream: #282828;
+  --moss: #98961a;
+  --moss-text: #c8c63b;
+  --moss-on-dark: #c8c63b;
+  --code-bg: #1d1d1d;
+  --code-ink: #ebdbb2;
+  --shadow-color: #101010;
+
+  --background: var(--paper);
+  --foreground: var(--ink);
+  --card: var(--surface-2);
+  --card-foreground: var(--ink);
+  --primary: #ebdbb2;
+  --primary-foreground: #282828;
+  --secondary: #3d3a32;
+  --secondary-foreground: #ebdbb2;
+  --muted: #33312c;
+  --muted-foreground: #b8b19f;
+  --faint: #2e2c27;
+  --faint-foreground: #a7a08e;
+  --accent: #3d3a32;
+  --danger: #ff8a80;
+  --danger-foreground: #282828;
+  --success: #c8c63b;
+  --success-foreground: #282828;
+  --warning: #f0b429;
+  --warning-foreground: #282828;
+  --border: var(--line);
+  --input: #585349;
+  --ring: var(--moss);
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-ink: var(--ink);
+  --color-ink-soft: var(--ink-soft);
+  --color-line: var(--line);
+  --color-cream: var(--cream);
+  --color-on-cream: var(--on-cream);
+  --color-moss: var(--moss);
+  --color-moss-text: var(--moss-text);
+  --color-moss-on-dark: var(--moss-on-dark);
+  --color-code-bg: var(--code-bg);
+  --color-code-ink: var(--code-ink);
+
+  --font-sans: "Instrument Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --shadow-hard: 4px 4px 0 0 var(--shadow-color);
+  --shadow-hard-sm: 2px 2px 0 0 var(--shadow-color);
+  --shadow-hard-lg: 8px 8px 0 0 var(--shadow-color);
+}

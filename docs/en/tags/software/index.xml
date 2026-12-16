@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Software · Maxwell Jensen</title>
+    <link>http://localhost:1313/en/tags/software/</link>
+    <description>Maxwell Jensen&#39;s personal site — writing on technology, culture, and faith.</description>
+    <generator>Hugo</generator>
+    <language>en-GB</language>
+    <copyright>Maxwell Jensen</copyright>
+    <lastBuildDate>Thu, 14 May 2026 00:00:00 &#43;0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/en/tags/software/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Should Code be Copyrighted?</title>
+      <link>http://localhost:1313/en/posts/should_code_be_copyrighted/</link>
+      <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/en/posts/should_code_be_copyrighted/</guid>
+      <description>An exploration of whether copyright law, designed for creative works, should apply to something as functional and mathematical as source code.</description>
+    </item>
+    <item>
+      <title>Licensing for Beginners</title>
+      <link>http://localhost:1313/en/posts/licensing_for_beginners/</link>
+      <pubDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</pubDate>
+      <guid>http://localhost:1313/en/posts/licensing_for_beginners/</guid>
+      <description>Here&#39;s how to correctly licence your software, and what licensing means to begin with.</description>
+    </item>
+  </channel>
+</rss>

@@ -1,0 +1,24 @@
+# Tag name (lowercase LinkTitle) → Lucide icon used on /tags/ cards.
+icons:
+  christianity: cross
+  chrześcijaństwo: cross
+  creative: palette
+  twórczość: palette
+  culture: landmark
+  kultura: landmark
+  economics: trending-up
+  ekonomia: trending-up
+  european union: flag
+  unia europejska: flag
+  guide: compass
+  poradnik: compass
+  norway: mountain
+  norwegia: mountain
+  poland: flag
+  politics: scale
+  polityka: scale
+  software: code
+  oprogramowanie: code
+  technology: cpu
+  technologia: cpu
+  ukraine: flag

@@ -1,0 +1,24 @@
+{{- $src := .Get "src" -}}
+{{- $caption := .Get "caption" -}}
+{{- $attr := .Get "attr" -}}
+{{- $alt := .Get "alt" -}}
+{{- if not $alt -}}
+  {{- with $caption }}{{ $alt = . | markdownify | plainify }}{{ end -}}
+{{- end -}}
+{{- if not $alt -}}
+  {{- with $attr }}{{ $alt = . | markdownify | plainify }}{{ end -}}
+{{- end -}}
+{{- $link := .Get "link" -}}
+{{- $target := .Get "target" | default (.Get "arget") -}}
+<figure class="content-figure{{ if eq (.Get "align") "center" }} is-center{{ end }}{{ with .Get "class" }} {{ . }}{{ end }}">
+  {{- with $link }}<a href="{{ . }}"{{ with $target }} target="{{ . }}" rel="noopener noreferrer"{{ end }}>{{ end -}}
+  <img src="{{ $src }}" alt="{{ $alt | default "" }}" loading="lazy" decoding="async"{{ with $.Get "width" }} width="{{ . }}"{{ end }}{{ with $.Get "height" }} height="{{ . }}"{{ end }}>
+  {{- with $link }}</a>{{ end -}}
+  {{- if or $caption $attr }}
+  <figcaption>
+    {{- with .Get "title" }}<div class="figure-title">{{ . }}</div>{{ end -}}
+    {{- with $caption }}<div class="figure-caption">{{ . | markdownify }}</div>{{ end -}}
+    {{- with $attr }}<div class="figure-attr">{{ . | markdownify }}</div>{{ end -}}
+  </figcaption>
+  {{- end }}
+</figure>

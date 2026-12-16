@@ -1,88 +1,18 @@
-{{- /*
-A shortcode to create a PaperMod-style callout (compatible with Hextra syntax).
-
-@param {string} type The type of the callout (default, info, warning, error, important).
-@param {string} emoji Optional emoji for the callout.
-@param {string} icon Optional icon for the callout.
-@param {string} title Optional title for the callout (PaperMod extension).
-
-@example {{< callout type="info" >}}Content{{< /callout >}}
-@example {{< callout type="warning" emoji="⚠️" >}}Warning content{{< /callout >}}
-*/ -}}
-
-{{- $type := .Get "type" | default "default" -}}
+{{- $type := .Get "type" | default "note" -}}
+{{- $type = lower $type -}}
 {{- $emoji := .Get "emoji" -}}
-{{- $icon := .Get "icon" -}}
 {{- $title := .Get "title" -}}
-
-{{- /* Define styles for each callout type using PaperMod CSS variables */ -}}
-{{- $styles := newScratch -}}
-
-{{- /* Map Hextra types to PaperMod notice types for compatibility */ -}}
-{{- $typeMap := dict 
-  "default" "note"
-  "info" "note" 
-  "warning" "warning"
-  "error" "warning"
-  "important" "warning"
--}}
-
-{{- $papermodType := index $typeMap $type | default "note" -}}
-
-{{- /* Define CSS classes for each type */ -}}
-{{- $styles.Set "default" (dict
-  "emoji" "💡"
-  "icon" "light-bulb"
-  "class" "callout-default"
-  )
--}}
-{{- $styles.Set "info" (dict
-  "emoji" "📝"
-  "icon" "information-circle"
-  "class" "callout-info"
-  )
--}}
-{{- $styles.Set "warning" (dict
-  "emoji" "⚠️"
-  "icon" "exclamation"
-  "class" "callout-warning"
-  )
--}}
-{{- $styles.Set "error" (dict
-  "emoji" "❌"
-  "icon" "ban"
-  "class" "callout-error"
-  )
--}}
-{{- $styles.Set "important" (dict
-  "emoji" "❗"
-  "icon" "exclamation-circle"
-  "class" "callout-important"
-  )
--}}
-
-{{- $style := or ($styles.Get $type) ($styles.Get "default") -}}
-
-{{- if and (not $emoji) (not $icon) -}}
-  {{- $emoji = $style.emoji -}}
-{{- end -}}
-
-{{- $content := .InnerDeindent | markdownify -}}
-
-<div class="callout {{ $style.class }}">
-  <div class="callout-inner">
-    {{- if $emoji -}}
-      <div class="callout-icon callout-emoji">{{ $emoji }}</div>
-    {{- else if $icon -}}
-      <div class="callout-icon callout-symbol">{{ $icon }}</div>
-    {{- end -}}
-    <div class="callout-content">
-      {{- if $title -}}
-        <div class="callout-title">{{ $title }}</div>
-      {{- end -}}
-      <div class="callout-text">
-        {{- $content -}}
-      </div>
-    </div>
+{{- $icons := dict "info" "info" "warning" "triangle-alert" "important" "sparkles" "error" "circle-alert" "note" "lightbulb" "default" "lightbulb" -}}
+{{- $icon := index $icons $type | default "lightbulb" -}}
+{{- $classes := slice "callout" (printf "callout-%s" $type) -}}
+<aside class="{{ delimit $classes " " }}" role="note">
+  <span class="callout-icon" aria-hidden="true">
+    {{- if $emoji }}{{ $emoji }}{{- else }}{{ partial "icon.html" (dict "name" $icon "class" "icon icon-sm") }}{{- end -}}
+  </span>
+  <div class="callout-body">
+    {{- with $title }}
+    <p class="callout-title">{{ . }}</p>
+    {{- end }}
+    <div class="callout-text">{{ .InnerDeindent | markdownify }}</div>
   </div>
-</div>
+</aside>

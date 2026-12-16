@@ -1,0 +1,9 @@
+{{- $type := .Get 0 | default "note" | lower -}}
+{{- $variant := "note" -}}
+{{- if in (slice "warning" "important" "error" "danger") $type -}}{{- $variant = "warning" -}}{{- end -}}
+{{- $icons := dict "warning" "triangle-alert" "important" "sparkles" "error" "circle-alert" "danger" "circle-alert" "note" "lightbulb" "info" "info" -}}
+{{- $icon := index $icons $type | default "lightbulb" -}}
+<div class="notice" role="alert" data-variant="{{ $variant }}">
+  <span class="notice-icon" aria-hidden="true">{{ partial "icon.html" (dict "name" $icon "class" "icon icon-sm") }}</span>
+  <div class="notice-body">{{ .InnerDeindent | markdownify }}</div>
+</div>

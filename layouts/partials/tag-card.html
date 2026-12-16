@@ -1,0 +1,10 @@
+{{- $term := . -}}
+{{- $tagIcons := dict -}}
+{{- with hugo.Data.tags }}{{ with .icons }}{{ $tagIcons = . }}{{ end }}{{ end -}}
+{{- $icon := index $tagIcons (lower $term.LinkTitle) | default "hash" -}}
+<a class="tag-card" href="{{ $term.RelPermalink }}">
+  <span class="tag-watermark" aria-hidden="true">{{ partial "icon.html" (dict "name" $icon "class" "icon" "stroke" 1.25) }}</span>
+  <span class="tag-symbol" aria-hidden="true">{{ partial "icon.html" (dict "name" $icon "class" "icon" "stroke" 1.75) }}</span>
+  <span class="tag-name">{{ $term.LinkTitle }}</span>
+  <span class="tag-number">{{ len $term.Pages }}</span>
+</a>

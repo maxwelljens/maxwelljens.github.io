@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Ekonomia · Maxwell Jensen</title>
+    <link>http://localhost:1313/tags/ekonomia/</link>
+    <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
+    <generator>Hugo</generator>
+    <language>pl-PL</language>
+    <copyright>Maxwell Jensen</copyright>
+    <lastBuildDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/ekonomia/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Norwegia kontra UE: strzał we własną stopę?</title>
+      <link>http://localhost:1313/posts/norway_vs_eu/</link>
+      <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
+      <guid>http://localhost:1313/posts/norway_vs_eu/</guid>
+      <description>Czy pozostanie Norwegii poza UE ostatecznie kłóci się z jej własnym celem – »niezależnością« i »wolnością«? Moim zdaniem tak. Oto dlaczego.</description>
+    </item>
+  </channel>
+</rss>

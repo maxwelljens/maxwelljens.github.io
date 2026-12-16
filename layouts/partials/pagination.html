@@ -1,0 +1,26 @@
+{{- $paginator := .Paginator -}}
+{{- if gt $paginator.TotalPages 1 -}}
+<nav class="pagination" aria-label="{{ i18n "pagination_label" }}">
+  {{- if $paginator.HasPrev }}
+  <a class="pagination-arrow" href="{{ $paginator.Prev.URL }}" rel="prev" aria-label="{{ i18n "newer_posts" }}">
+    {{ partial "icon.html" (dict "name" "chevron-left" "class" "icon") }}
+  </a>
+  {{- else }}
+  <span class="pagination-arrow is-disabled" aria-hidden="true">{{ partial "icon.html" (dict "name" "chevron-left" "class" "icon") }}</span>
+  {{- end }}
+  <ol class="pagination-list">
+    {{- range $paginator.Pagers }}
+    <li>
+      <a class="pagination-number{{ if eq .PageNumber $paginator.PageNumber }} is-active{{ end }}" href="{{ .URL }}"{{ if eq .PageNumber $paginator.PageNumber }} aria-current="page"{{ end }}>{{ .PageNumber }}</a>
+    </li>
+    {{- end }}
+  </ol>
+  {{- if $paginator.HasNext }}
+  <a class="pagination-arrow" href="{{ $paginator.Next.URL }}" rel="next" aria-label="{{ i18n "older_posts" }}">
+    {{ partial "icon.html" (dict "name" "chevron-right" "class" "icon") }}
+  </a>
+  {{- else }}
+  <span class="pagination-arrow is-disabled" aria-hidden="true">{{ partial "icon.html" (dict "name" "chevron-right" "class" "icon") }}</span>
+  {{- end }}
+</nav>
+{{- end -}}

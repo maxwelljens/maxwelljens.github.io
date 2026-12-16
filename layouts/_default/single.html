@@ -1,0 +1,76 @@
+{{ define "main" }}
+{{- $hasToc := strings.Contains .TableOfContents "<a " -}}
+{{- $backLabel := i18n "back_to_posts" -}}
+<main id="main" class="shell page article-page">
+  <article class="article">
+    <header class="article-header">
+      <a class="back-link" href="{{ .Parent.RelPermalink }}">
+        {{ partial "icon.html" (dict "name" "arrow-left" "class" "icon icon-sm") }}
+        <span>{{ $backLabel }}</span>
+      </a>
+      <p class="article-meta">
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat .Date }}</time>
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span>{{ .ReadingTime }} {{ i18n "min_read" }}</span>
+        {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span>{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat .Lastmod }}</time></span>
+        {{- end }}
+      </p>
+      <h1 class="article-title">{{ .Title }}</h1>
+      {{- with .Description }}
+      <p class="article-lede">{{ . | plainify | htmlUnescape }}</p>
+      {{- end }}
+      {{- with .GetTerms "tags" }}
+      <div class="article-tags">
+        {{- range . }}
+        <a class="tag badge" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
+        {{- end }}
+      </div>
+      {{- end }}
+      {{- with .Params.cover -}}{{- with .image }}
+      <figure class="article-cover">
+        <img src="{{ partial "cover-url.html" . }}" alt="{{ with $.Params.cover.alt }}{{ . }}{{ else }}{{ $.Title }}{{ end }}" width="1600" height="900" fetchpriority="high" decoding="async">
+      </figure>
+      {{- end -}}{{- end }}
+    </header>
+    <div class="article-grid{{ if not $hasToc }} article-grid--solo{{ end }}">
+      {{- if $hasToc }}
+      <aside class="article-toc" aria-label="{{ i18n "table_of_contents" }}">
+        <details class="toc" open>
+          <summary>{{ i18n "table_of_contents" }}</summary>
+          <div class="toc-body">{{ .TableOfContents }}</div>
+        </details>
+      </aside>
+      {{- end }}
+      <div class="article-body prose">{{ .Content }}</div>
+    </div>
+    <footer class="article-footer">
+      {{- with .GetTerms "tags" }}
+      <div class="article-footer-tags">
+        <p class="footer-label">{{ i18n "tags_label" }}</p>
+        <ul class="tag-grid article-tag-grid">
+          {{- range . }}
+          <li>{{ partial "tag-card.html" . }}</li>
+          {{- end }}
+        </ul>
+      </div>
+      {{- end }}
+      <nav class="article-nav" aria-label="{{ i18n "pagination_label" }}">
+        {{- with .PrevInSection }}
+        <a class="article-nav-link article-nav-prev" href="{{ .RelPermalink }}">
+          <span class="article-nav-label">{{ i18n "previous" }}</span>
+          <span class="article-nav-title">{{ .Title }}</span>
+        </a>
+        {{- else }}<span></span>{{- end }}
+        {{- with .NextInSection }}
+        <a class="article-nav-link article-nav-next" href="{{ .RelPermalink }}">
+          <span class="article-nav-label">{{ i18n "next" }}</span>
+          <span class="article-nav-title">{{ .Title }}</span>
+        </a>
+        {{- end }}
+      </nav>
+    </footer>
+  </article>
+</main>
+{{ end }}

@@ -1,0 +1,34 @@
+{{- $page := .page -}}
+{{- $level := .level | default 3 -}}
+{{- $cover := "" -}}
+{{- with $page.Params.cover -}}{{- with .image }}{{ $cover = . }}{{ end -}}{{- end -}}
+{{- $tags := $page.GetTerms "tags" -}}
+<article class="post-card">
+  <div class="post-card-main">
+    <p class="post-card-meta">
+      <time datetime="{{ $page.Date.Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat $page.Date }}</time>
+      <span class="meta-sep" aria-hidden="true">/</span>
+      <span>{{ $page.ReadingTime }} {{ i18n "min_read" }}</span>
+    </p>
+    {{ printf `<h%d class="post-card-title">` $level | safeHTML }}
+      <a class="post-card-link" href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
+    {{ printf `</h%d>` $level | safeHTML }}
+    {{- with $page.Description }}
+    <p class="post-card-desc">{{ . | plainify | htmlUnescape }}</p>
+    {{- end }}
+    {{- with $tags }}
+    <p class="post-card-tags">
+      {{- range . }}
+      <a class="tag badge" href="{{ .RelPermalink }}">#{{ .LinkTitle }}</a>
+      {{- end }}
+    </p>
+    {{- end }}
+  </div>
+  <div class="post-card-thumb" aria-hidden="true">
+    {{- if $cover -}}
+    <img src="{{ partial "thumb-url.html" $cover }}" alt="" width="480" height="320" loading="lazy" decoding="async">
+    {{- else -}}
+    <span class="post-card-fallback">{{ partial "icon.html" (dict "name" "pen-line" "class" "icon") }}</span>
+    {{- end -}}
+  </div>
+</article>
