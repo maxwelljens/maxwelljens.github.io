@@ -1,0 +1,27 @@
+{{- $fallbackAlt := printf "%s — %s" site.Title (i18n "poster_kicker") -}}
+{{- $result := dict
+  "url" (absURL "og/home.jpg")
+  "width" 1200
+  "height" 630
+  "type" "image/jpeg"
+  "alt" $fallbackAlt
+-}}
+{{- if and .IsPage (eq .Section "posts") -}}
+  {{- $cover := "" -}}
+  {{- with .Params.cover -}}{{- with .image -}}{{- $cover = . -}}{{- end -}}{{- end -}}
+  {{- if $cover -}}
+    {{- $coverAlt := .Title -}}
+    {{- with .Params.cover -}}{{- with .alt -}}{{- $coverAlt = . -}}{{- end -}}{{- end -}}
+    {{- with resources.Get (strings.TrimPrefix "/" $cover) -}}
+      {{- $og := .Fill "1200x630 Center jpg q85" -}}
+      {{- $result = dict
+        "url" ($og.RelPermalink | absURL)
+        "width" $og.Width
+        "height" $og.Height
+        "type" "image/jpeg"
+        "alt" $coverAlt
+      -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- return $result -}}

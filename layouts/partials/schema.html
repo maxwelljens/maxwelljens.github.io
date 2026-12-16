@@ -1,14 +1,191 @@
 {{- $page := .page -}}
 {{- $description := .description -}}
 {{- $image := .image -}}
-{{- if $page.IsHome -}}
+{{- $baseNoSlash := strings.TrimSuffix "/" site.BaseURL -}}
+{{- $root := printf "%s/" $baseNoSlash -}}
+{{- $personID := printf "%s#person" $root -}}
+{{- $websiteID := printf "%s#website" site.Home.Permalink -}}
+{{- $blogID := printf "%s#blog" site.Home.Permalink -}}
+{{- $lang := site.Language.Locale -}}
+{{- $postsPage := site.GetPage "/posts" -}}
+{{- $tagsPage := site.GetPage "/tags" -}}
+
+{{- if or $page.Params.noindex (eq $page.Kind "404") -}}
+{{- else -}}
   {{- $sameAs := slice -}}
-  {{- range site.Params.socials -}}{{- $sameAs = $sameAs | append .url -}}{{- end -}}
-  {{- $schema := dict "@context" "https://schema.org" "@type" "Person" "name" "Maxwell Jensen" "url" site.Home.Permalink "image" $image "description" $description "sameAs" $sameAs -}}
-<script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
-{{- else if and $page.IsPage (eq $page.Section "posts") -}}
-  {{- $keywords := slice -}}
-  {{- range $page.GetTerms "tags" -}}{{- $keywords = $keywords | append .LinkTitle -}}{{- end -}}
-  {{- $schema := dict "@context" "https://schema.org" "@type" "BlogPosting" "headline" $page.Title "description" $description "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00") "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00") "inLanguage" site.Language.Locale "url" $page.Permalink "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink) "author" (dict "@type" "Person" "name" "Maxwell Jensen" "url" site.Home.Permalink) "image" $image "keywords" (delimit $keywords ", ") -}}
+  {{- range site.Params.socials -}}
+    {{- if not (strings.Contains .url "wa.me") -}}
+      {{- $sameAs = $sameAs | append .url -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $knowsAbout := slice -}}
+  {{- with $tagsPage -}}
+    {{- range .Pages -}}
+      {{- $knowsAbout = $knowsAbout | append .LinkTitle -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- $person := dict
+    "@type" "Person"
+    "@id" $personID
+    "name" site.Params.author
+    "url" $root
+    "image" (absURL "me.jpg")
+    "description" site.Params.description
+    "sameAs" $sameAs
+    "knowsAbout" $knowsAbout
+  -}}
+
+  {{- $website := dict
+    "@type" "WebSite"
+    "@id" $websiteID
+    "url" site.Home.Permalink
+    "name" site.Title
+    "description" site.Params.description
+    "inLanguage" $lang
+    "publisher" (dict "@id" $personID)
+  -}}
+
+  {{- $blog := dict
+    "@type" "Blog"
+    "@id" $blogID
+    "name" (printf "%s — %s" site.Title (i18n "posts"))
+    "url" $postsPage.Permalink
+    "inLanguage" $lang
+    "isPartOf" (dict "@id" $websiteID)
+    "author" (dict "@id" $personID)
+  -}}
+
+  {{- $graph := slice $person $website $blog -}}
+
+  {{- if not $page.IsHome -}}
+    {{- $crumbs := slice -}}
+    {{- $crumbs = $crumbs | append (dict
+      "@type" "ListItem"
+      "position" 1
+      "name" (i18n "home")
+      "item" site.Home.Permalink
+    ) -}}
+
+    {{- if eq $page.Section "posts" -}}
+      {{- if $postsPage -}}
+        {{- $crumbs = $crumbs | append (dict
+          "@type" "ListItem"
+          "position" 2
+          "name" (i18n "posts")
+          "item" $postsPage.Permalink
+        ) -}}
+      {{- end -}}
+      {{- if $page.IsPage -}}
+        {{- $crumbs = $crumbs | append (dict
+          "@type" "ListItem"
+          "position" 3
+          "name" $page.Title
+          "item" $page.Permalink
+        ) -}}
+      {{- end -}}
+    {{- else if or (eq $page.Kind "taxonomy") (eq $page.Kind "term") -}}
+      {{- if $tagsPage -}}
+        {{- $crumbs = $crumbs | append (dict
+          "@type" "ListItem"
+          "position" 2
+          "name" (i18n "tags")
+          "item" $tagsPage.Permalink
+        ) -}}
+      {{- end -}}
+      {{- if eq $page.Kind "term" -}}
+        {{- $crumbs = $crumbs | append (dict
+          "@type" "ListItem"
+          "position" 3
+          "name" $page.LinkTitle
+          "item" $page.Permalink
+        ) -}}
+      {{- end -}}
+    {{- else -}}
+      {{- $crumbs = $crumbs | append (dict
+        "@type" "ListItem"
+        "position" 2
+        "name" $page.Title
+        "item" $page.Permalink
+      ) -}}
+    {{- end -}}
+
+    {{- $breadcrumb := dict
+      "@type" "BreadcrumbList"
+      "@id" (printf "%s#breadcrumb" $page.Permalink)
+      "itemListElement" $crumbs
+    -}}
+    {{- $graph = $graph | append $breadcrumb -}}
+  {{- end -}}
+
+  {{- if $page.IsHome -}}
+    {{- /* Home graph: Person + WebSite + Blog */ -}}
+  {{- else if and $page.IsPage (eq $page.Section "posts") -}}
+    {{- $tags := slice -}}
+    {{- range $page.GetTerms "tags" -}}
+      {{- $tags = $tags | append .LinkTitle -}}
+    {{- end -}}
+    {{- $section := i18n "posts" -}}
+    {{- with index $tags 0 -}}{{- $section = . -}}{{- end -}}
+    {{- $article := dict
+      "@type" "BlogPosting"
+      "@id" (printf "%s#article" $page.Permalink)
+      "headline" $page.Title
+      "description" $description
+      "datePublished" ($page.Date.Format "2006-01-02T15:04:05Z07:00")
+      "dateModified" ($page.Lastmod.Format "2006-01-02T15:04:05Z07:00")
+      "inLanguage" $lang
+      "url" $page.Permalink
+      "mainEntityOfPage" (dict "@type" "WebPage" "@id" $page.Permalink)
+      "author" (dict "@id" $personID)
+      "publisher" (dict "@id" $personID)
+      "image" (dict
+        "@type" "ImageObject"
+        "url" $image.url
+        "width" $image.width
+        "height" $image.height
+        "caption" $image.alt
+      )
+      "keywords" $tags
+      "articleSection" $section
+      "wordCount" ($page.Content | plainify | countwords)
+      "isPartOf" (dict "@id" $blogID)
+    -}}
+    {{- $graph = $graph | append $article -}}
+  {{- else if or (eq $page.Kind "taxonomy") (eq $page.Kind "term") (eq $page.Kind "section") -}}
+    {{- $collectionName := $page.Title -}}
+    {{- if eq $page.Kind "taxonomy" -}}{{- $collectionName = i18n "tags" -}}{{- end -}}
+    {{- $collection := dict
+      "@type" "CollectionPage"
+      "@id" $page.Permalink
+      "url" $page.Permalink
+      "name" $collectionName
+      "inLanguage" $lang
+      "isPartOf" (dict "@id" $websiteID)
+    -}}
+    {{- with $page.Description -}}{{- $collection = merge $collection (dict "description" .) -}}{{- end -}}
+    {{- $graph = $graph | append $collection -}}
+  {{- else -}}
+    {{- $webpage := dict
+      "@type" "WebPage"
+      "@id" $page.Permalink
+      "url" $page.Permalink
+      "name" $page.Title
+      "description" $description
+      "inLanguage" $lang
+      "isPartOf" (dict "@id" $websiteID)
+      "image" (dict
+        "@type" "ImageObject"
+        "url" $image.url
+        "width" $image.width
+        "height" $image.height
+        "caption" $image.alt
+      )
+    -}}
+    {{- $graph = $graph | append $webpage -}}
+  {{- end -}}
+
+  {{- $schema := dict "@context" "https://schema.org" "@graph" $graph -}}
 <script type="application/ld+json">{{ $schema | jsonify | safeJS }}</script>
 {{- end -}}

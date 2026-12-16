@@ -2,60 +2,60 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Maxwell Jensen</title>
-    <link>http://localhost:1313/</link>
+    <link>https://maxwelljensen.eu/</link>
     <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
     <generator>Hugo</generator>
     <language>pl-PL</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Thu, 14 May 2026 00:00:00 &#43;0200</lastBuildDate>
-    <atom:link href="http://localhost:1313/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://maxwelljensen.eu/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Czy kod powinien podlegać prawu autorskiemu?</title>
-      <link>http://localhost:1313/posts/should_code_be_copyrighted/</link>
+      <link>https://maxwelljensen.eu/posts/should_code_be_copyrighted/</link>
       <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/should_code_be_copyrighted/</guid>
+      <guid>https://maxwelljensen.eu/posts/should_code_be_copyrighted/</guid>
       <description>Rozważania nad tym, czy prawo autorskie, stworzone z myślą o dziełach twórczych, powinno mieć zastosowanie do czegoś tak funkcjonalnego i matematycznego jak kod źródłowy.</description>
     </item>
     <item>
       <title>Gdy Atlas się odwraca</title>
-      <link>http://localhost:1313/posts/atlas_turns/</link>
+      <link>https://maxwelljensen.eu/posts/atlas_turns/</link>
       <pubDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/atlas_turns/</guid>
+      <guid>https://maxwelljensen.eu/posts/atlas_turns/</guid>
       <description>Opowiadanie o dramatycznych przeżyciach między Poncjuszem Piłatem a Jezusem Chrystusem.</description>
     </item>
     <item>
       <title>„Umarłem wczoraj”</title>
-      <link>http://localhost:1313/posts/i_died_yesterday/</link>
+      <link>https://maxwelljensen.eu/posts/i_died_yesterday/</link>
       <pubDate>Sun, 05 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/i_died_yesterday/</guid>
+      <guid>https://maxwelljensen.eu/posts/i_died_yesterday/</guid>
       <description>Opowiadanie o relacji prawosławnego laika i jego spowiednika, której kulminacją jest doświadczenie nie z tego świata.</description>
     </item>
     <item>
       <title>Epoka Weimeryki</title>
-      <link>http://localhost:1313/posts/age_of_weimarica/</link>
+      <link>https://maxwelljensen.eu/posts/age_of_weimarica/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/age_of_weimarica/</guid>
+      <guid>https://maxwelljensen.eu/posts/age_of_weimarica/</guid>
       <description>Wraz z zabójstwem Charliego Kirka wyczułem nadejście wielkiego zła.</description>
     </item>
     <item>
       <title>Więzienie kontra edukacja publiczna</title>
-      <link>http://localhost:1313/posts/public_education_prison/</link>
+      <link>https://maxwelljensen.eu/posts/public_education_prison/</link>
       <pubDate>Thu, 04 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/public_education_prison/</guid>
+      <guid>https://maxwelljensen.eu/posts/public_education_prison/</guid>
       <description>Słyszałem od byłych więźniów opinie, że więzienie to lepsze środowisko niż szkoła publiczna. Zgadzam się z nimi.</description>
     </item>
     <item>
       <title>Norwegia kontra UE: strzał we własną stopę?</title>
-      <link>http://localhost:1313/posts/norway_vs_eu/</link>
+      <link>https://maxwelljensen.eu/posts/norway_vs_eu/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/norway_vs_eu/</guid>
+      <guid>https://maxwelljensen.eu/posts/norway_vs_eu/</guid>
       <description>Czy pozostanie Norwegii poza UE ostatecznie kłóci się z jej własnym celem – »niezależnością« i »wolnością«? Moim zdaniem tak. Oto dlaczego.</description>
     </item>
     <item>
       <title>Licencjonowanie dla początkujących</title>
-      <link>http://localhost:1313/posts/licensing_for_beginners/</link>
+      <link>https://maxwelljensen.eu/posts/licensing_for_beginners/</link>
       <pubDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</pubDate>
-      <guid>http://localhost:1313/posts/licensing_for_beginners/</guid>
+      <guid>https://maxwelljensen.eu/posts/licensing_for_beginners/</guid>
       <description>Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle oznacza licencjonowanie.</description>
     </item>
   </channel>

@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Economics · Maxwell Jensen</title>
-    <link>http://localhost:1313/en/tags/economics/</link>
+    <link>https://maxwelljensen.eu/en/tags/economics/</link>
     <description>Maxwell Jensen&#39;s personal site — writing on technology, culture, and faith.</description>
     <generator>Hugo</generator>
     <language>en-GB</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</lastBuildDate>
-    <atom:link href="http://localhost:1313/en/tags/economics/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://maxwelljensen.eu/en/tags/economics/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Norway vs. EU: Shooting Itself in the Foot?</title>
-      <link>http://localhost:1313/en/posts/norway_vs_eu/</link>
+      <link>https://maxwelljensen.eu/en/posts/norway_vs_eu/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/en/posts/norway_vs_eu/</guid>
+      <guid>https://maxwelljensen.eu/en/posts/norway_vs_eu/</guid>
       <description>Does Norway staying out of the EU ultimately fail to achieve Norway&#39;s self-stated goal of &#39;independence&#39; and &#39;liberty?&#39; I think so. Here&#39;s why.</description>
     </item>
   </channel>

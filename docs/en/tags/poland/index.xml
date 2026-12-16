@@ -2,18 +2,18 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Poland · Maxwell Jensen</title>
-    <link>http://localhost:1313/en/tags/poland/</link>
+    <link>https://maxwelljensen.eu/en/tags/poland/</link>
     <description>Maxwell Jensen&#39;s personal site — writing on technology, culture, and faith.</description>
     <generator>Hugo</generator>
     <language>en-GB</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</lastBuildDate>
-    <atom:link href="http://localhost:1313/en/tags/poland/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://maxwelljensen.eu/en/tags/poland/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Introduction to the East for Western Friends</title>
-      <link>http://localhost:1313/en/posts/ua_intro/</link>
+      <link>https://maxwelljensen.eu/en/posts/ua_intro/</link>
       <pubDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/en/posts/ua_intro/</guid>
+      <guid>https://maxwelljensen.eu/en/posts/ua_intro/</guid>
       <description>In light of recent events that led to a serious divide between Poland and Ukraine, it is essential to understand cursory history of the region.</description>
     </item>
   </channel>

@@ -2,25 +2,25 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Kultura · Maxwell Jensen</title>
-    <link>http://localhost:1313/tags/kultura/</link>
+    <link>https://maxwelljensen.eu/tags/kultura/</link>
     <description>Osobista strona Maxwella Jensena — teksty o technologii, kulturze i wierze.</description>
     <generator>Hugo</generator>
     <language>pl-PL</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</lastBuildDate>
-    <atom:link href="http://localhost:1313/tags/kultura/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://maxwelljensen.eu/tags/kultura/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Epoka Weimeryki</title>
-      <link>http://localhost:1313/posts/age_of_weimarica/</link>
+      <link>https://maxwelljensen.eu/posts/age_of_weimarica/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/age_of_weimarica/</guid>
+      <guid>https://maxwelljensen.eu/posts/age_of_weimarica/</guid>
       <description>Wraz z zabójstwem Charliego Kirka wyczułem nadejście wielkiego zła.</description>
     </item>
     <item>
       <title>Więzienie kontra edukacja publiczna</title>
-      <link>http://localhost:1313/posts/public_education_prison/</link>
+      <link>https://maxwelljensen.eu/posts/public_education_prison/</link>
       <pubDate>Thu, 04 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>http://localhost:1313/posts/public_education_prison/</guid>
+      <guid>https://maxwelljensen.eu/posts/public_education_prison/</guid>
       <description>Słyszałem od byłych więźniów opinie, że więzienie to lepsze środowisko niż szkoła publiczna. Zgadzam się z nimi.</description>
     </item>
   </channel>
