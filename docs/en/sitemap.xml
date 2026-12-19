@@ -129,4 +129,10 @@
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/experience/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/doswiadczenie/" />
   </url>
+  <url>
+    <loc>https://maxwelljensen.eu/en/library/</loc>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/biblioteka/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/library/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/biblioteka/" />
+  </url>
 </urlset>

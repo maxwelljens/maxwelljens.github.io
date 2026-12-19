@@ -112,6 +112,12 @@
     <lastmod>2025-02-02T00:00:00+01:00</lastmod>
   </url>
   <url>
+    <loc>https://maxwelljensen.eu/biblioteka/</loc>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/biblioteka/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/library/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/biblioteka/" />
+  </url>
+  <url>
     <loc>https://maxwelljensen.eu/doswiadczenie/</loc>
     <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/doswiadczenie/" />
     <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/experience/" />

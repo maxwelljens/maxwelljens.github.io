@@ -1,0 +1,649 @@
+<!doctype html>
+<html lang="en-GB">
+<head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Library · Maxwell Jensen</title>
+<meta name="description" content="My library: books I am reading, have read, and personally own.">
+<meta name="author" content="Maxwell Jensen">
+<meta name="robots" content="index, follow">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#282828" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="http://localhost:1313/en/library/">
+<link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/biblioteka/">
+<link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/library/">
+<link rel="alternate" hreflang="x-default" href="http://localhost:1313/biblioteka/">
+<link rel="icon" href="/favicon/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon/favicon.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="/favicon/favicon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/favicon/favicon-32x32.png" sizes="32x32" type="image/png">
+<link rel="icon" href="/favicon/favicon-16x16.png" sizes="16x16" type="image/png">
+<link rel="preload" href="/fonts/instrument-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>
+  (function () {
+    var root = document.documentElement;
+    try {
+      var stored = localStorage.getItem("theme");
+      var dark = stored === "dark" || (!stored && window.matchMedia("(prefers-color-scheme: dark)").matches);
+      root.classList.toggle("dark", dark);
+      root.style.colorScheme = dark ? "dark" : "light";
+    } catch (error) {}
+  })();
+</script>
+<link rel="stylesheet" href="/css/site.b3d878e82df7d9de446c72704f10b8be241f1e1b197019e11b850c43fc1dcd12.css" integrity="sha256-s9h46C332d5EbHJwTxC4viQfHhsZcBnhG4UMQ/wdzRI=">
+<meta property="og:site_name" content="Maxwell Jensen">
+<meta property="og:title" content="Library">
+<meta property="og:description" content="My library: books I am reading, have read, and personally own.">
+<meta property="og:url" content="http://localhost:1313/en/library/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:image" content="http://localhost:1313/og/home.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Maxwell Jensen — Personal site">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Library">
+<meta name="twitter:description" content="My library: books I am reading, have read, and personally own.">
+<meta name="twitter:image" content="http://localhost:1313/og/home.jpg">
+<meta name="twitter:image:alt" content="Maxwell Jensen — Personal site"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"http://localhost:1313/#person","@type":"Person","description":"Maxwell Jensen's personal site — writing on technology, culture, and faith.","image":"http://localhost:1313/me.jpg","knowsAbout":["Christianity","Creative","Culture","Economics","European Union","Guide","Norway","Poland","Politics","Software","Technology","Ukraine"],"name":"Maxwell Jensen","sameAs":["https://www.linkedin.com/in/maxwelljensen/","https://github.com/maxwelljens"],"url":"http://localhost:1313/"},{"@id":"http://localhost:1313/en/#website","@type":"WebSite","description":"Maxwell Jensen's personal site — writing on technology, culture, and faith.","inLanguage":"en-GB","name":"Maxwell Jensen","publisher":{"@id":"http://localhost:1313/#person"},"url":"http://localhost:1313/en/"},{"@id":"http://localhost:1313/en/#blog","@type":"Blog","author":{"@id":"http://localhost:1313/#person"},"inLanguage":"en-GB","isPartOf":{"@id":"http://localhost:1313/en/#website"},"name":"Maxwell Jensen — Posts","url":"http://localhost:1313/en/posts/"},{"@id":"http://localhost:1313/en/library/#breadcrumb","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","item":"http://localhost:1313/en/","name":"Home","position":1},{"@type":"ListItem","item":"http://localhost:1313/en/library/","name":"Library","position":2}]},{"@id":"http://localhost:1313/en/library/","@type":"WebPage","description":"My library: books I am reading, have read, and personally own.","image":{"@type":"ImageObject","caption":"Maxwell Jensen — Personal site","height":630,"url":"http://localhost:1313/og/home.jpg","width":1200},"inLanguage":"en-GB","isPartOf":{"@id":"http://localhost:1313/en/#website"},"name":"Library","url":"http://localhost:1313/en/library/"}]}</script>
+
+</head>
+<body id="top" data-copy-label="Copy code" data-copied-label="Copied">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="bg-element" aria-hidden="true"></div><header class="site-header">
+  <div class="shell header-inner"><a class="brand" href="/en/" aria-label="Maxwell Jensen — Home">
+  <span class="brand-mark" aria-hidden="true">
+    <img class="brand-logo brand-logo-light" src="/favicon/favicon.svg" alt="" width="32" height="32">
+    <img class="brand-logo brand-logo-dark" src="/favicon/favicon-dark.svg" alt="" width="32" height="32">
+  </span>
+  <span class="brand-text">Maxwell Jensen</span>
+</a>
+
+    <nav class="main-nav hidden lg:flex" aria-label="Primary navigation"><a class="nav-link" href="/en/">Home</a><a class="nav-link" href="/en/posts/">Posts</a><a class="nav-link" href="/en/experience/">Experience</a><a class="nav-link is-active" href="/en/library/" aria-current="page">Library</a><a class="nav-link" href="/en/search/">Search</a>
+    </nav>
+    <div class="header-actions"><a class="lang-switch" href="/biblioteka/" hreflang="pl" lang="pl" aria-label="Przełącz na polski">
+  <span class="lang-flag" aria-hidden="true">🇵🇱</span>
+  <span class="lang-code">PL</span>
+</a>
+<button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light or dark theme" title="Toggle light or dark theme">
+  <span class="theme-icon theme-icon-sun"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" /> <path d="M12 2v2" /> <path d="M12 20v2" /> <path d="m4.93 4.93 1.41 1.41" /> <path d="m17.66 17.66 1.41 1.41" /> <path d="M2 12h2" /> <path d="M20 12h2" /> <path d="m6.34 17.66-1.41 1.41" /> <path d="m19.07 4.93-1.41 1.41" /></svg></span>
+  <span class="theme-icon theme-icon-moon"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M20.985 12.486a9 9 0 1 1-9.473-9.472c.405-.022.617.46.402.803a6 6 0 0 0 8.268 8.268c.344-.215.825-.004.803.401" /></svg></span>
+</button>
+
+      <details class="mobile-nav lg:hidden">
+        <summary aria-label="Menu" title="Menu">
+          <span class="nav-icon-open"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg></span>
+          <span class="nav-icon-close"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></span>
+        </summary>
+        <nav class="mobile-panel" aria-label="Primary navigation"><a class="mobile-link" href="/en/">Home</a><a class="mobile-link" href="/en/posts/">Posts</a><a class="mobile-link" href="/en/experience/">Experience</a><a class="mobile-link is-active" href="/en/library/" aria-current="page">Library</a><a class="mobile-link" href="/en/search/">Search</a>
+        </nav>
+      </details>
+    </div>
+  </div>
+</header>
+<main id="main" class="shell page library-page">
+  <header class="page-header">
+    <h1 class="page-title">Library</h1>
+    <p class="page-lead">Books I am reading, have read, and personally own.</p>
+  </header>
+  <div class="library-summary-row">
+    <dl class="library-summary">
+      <div class="library-stat">
+        <dt>Books</dt>
+        <dd>9</dd>
+      </div>
+      <div class="library-stat">
+        <dt>Read</dt>
+        <dd>0</dd>
+      </div>
+      <div class="library-stat">
+        <dt>Pages read</dt>
+        <dd>175</dd>
+      </div>
+    </dl>
+    <p class="library-updated">
+      <span class="library-updated-icon" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg></span>
+      <span class="library-updated-text">
+        <span class="library-updated-label">Updated</span>
+        <time class="library-updated-date" datetime="2026-12-19">19 December 2026</time>
+      </span>
+    </p>
+  </div>
+
+  <ul class="book-list" role="list"><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/how_linux_works_hu_7a57cf6ace3ae8bc.webp" alt="Cover of “Jak działa Linux, podręcznik administratora (ang.)”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Jak działa Linux, podręcznik administratora (ang.)</h2>
+        </div>
+        <p class="book-author">Brian Ward</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-1">
+          <p class="book-desc book-desc-clamp-text">Unlike some operating systems, Linux doesn’t try to hide the important bits from you—it gives you full control of your computer. But to truly master Linux, you need to understand its internals, like how the system boots, how networking works, and what the kernel actually does. In this third edition of the bestselling How Linux Works, author Brian Ward peels back the layers of this well-loved operating system to make Linux internals accessible. This edition has been thoroughly updated and expanded with added coverage of Logical Volume Manager (LVM), virtualization, and containers.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-1">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-1718500402</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2021</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>464</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>No Starch Press</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>150 / 464 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>32%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="32" aria-label="Reading progress: Jak działa Linux, podręcznik administratora (ang.)">32%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/sekretna_wladza_hu_a123685160be71b3.webp" alt="Cover of “Sekretna władza”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Sekretna władza</h2>
+        </div>
+        <p class="book-author">Carroll Quigley</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-2">
+          <p class="book-desc book-desc-clamp-text">Published posthumously, *The Anglo-American Establishment* (titled *Sekretna władza* in Polish) represents the most prominent and detailed attempt to document a clandestine group that steered official governments. The Milner Group and its affiliated organizations have been behind the scenes controlling the actions of successive British governments for many decades, influencing the fate of the world in the 19th and 20th centuries. Drawing on an exceptionally rich body of factual evidence, Quigley describes the members of this group, detailing their complex web of familial, social, institutional, and financial ties. He provides numerous examples of their shrewd maneuvers, which resulted in pivotal decisions regarding war and peace. This unique work makes it clear that, over the last century, policy was not shaped by those who officially held the highest offices. On the contrary, the real power was held by people hidden in the shadows who had their own long-term plan to achieve global domination. They consistently executed this plan by collaborating with similar groups embedded within the spheres of international politics and finance.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-2">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-65842-65-7</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2022</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>392</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Wektory</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 392 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Sekretna władza">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/nieswieta_wojna_hu_484f3bb02582495d.webp" alt="Cover of “Nieświęta wojna”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Nieświęta wojna</h2>
+        </div>
+        <p class="book-author">F. William Engdahl</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-3">
+          <p class="book-desc book-desc-clamp-text">The UNHOLY WAR is being declared at a time when hundreds of thousands of immigrants are arriving in Europe from Islamic countries that have been plunged into almost complete destabilization in just the last few years. This phenomenon is accompanied by many striking peculiarities. For example, reports are becoming more frequent that trained terrorists are entering our continent alongside immigrants, and influential groups are declaring, with undisguised and disarming sincerity, their full support for opening Europe&#39;s borders to this rising tsunami-like wave. Faced with the scale of these circumstances, the average European finds themselves lost in a thicket of media reports that serve more to obscure than to clarify the answers to pressing questions about the origins of these events. Thus, these questions remain unanswered: Who triggered the destabilization of the Middle East and African nations, why did they do it, and what is their interest in it? Why has this completely destructive situation, the consequences of which are increasingly escalating, been and is treated with such esteem in the media and is being called a democratic revolution? Who is supplying weapons to and training Muslim radicals, and why?</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-3">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-60562-85-7</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2015</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>222</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Wektory</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 222 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Nieświęta wojna">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/wielkie_zludzenie_hu_d66b658bd849ef94.webp" alt="Cover of “Wielkie złudzenie”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Wielkie złudzenie</h2>
+        </div>
+        <p class="book-author">John J. Mearsheimer</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-4">
+          <p class="book-desc book-desc-clamp-text">The Great Delusion: Liberal Dreams and International Realities is a thorough analysis of contemporary international relations, authored by Professor John Mearsheimer, the creator of the theory of offensive realism. The scholar examines idealistic perspectives on international politics, arguing that they are rooted in numerous fundamental errors. He clarifies the trajectories of modern political action and reveals the mechanisms that drive them. Furthermore, he discusses American foreign policy and scrutinizes the promotion of liberal democracy across the globe.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-4">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-242-3837-8</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2022</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>382</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>TAiWPN Universitas Kraków</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 382 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Wielkie złudzenie">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/czwarta_rewolucja_przemyslowa_hu_b5d56bd8014cb56f.webp" alt="Cover of “Czwarta rewolucja przemysłowa”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Czwarta rewolucja przemysłowa</h2>
+        </div>
+        <p class="book-author">Klaus Schwab</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-5">
+          <p class="book-desc book-desc-clamp-text">World-renowned economist Klaus Schwab, Founder and Executive Chairman of the World Economic Forum, explains that we have an opportunity to shape the fourth industrial revolu­tion, which will fundamentally alter how we live and work. Schwab argues that this revolution is different in scale, scope and complexity from any that have come before. Characterized by a range of new technologies that are fusing the physical, digital and biological worlds, the developments are affecting all disciplines, economies, industries and governments, and even challenging ideas about what it means to be human.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-5">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-65068-81-1</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2018</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>192</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Studio Emka</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 192 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Czwarta rewolucja przemysłowa">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/panstwo_hu_c5186caf2046cffd.webp" alt="Cover of “Państwo”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Państwo</h2>
+        </div>
+        <p class="book-author">Platon</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-6">
+          <p class="book-desc book-desc-clamp-text">Another volume from the Kalliope Series -- a collection of beautifully produced classic works by prominent philosophers, spanning from ancient Greece to the early 20th century. Each book is bound in cloth and features gilt lettering. These are collector’s editions. Plato (427–347 BC) -- a student of Socrates, whose death he viewed as an unfathomable crime committed by the Athenian republic—authored 35 dialogues. *The Republic* (presented here in a classic translation, accompanied by an afterword, explanatory notes, and illustrations by Władysław Witwicki) stands as one of his most significant and extensive dialogues -- a work that bridges philosophy and political science. *The Republic* is categorized as spanning both Plato’s early period (the first book) and his middle period (the remaining books). In it, Plato explores concepts of justice, order, and ethics, as well as the nature of an ideal political system; he analyses four specific forms of government—timocracy, oligarchy, democracy, and tyranny—while detailing the merits and flaws of each.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-6">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-7998-251-6</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2020</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>552</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>vis-a-vis Etiuda</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 552 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Państwo">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/epistemologia_ogolna_hu_55632cd5372af9ae.webp" alt="Cover of “Epistemologia ogólna, czyli krytyka poznania”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Epistemologia ogólna, czyli krytyka poznania</h2>
+        </div>
+        <p class="book-author">Roger Verneaux</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-7">
+          <p class="book-desc book-desc-clamp-text">It seems to us that the whole benefit that Thomistic metaphysics can derive from contact with modern philosophies is to force it to reflect on its own sources and subject them to criticism, as well as to oblige it to articulate its epistemology more fully and more deeply. That&#39;s all and that&#39;s it. In a sense, this is very little, because it adds nothing to the body of truths that Thomistic metaphysics already possessed. On the other hand, this is a significant improvement because it gives her a clearer self-awareness. Our lecture will consist of three parts. The first will be mainly polemical, the second descriptive, and the third dogmatic. However, these are only general themes, because it is impossible to completely separate these three points of view from each other. Fragment from the Introduction by Fr. Roger Verneaux (1906-1997), long-time lecturer at the Catholic Institute in Paris, outstanding expert on idealism and author of a valued series of textbooks on Thomistic philosophy. General Epistemology or Criticism of Cognition is his first work translated into Polish. In preparation: History of modern philosophy and History of contemporary philosophy.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-7">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-970055-4-9</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2024</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>247</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Andegavenum</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>25 / 247 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>10%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="10" aria-label="Reading progress: Epistemologia ogólna, czyli krytyka poznania">10%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/historia_filozofii_wspolczesnej_hu_2822dc5a9348aec3.webp" alt="Cover of “Historia filozofii współczesnej”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Historia filozofii współczesnej</h2>
+        </div>
+        <p class="book-author">Roger Verneaux</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-8">
+          <p class="book-desc book-desc-clamp-text">This *History of Contemporary Philosophy* by Fr. Roger Verneaux serves as a continuation of his *History of Modern Philosophy*, covering the period from Marx to Sartre. In the introduction to the *History of Modern Philosophy*, the author outlined the fundamental premises of his textbook: One might reasonably wonder why we include critical remarks in a work dedicated to the history of philosophy. It must be admitted that this is an unusual, and perhaps risky, approach. Yet, in our view, the history of philosophy is not an end in itself. It is a means of learning how to think; it seems not only natural but even necessary that, upon grasping a given doctrine, the mind should respond to it by attempting to distinguish its strengths from its weaknesses. We reject the notion that philosophy can be reduced to the history of philosophy, a view that would effectively negate philosophy as a quest for truth, or, alternatively, render it a perpetual search incapable of ever finding anything. Such historicism is merely a veiled form of scepticism.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-8">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-972393-3-3</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2025</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>252</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Andegavenum</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 252 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Historia filozofii współczesnej">0%</progress>
+        </div>
+      </div>
+    </li><li class="book-card">
+      <div class="book-cover">
+        <img src="/library/etyka_hu_8181e33e63e249b9.webp" alt="Cover of “Etyka, krótkie wprowadzenie 55”" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">Etyka, krótkie wprowadzenie 55</h2>
+        </div>
+        <p class="book-author">Simon Blackburn</p>
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="book-desc-toggle-9">
+          <p class="book-desc book-desc-clamp-text">This publication addresses fundamental ethical issues in the contemporary world, such as instability, declining levels of social trust, and the erosion of respect within public discourse. The author explores current challenges to ethical reasoning, ideas that cast doubt on the criteria we use to make choices and the standards by which we govern our behaviour. The book also includes a chapter on the foundations of ethics and its connections to various academic disciplines, touching upon significant questions concerning birth, death, the nature of our desires, and freedom. Drawing on both everyday examples and the ethical theories of renowned philosophers, such as Aristotle, Kant, and Hume, the author presents a personal perspective on the meaning of life and a range of specific moral issues.</p>
+          <label class="book-desc-clamp-button" for="book-desc-toggle-9">
+            <span class="desc-chevron" aria-hidden="true"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6" /></svg></span>
+            <span class="book-desc-clamp-open">Expand description</span>
+            <span class="book-desc-clamp-close">Collapse description</span>
+          </label>
+        </div>
+        <p class="book-meta">
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><line x1="4" x2="20" y1="9" y2="9" /> <line x1="4" x2="20" y1="15" y2="15" /> <line x1="10" x2="8" y1="3" y2="21" /> <line x1="16" x2="14" y1="3" y2="21" /></svg>
+            <span class="sr-only">ISBN:</span>
+            <span>978-83-8445-020-8</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /></svg>
+            <span class="sr-only">Year:</span>
+            <span>2026</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 5v16" /> <path d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z" /></svg>
+            <span class="sr-only">Pages:</span>
+            <span>136</span>
+          </span>
+          <span class="book-meta-item">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M12 10h.01" /> <path d="M12 14h.01" /> <path d="M12 6h.01" /> <path d="M16 10h.01" /> <path d="M16 14h.01" /> <path d="M16 6h.01" /> <path d="M8 10h.01" /> <path d="M8 14h.01" /> <path d="M8 6h.01" /> <path d="M9 22v-3a1 1 0 0 1 1-1h4a1 1 0 0 1 1 1v3" /> <rect x="4" y="2" width="16" height="20" rx="2" /></svg>
+            <span class="sr-only">Publisher:</span>
+            <span>Wydawnictwo Uniwersytetu Łódzkiego</span>
+          </span>
+        </p>
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">Read</span>
+            <span class="book-progress-value">
+              <span>0 / 136 pp.</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              <span>0%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="0" aria-label="Reading progress: Etyka, krótkie wprowadzenie 55">0%</progress>
+        </div>
+      </div>
+    </li>
+  </ul>
+</main>
+<footer class="site-footer">
+  <div class="shell footer-grid">
+    <div class="footer-brand"><a class="brand" href="/en/" aria-label="Maxwell Jensen — Home">
+  <span class="brand-mark" aria-hidden="true">
+    <img class="brand-logo brand-logo-light" src="/favicon/favicon.svg" alt="" width="32" height="32">
+    <img class="brand-logo brand-logo-dark" src="/favicon/favicon-dark.svg" alt="" width="32" height="32">
+  </span>
+  <span class="brand-text">Maxwell Jensen</span>
+</a>
+
+      <p class="footer-note">Built with Hugo and Tailwind CSS.</p>
+    </div>
+    <nav class="footer-col" aria-label="Footer navigation">
+      <p class="footer-label">Primary navigation</p>
+      <ul class="footer-list">
+        <li><a href="/en/">Home</a></li>
+        <li><a href="/en/posts/">Posts</a></li>
+        <li><a href="/en/experience/">Experience</a></li>
+        <li><a href="/en/library/">Library</a></li>
+        <li><a href="/en/search/">Search</a></li>
+        <li><a href="/en/tags/">Tags</a></li>
+        <li><a href="/en/index.xml">RSS feed</a></li>
+      </ul>
+    </nav>
+    <div class="footer-col">
+      <p class="footer-label">External links</p>
+      <ul class="footer-list footer-socials">
+        <li>
+          <a href="https://www.linkedin.com/in/maxwelljensen/" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M16 20V4a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16" /> <rect width="20" height="14" x="2" y="6" rx="2" /></svg>
+            <span>LinkedIn</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://wa.me/48726777465" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /></svg>
+            <span>WhatsApp</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+        <li>
+          <a href="https://github.com/maxwelljens" target="_blank" rel="noopener noreferrer">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-sm" aria-hidden="true" focusable="false"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" /> <path d="M9 18c-4.51 2-5-2-7-2" /></svg>
+            <span>GitHub</span>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs" aria-hidden="true" focusable="false"><path d="M7 7h10v10" /> <path d="M7 17 17 7" /></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+  <div class="shell footer-bottom">
+    <p>© 2026 Maxwell Jensen</p>
+    <a class="footer-top" href="#top">
+      <span>Back to top</span>
+      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" class="icon icon-xs rotate-up" aria-hidden="true" focusable="false"><path d="M5 12h14" /> <path d="m12 5 7 7-7 7" /></svg>
+    </a>
+  </div>
+</footer>
+
+  <script src="/js/site.min.36696696a158940e22f24cfa65ff7ad32d289829be90dd33716384c1e71296fd.js" integrity="sha256-NmlmlqFYlA4i8kz6Zf960y0omCm&#43;kN0zcWOEwecSlv0=" defer></script>
+</body>
+</html>

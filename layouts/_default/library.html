@@ -1,0 +1,215 @@
+{{ define "main" }}
+{{- $library := hugo.Data.library | default dict -}}
+{{- $books := $library.books | default slice -}}
+{{- $books = sort $books "author" "asc" -}}
+{{- $updated := "" -}}
+{{- with $library.updated -}}{{- $updated = time.AsTime . -}}{{- end -}}
+{{- $lang := site.Language.Lang -}}
+{{- $items := slice -}}
+{{- $readCount := 0 -}}
+{{- $readPages := 0 -}}
+{{- range $books -}}
+  {{- $book := . -}}
+  {{- $pages := int ($book.pages | default 0) -}}
+  {{- $pagesRead := int ($book.pagesRead | default 0) -}}
+  {{- $percent := 0.0 -}}
+  {{- if gt $pages 0 -}}
+    {{- $percent = math.Round (div (mul (float $pagesRead) 100.0) (float $pages)) -}}
+  {{- else if isset $book "progress" -}}
+    {{- $percent = float $book.progress -}}
+  {{- end -}}
+  {{- if gt $percent 100.0 -}}{{- $percent = 100.0 -}}{{- else if lt $percent 0.0 -}}{{- $percent = 0.0 -}}{{- end -}}
+  {{- $percentInt := int $percent -}}
+  {{- if ge $percentInt 100 -}}{{- $readCount = add $readCount 1 -}}{{- end -}}
+  {{- if gt $pagesRead 0 -}}{{- $readPages = add $readPages $pagesRead -}}{{- end -}}
+  {{- $items = $items | append (dict "book" $book "percent" $percentInt "pages" $pages "pagesRead" $pagesRead) -}}
+{{- end -}}
+<main id="main" class="shell page library-page">
+  <header class="page-header">
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{- with .Params.lead }}
+    <p class="page-lead">{{ . | plainify | htmlUnescape }}</p>
+    {{- end }}
+  </header>
+
+  {{- if or $items $updated }}
+  <div class="library-summary-row">
+    {{- if $items }}
+    <dl class="library-summary">
+      <div class="library-stat">
+        <dt>{{ i18n "library_books" }}</dt>
+        <dd>{{ len $items }}</dd>
+      </div>
+      <div class="library-stat">
+        <dt>{{ i18n "library_read_books" }}</dt>
+        <dd>{{ $readCount }}</dd>
+      </div>
+      <div class="library-stat">
+        <dt>{{ i18n "library_read_pages_total" }}</dt>
+        <dd>{{ $readPages }}</dd>
+      </div>
+    </dl>
+    {{- end }}
+    {{- with $updated }}
+    <p class="library-updated">
+      <span class="library-updated-icon" aria-hidden="true">{{ partial "icon.html" (dict "name" "calendar" "class" "icon icon-sm") }}</span>
+      <span class="library-updated-text">
+        <span class="library-updated-label">{{ i18n "updated" }}</span>
+        <time class="library-updated-date" datetime="{{ .Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat . }}</time>
+      </span>
+    </p>
+    {{- end }}
+  </div>
+
+  <ul class="book-list" role="list">
+    {{- range $index, $item := $items }}
+    {{- $book := $item.book -}}
+    {{- $percent := $item.percent -}}
+    {{- $pages := $item.pages -}}
+    {{- $pagesRead := $item.pagesRead -}}
+    {{- $toggleID := printf "book-desc-toggle-%d" (add $index 1) -}}
+    {{- $title := $book.title | default "" -}}
+    {{- $author := $book.author | default "" -}}
+    {{- $desc := "" -}}
+    {{- with $book.description -}}
+      {{- if reflect.IsMap . -}}
+        {{- $desc = index . $lang | default (index . "pl") | default "" -}}
+      {{- else -}}
+        {{- $desc = . -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- /* Initials from title, used when a book has no cover image */ -}}
+    {{- $words := findRE "[\\p{L}\\p{N}]+" $title -}}
+    {{- $multi := slice -}}
+    {{- range $words -}}
+      {{- if eq (len (findRE "^.$" .)) 0 -}}{{- $multi = $multi | append . -}}{{- end -}}
+    {{- end -}}
+    {{- $initials := "?" -}}
+    {{- if ge (len $multi) 2 -}}
+      {{- $initials = printf "%s%s" (substr (index $multi 0) 0 1) (substr (index $multi 1) 0 1) -}}
+    {{- else if eq (len $multi) 1 -}}
+      {{- $initials = substr (index $multi 0) 0 2 -}}
+    {{- else if gt (len $words) 0 -}}
+      {{- $initials = substr (index $words 0) 0 2 -}}
+    {{- end -}}
+    {{- $initials = upper $initials -}}
+    {{- $tones := slice "cream" "moss" "ink" "paper" -}}
+    {{- $toneIndex := mod (div (int (hash.FNV32a $title)) 65536) 4 -}}
+    {{- $tone := index $tones $toneIndex -}}
+
+    {{- $coverRaw := $book.cover | default "" -}}
+    {{- $coverURL := "" -}}
+    {{- if $coverRaw -}}
+      {{- with resources.Get (strings.TrimPrefix "/" $coverRaw) -}}
+        {{- $coverURL = (.Fill "240x360 Center webp q80").RelPermalink -}}
+      {{- else -}}
+        {{- $coverURL = $coverRaw -}}
+      {{- end -}}
+    {{- end -}}
+
+    {{- $meta := slice -}}
+    {{- with $book.isbn -}}{{- $meta = $meta | append (dict "icon" "hash" "label" (i18n "library_isbn") "value" .) -}}{{- end -}}
+    {{- with $book.year -}}{{- $meta = $meta | append (dict "icon" "calendar" "label" (i18n "library_year") "value" (printf "%v" .)) -}}{{- end -}}
+    {{- if gt $pages 0 -}}{{- $meta = $meta | append (dict "icon" "book-open" "label" (i18n "library_pages_meta") "value" (printf "%d" $pages)) -}}{{- end -}}
+    {{- with $book.publisher -}}{{- $meta = $meta | append (dict "icon" "building" "label" (i18n "library_publisher") "value" (printf "%v" .)) -}}{{- end -}}
+
+    <li class="book-card">
+      {{- if $coverURL }}
+      <div class="book-cover">
+        <img src="{{ $coverURL }}" alt="{{ printf (i18n "library_cover_alt") $title }}" width="240" height="360" loading="lazy" decoding="async">
+      </div>
+      {{- else }}
+      <div class="book-cover book-cover-fallback tone-{{ $tone }}" aria-hidden="true">
+        <span class="book-initials">{{ $initials }}</span>
+      </div>
+      {{- end }}
+      <div class="book-body">
+        <div class="book-head">
+          <h2 class="book-title">{{ $title }}</h2>
+          {{- with $book.rating }}
+            {{- $rating := int (math.Round (float .)) -}}
+            {{- if and (ge $rating 1) (le $rating 5) }}
+              {{- $stars := slice -}}
+              {{- range seq 1 5 -}}
+                {{- if le . $rating -}}{{- $stars = $stars | append "★" -}}{{- else -}}{{- $stars = $stars | append "☆" -}}{{- end -}}
+              {{- end }}
+          <span class="book-rating">
+            <span aria-hidden="true">{{ delimit $stars "" }}</span>
+            <span class="sr-only">{{ printf (i18n "library_rating") $rating }}</span>
+          </span>
+            {{- end }}
+          {{- end }}
+        </div>
+        {{- with $author }}
+        <p class="book-author">{{ . }}</p>
+        {{- end }}
+        {{- with $desc }}
+          {{- $descPlain := . | plainify | htmlUnescape -}}
+          {{- if gt (countwords $descPlain) 55 }}
+        <div class="book-desc-clamp">
+          <input class="book-desc-clamp-toggle" type="checkbox" id="{{ $toggleID }}">
+          <p class="book-desc book-desc-clamp-text">{{ $descPlain }}</p>
+          <label class="book-desc-clamp-button" for="{{ $toggleID }}">
+            <span class="desc-chevron" aria-hidden="true">{{ partial "icon.html" (dict "name" "chevron-right" "class" "icon icon-xs") }}</span>
+            <span class="book-desc-clamp-open">{{ i18n "library_expand" }}</span>
+            <span class="book-desc-clamp-close">{{ i18n "library_collapse" }}</span>
+          </label>
+        </div>
+          {{- else }}
+        <p class="book-desc">{{ $descPlain }}</p>
+          {{- end }}
+        {{- end }}
+        {{- with $meta }}
+        <p class="book-meta">
+          {{- range . }}
+          <span class="book-meta-item">
+            {{ partial "icon.html" (dict "name" .icon "class" "icon icon-xs" "stroke" 1.75) }}
+            <span class="sr-only">{{ .label }}:</span>
+            <span>{{ .value }}</span>
+          </span>
+          {{- end }}
+        </p>
+        {{- end }}
+        <div class="book-progress">
+          <div class="book-progress-head">
+            <span class="book-progress-label">{{ i18n "library_progress" }}</span>
+            <span class="book-progress-value">
+              {{- if gt $pages 0 }}
+              <span>{{ printf "%d / %d %s" $pagesRead $pages (i18n "library_pages_short") }}</span>
+              <span class="meta-sep" aria-hidden="true">·</span>
+              {{- end }}
+              <span>{{ $percent }}%</span>
+            </span>
+          </div>
+          <progress class="book-progress-bar" max="100" value="{{ $percent }}" aria-label="{{ printf (i18n "library_progress_aria") $title }}">{{ $percent }}%</progress>
+        </div>
+        {{- with $book.links }}
+        <div class="book-links">
+          {{- range . }}
+            {{- $item := . -}}
+            {{- with $item.url }}
+              {{- $url := . -}}
+              {{- $label := $item.label | default (i18n "library_read_review") -}}
+              {{- $isExternal := strings.HasPrefix $url "http" -}}
+          <a class="book-link" href="{{ $url }}"{{ if $isExternal }} target="_blank" rel="noopener noreferrer"{{ end }} aria-label="{{ printf "%s — %s" $label $title }}">
+            <span>{{ $label }}</span>
+            {{- if $isExternal -}}
+            {{ partial "icon.html" (dict "name" "external-link" "class" "icon icon-xs") }}
+            {{- else -}}
+            {{ partial "icon.html" (dict "name" "arrow-right" "class" "icon icon-xs") }}
+            {{- end -}}
+          </a>
+            {{- end }}
+          {{- end }}
+        </div>
+        {{- end }}
+      </div>
+    </li>
+    {{- end }}
+  </ul>
+  {{- else }}
+  <p class="empty-state">{{ i18n "library_empty" }}</p>
+  {{- end }}
+</main>
+{{ end }}

@@ -111,6 +111,10 @@ languages:
           name: "Doświadczenie"
           pageRef: "/experience"
           weight: 30
+        - identifier: library
+          name: "Biblioteka"
+          pageRef: "/library"
+          weight: 40
         - identifier: search
           name: "Szukaj"
           pageRef: "/search"
@@ -136,6 +140,10 @@ languages:
           name: "Experience"
           pageRef: "/experience"
           weight: 30
+        - identifier: library
+          name: "Library"
+          pageRef: "/library"
+          weight: 40
         - identifier: search
           name: "Search"
           pageRef: "/search"
