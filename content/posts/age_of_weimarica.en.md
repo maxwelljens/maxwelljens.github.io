@@ -3,7 +3,7 @@ title: "Age of Weimarica"
 description: "With the assassination of Charlie Kirk, I sensed the start of a great evil to come."
 tags: ["politics", "culture", "christianity"]
 cover:
-  image: /age_of_weimarica/card.jpg
+  image: /images/posts/age_of_weimarica/card.jpg
 date: 2025-09-13
 ---
 
@@ -26,7 +26,7 @@ later. I was also deeply disturbed. His wife Erika had become a widow and his
 two children became fatherless. His last word on this planet was 'violence',
 and violence there was.
 
-{{< figure src="/age_of_weimarica/mourning.webp" attr="Arizonans mourn Turning Point USA Founder Charlie Kirk outside the Turning Point USA headquarters in Phoenix, Arizona." >}}
+{{< figure src="/images/posts/age_of_weimarica/mourning.webp" attr="Arizonans mourn Turning Point USA Founder Charlie Kirk outside the Turning Point USA headquarters in Phoenix, Arizona." >}}
 
 For whatever reason, despite never having known or cared that much about
 Charlie's work, I felt as though the world had become a suddenly much worse
@@ -79,7 +79,7 @@ are often part of a mostly uninteresting office job or questionable political
 mongering, Charlie's table was possibly the most profound table in all of the
 western world. It was a table of democracy; of debate.
 
-![](/age_of_weimarica/prove_me_wrong.jpg)
+![](/images/posts/age_of_weimarica/prove_me_wrong.jpg)
 
 One would think, then, that such a milquetoast, kind -- if maybe a bit strange
 -- American conservative would have been assassinated, that his death would not
@@ -114,7 +114,7 @@ rising nationalist right who sought to purge the nation and restore a mythical
 past. In this fractured landscape, political solutions became impossible, and
 the stage was set for war.
 
-![](/age_of_weimarica/weimar.webp)
+![](/images/posts/age_of_weimarica/weimar.webp)
 
 When debate dies, the street becomes the arbiter. The political violence of the
 Weimar Republic was not abstract; it was disturbing and brutal. It was a war of
@@ -137,7 +137,7 @@ civilisation -- medicine, law, order -- became extensions of the political
 fight. Any semblance of a shared society had vanished. There was only the tribe
 and the weapon.
 
-![](/age_of_weimarica/wounded_soldier.webp)
+![](/images/posts/age_of_weimarica/wounded_soldier.webp)
 
 If, then, Charlie Kirk -- a man whose entire career was built on non-violence
 and dialogue -- is executed for his speech, what hope remains for the USA? His
@@ -181,7 +181,7 @@ Charlie’s martyrdom is a call to reject this temptation. It is a call to
 boldness, a command to abandon the lukewarm faith that is so easily surrendered
 when the pressure of worldly affairs mounts.
 
-{{< figure src="/age_of_weimarica/resurrection.jpg" attr="Icon of The Resurrection of Lord Jesus Christ. Not even death has dominion over Him." >}}
+{{< figure src="/images/posts/age_of_weimarica/resurrection.jpg" attr="Icon of The Resurrection of Lord Jesus Christ. Not even death has dominion over Him." >}}
 
 Do not cry for Charlie Kirk. He has won his crown. Weep instead for a world
 that murders its peacemakers. Then, pick up the weapon he wielded: a love so

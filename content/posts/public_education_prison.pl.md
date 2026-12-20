@@ -3,7 +3,7 @@ title: "Więzienie kontra edukacja publiczna"
 description: "Słyszałem od byłych więźniów opinie, że więzienie to lepsze środowisko niż szkoła publiczna. Zgadzam się z nimi."
 tags: ["kultura"]
 cover:
-  image: /public_education_prison/card.jpg
+  image: /images/posts/public_education_prison/card.jpg
 date: 2025-09-04
 
 ---
@@ -29,7 +29,7 @@ Brytyjskich panowała noc, w Singapurze i Hongkongu był dzień. Gdy w Nowej
 Zelandii i Australii zapadała noc, na brytyjskich Karaibach świeciło słońce.
 Była to gigantyczna sieć terytoriów obejmująca jedną czwartą globu.
 
-{{< figure src="/public_education_prison/british_empire.png" attr="Imperium Brytyjskie w szczytowym momencie swojego zasięgu w 1901 roku." link="/public_education_prison/british_empire.png" target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/british_empire.png" attr="Imperium Brytyjskie w szczytowym momencie swojego zasięgu w 1901 roku." link="/images/posts/public_education_prison/british_empire.png" target="_blank" >}}
 
 Nasuwa się tu oczywiste pytanie: jak Imperium Brytyjskie mogło w ogóle
 utrzymać taki kolos bez internetu czy samolotów? Około 1850 roku zaczął
@@ -87,7 +87,7 @@ zadań. Krytyczne myślenie, kreatywność i sprzeciw nie tylko nie były
 nagradzane – stanowiły zagrożenie dla całej operacji. Jakiej operacji?
 Wielkiego imperium. Nie twojej, głupcze.
 
-![](/public_education_prison/landscape_with_figures.jpg)
+![](/images/posts/public_education_prison/landscape_with_figures.jpg)
 
 Oczywiście, jak to z wieloma sprawami bywa, ten proces nie był wyłącznie
 negatywny. Rzadko kiedy tak jest. Nawet bomba atomowa utorowała drogę
@@ -110,7 +110,7 @@ tak silnych, że wywoływały schorzenie znane jako [martwica fosforowa żuchwy
 (*phossy jaw*)](https://en.wikipedia.org/wiki/Phossy_jaw), w którym biały
 fosfor dosłownie wyżerał kości ich twarzy.
 
-![](/public_education_prison/child_labourer.jpg)
+![](/images/posts/public_education_prison/child_labourer.jpg)
 
 W obliczu pokolenia fizycznie niszczonego przez przemysł interwencja państwa w
 postaci obowiązku szkolnego wygląda nie tyle na akt oświecenia, ile na
@@ -129,7 +129,7 @@ chaotycznej brutalności taśmy produkcyjnej i umieszczając na uporządkowanej,
 zdyscyplinowanej linii produkcyjnej szkoły publicznej. Był to wybór między
 dwiema fabrykami – z tą różnicą, że jedna z nich nie rozpuszczała ci kości.
 
-{{< figure src="/public_education_prison/school.jpg" attr="W XX wieku norwescy Saamowie zostali poddani polityce norwegizacji w celu ich asymilacji. Zdjęcie przedstawia dzieci Saamów w szkole z internatem dla wędrownych rodzin saamskich w Karasjok, rok 1950. Nauczanie odbywało się po norwesku. W końcu musiałem tu przemycić jakąś złośliwość." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/school.jpg" attr="W XX wieku norwescy Saamowie zostali poddani polityce norwegizacji w celu ich asymilacji. Zdjęcie przedstawia dzieci Saamów w szkole z internatem dla wędrownych rodzin saamskich w Karasjok, rok 1950. Nauczanie odbywało się po norwesku. W końcu musiałem tu przemycić jakąś złośliwość." target="_blank" >}}
 
 Przejdźmy do teraźniejszości. Można by oczekiwać, że w ciągu 120–150 lat
 zmieniło się bardzo wiele. Zazwyczaj tego typu rozwiązania przechodzą na
@@ -199,7 +199,7 @@ nie rozumiesz. Sam dopiero kilka lat temu zrozumiałem, dlaczego musiałem w
 szkole czytać powieści. Okazało się, że robiłem to dlatego, iż program nigdy
 nie był pisany z myślą o mnie – był pisany dla dziewcząt.
 
-{{< figure src="/public_education_prison/teacher_wages.jpg" attr="Zarobki (jako procent średniego dochodu rocznego) w wybranych sektorach w Norwegii w latach 1970–2010. Różowa linia oznacza edukację. W 1970 roku było to 115%, w 2010 roku – 97%. Źródło: Norweski Urząd Statystyczny." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/teacher_wages.jpg" attr="Zarobki (jako procent średniego dochodu rocznego) w wybranych sektorach w Norwegii w latach 1970–2010. Różowa linia oznacza edukację. W 1970 roku było to 115%, w 2010 roku – 97%. Źródło: Norweski Urząd Statystyczny." target="_blank" >}}
 
 Oczywiście istnieje kilka dziedzin nauki, w których siedzenie i zanudzanie się
 szczegółami to jedyny sposób na przyswojenie ważnego materiału. Liczba metod
@@ -315,7 +315,7 @@ ucznia w samym środku lekcji.
 załamania nerwowego, naturalnym ujściem stała się pornografia, łatwo dostępna
 w internecie.
 
-{{< figure src="/public_education_prison/head_vi.jpg" attr="„Head VI” („Głowa VI”) Francisa Bacona. Trafne oddanie tego, jak smakuje szkolna „socjalizacja”." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/head_vi.jpg" attr="„Head VI” („Głowa VI”) Francisa Bacona. Trafne oddanie tego, jak smakuje szkolna „socjalizacja”." target="_blank" >}}
 
 Moim zdaniem właśnie to jest prawdziwy program wychowawczy szkoły.
 Piętnastoletni kurs mistrzowski z poruszania się po świecie pozbawionym honoru,

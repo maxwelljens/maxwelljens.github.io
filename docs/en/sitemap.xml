@@ -2,137 +2,153 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/culture/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/typewriters/erika-mod-40/</loc>
+    <lastmod>2026-12-20T00:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/maszyny-do-pisania/erika-mod-40/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/typewriters/erika-mod-40/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/maszyny-do-pisania/erika-mod-40/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/ua_intro/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/typewriters/</loc>
+    <lastmod>2026-12-20T00:00:00+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/maszyny-do-pisania/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/typewriters/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/maszyny-do-pisania/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/" />
+    <loc>http://localhost:1313/en/tags/culture/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/poland/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/posts/ua_intro/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/politics/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/poland/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/" />
+    <loc>http://localhost:1313/en/tags/politics/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/tags/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/tags/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/tags/" />
+    <loc>http://localhost:1313/en/tags/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/tags/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/tags/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/tags/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/ukraine/</loc>
-    <lastmod>2026-07-15T09:20:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/ukraine/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/should_code_be_copyrighted/</loc>
-    <lastmod>2026-05-14T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/should_code_be_copyrighted/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/should_code_be_copyrighted/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/should_code_be_copyrighted/" />
+    <loc>http://localhost:1313/en/posts/should_code_be_copyrighted/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/should_code_be_copyrighted/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/should_code_be_copyrighted/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/should_code_be_copyrighted/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/software/</loc>
-    <lastmod>2026-05-14T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/software/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/technology/</loc>
-    <lastmod>2026-05-14T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/technology/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/atlas_turns/</loc>
-    <lastmod>2026-04-24T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/atlas_turns/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/atlas_turns/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/atlas_turns/" />
+    <loc>http://localhost:1313/en/posts/atlas_turns/</loc>
+    <lastmod>2026-04-24T12:05:49+02:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/atlas_turns/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/atlas_turns/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/atlas_turns/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/christianity/</loc>
-    <lastmod>2026-04-24T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/christianity/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/creative/</loc>
-    <lastmod>2026-04-24T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/creative/</loc>
+    <lastmod>2026-04-24T12:05:49+02:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/i_died_yesterday/</loc>
-    <lastmod>2026-04-05T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/i_died_yesterday/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/i_died_yesterday/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/i_died_yesterday/" />
+    <loc>http://localhost:1313/en/posts/i_died_yesterday/</loc>
+    <lastmod>2026-04-06T12:19:39+02:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/i_died_yesterday/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/i_died_yesterday/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/i_died_yesterday/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/age_of_weimarica/</loc>
-    <lastmod>2025-09-13T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/age_of_weimarica/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/age_of_weimarica/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/age_of_weimarica/" />
+    <loc>http://localhost:1313/en/posts/age_of_weimarica/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/age_of_weimarica/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/age_of_weimarica/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/age_of_weimarica/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/public_education_prison/</loc>
-    <lastmod>2025-09-04T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/public_education_prison/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/public_education_prison/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/public_education_prison/" />
+    <loc>http://localhost:1313/en/posts/public_education_prison/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/public_education_prison/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/public_education_prison/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/public_education_prison/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/economics/</loc>
-    <lastmod>2025-07-28T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/economics/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/european-union/</loc>
-    <lastmod>2025-07-28T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/european-union/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/norway/</loc>
-    <lastmod>2025-07-28T00:00:00+02:00</lastmod>
+    <loc>http://localhost:1313/en/tags/norway/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/norway_vs_eu/</loc>
-    <lastmod>2025-07-28T00:00:00+02:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/norway_vs_eu/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/norway_vs_eu/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/norway_vs_eu/" />
+    <loc>http://localhost:1313/en/posts/norway_vs_eu/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/norway_vs_eu/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/norway_vs_eu/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/norway_vs_eu/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/tags/guide/</loc>
-    <lastmod>2025-02-02T00:00:00+01:00</lastmod>
+    <loc>http://localhost:1313/en/tags/guide/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/posts/licensing_for_beginners/</loc>
-    <lastmod>2025-02-02T00:00:00+01:00</lastmod>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/posts/licensing_for_beginners/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/posts/licensing_for_beginners/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/posts/licensing_for_beginners/" />
+    <loc>http://localhost:1313/en/posts/licensing_for_beginners/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/licensing_for_beginners/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/licensing_for_beginners/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/licensing_for_beginners/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/experience/</loc>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/doswiadczenie/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/experience/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/doswiadczenie/" />
+    <loc>http://localhost:1313/en/experience/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/doswiadczenie/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/experience/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/doswiadczenie/" />
   </url>
   <url>
-    <loc>https://maxwelljensen.eu/en/library/</loc>
-    <xhtml:link rel="alternate" hreflang="pl-PL" href="https://maxwelljensen.eu/biblioteka/" />
-    <xhtml:link rel="alternate" hreflang="en-GB" href="https://maxwelljensen.eu/en/library/" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://maxwelljensen.eu/biblioteka/" />
+    <loc>http://localhost:1313/en/library/</loc>
+    <lastmod>2026-12-19T17:00:57+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/biblioteka/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/library/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/biblioteka/" />
+  </url>
+  <url>
+    <loc>http://localhost:1313/en/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/" />
+  </url>
+  <url>
+    <loc>http://localhost:1313/en/posts/</loc>
+    <lastmod>2026-12-16T13:25:16+01:00</lastmod>
+    <xhtml:link rel="alternate" hreflang="pl-PL" href="http://localhost:1313/posts/" />
+    <xhtml:link rel="alternate" hreflang="en-GB" href="http://localhost:1313/en/posts/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="http://localhost:1313/posts/" />
   </url>
 </urlset>

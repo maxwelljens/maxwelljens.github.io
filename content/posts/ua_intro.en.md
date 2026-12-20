@@ -3,7 +3,7 @@ title: "Introduction to the East for Western Friends"
 description: "In light of recent events that led to a serious divide between Poland and Ukraine, it is essential to understand cursory history of the region."
 tags: ["ukraine", "poland", "politics", "culture"]
 cover:
-  image: /ua_intro/card.jpg
+  image: /images/posts/ua_intro/card.jpg
 date: 2026-07-15T09:20:00
 
 ---
@@ -80,7 +80,7 @@ only in the last 80 years.
 
 ## The Polish-Lithuanian Commonwealth
 
-![Flag of the Polish-Lithuanian Commonwealth](/ua_intro/commonwealth_flag.webp)
+![Flag of the Polish-Lithuanian Commonwealth](/images/posts/ua_intro/commonwealth_flag.webp)
 
 In order to to begin understanding Poland, one has to first understand that
 Poland was throughout the 16th, 17th, and 18th centuries a superpower. Founded
@@ -97,7 +97,7 @@ the largest Ottoman incursion into Europe that likely saved it from
 Islam](https://en.wikipedia.org/wiki/Battle_of_Vienna). Europeans generally do
 not give enough credit to us for this.
 
-{{< figure src="/ua_intro/commonwealth.webp" alt="Map of the Polish-Lithuanian Commonwealth at its greatest extent in 1619" attr="Map showing the Polish–Lithuanian Commonwealth at its maximum extent following the Truce of Deulino, superimposed on present-day national borders. Red is all of the territory that was ruled by Zygmunt III Waza in 1619." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/commonwealth.webp" alt="Map of the Polish-Lithuanian Commonwealth at its greatest extent in 1619" attr="Map showing the Polish–Lithuanian Commonwealth at its maximum extent following the Truce of Deulino, superimposed on present-day national borders. Red is all of the territory that was ruled by Zygmunt III Waza in 1619." target="_blank" >}}
 
 From looking at the above map, it should be clear why it is worthwhile to start
 learning about Eastern Europe with the Polish-Lithuanian Commonwealth. The
@@ -177,7 +177,7 @@ incredibly progressive system that prevented tyranny, but it also sowed the
 seeds of the Commonwealth's eventual inability to govern its vast, untamed
 eastern territories.
 
-![Painting of the Winged Hussars, an elite Polish unit comprised of nobles](/ua_intro/winged_hussars.webp)
+![Painting of the Winged Hussars, an elite Polish unit comprised of nobles](/images/posts/ua_intro/winged_hussars.webp)
 
 ## The proto-Ukrainians
 
@@ -193,7 +193,7 @@ Wild West. It was a vast, fertile, but highly dangerous frontier. It was
 nominally under the control of the Polish Crown, but the Sejm's laws carried
 very little weight out there.
 
-{{< figure src="/ua_intro/crimean_khanate.gif" alt="Map of the Crimean Khanate in 1600" attr="Map showing the Crimean Khanate in ca. 1600." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/crimean_khanate.gif" alt="Map of the Crimean Khanate in 1600" attr="Map showing the Crimean Khanate in ca. 1600." target="_blank" >}}
 
 Why was it dangerous? Because just south of the Wild Fields lay the Crimean
 Khanate, a vassal state of the Ottoman Empire populated by the Tatars. For
@@ -210,7 +210,7 @@ To survive in this brutal environment, a unique warrior culture emerged: [the
 Cossacks](https://en.wikipedia.org/wiki/Cossacks).
 
 ![Painting: Reply of the Zaporozhian Cossacks by Ilya Repin (date unknown, oil
-on canvas)](/ua_intro/cossacks.jpg)
+on canvas)](/images/posts/ua_intro/cossacks.jpg)
 
 The Cossacks were not an ethnic group in the modern sense. They were a diverse
 mix of runaway serfs escaping oppressive Polish landlords, adventurers,
@@ -236,7 +236,7 @@ them these rights. Instead of integrating them, Polish magnates tried to turn
 the Cossacks into serfs to work their massive agricultural estates in the east.
 
 ![Sketch showing the Batih Massacre; massacre of Polish prisoners of
-war](/ua_intro/batih_massacre.jpg)
+war](/images/posts/ua_intro/batih_massacre.jpg)
 
 The result was catastrophic. In 1648, a brilliant and in equal measure ruthless
 Cossack leader named Bohdan Khmelnytsky launched [a massive uprising against
@@ -329,7 +329,7 @@ When World War I ended in 1918, the Russian, Austro-Hungarian, and German
 empires collapsed. Suddenly, there was a massive power vacuum in Eastern
 Europe, and everyone made a desperate dash for independence.
 
-{{< figure src="/ua_intro/pilsudski.jpg" alt="Portrait of Józef Piłsudski" attr="Józef Piłsudski, Marshal of Poland. Piłsudski is our hero, even though he is highly polarising and controversial. He is also subject to many rifts between Poland and Ukraine, which will be explored later." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/pilsudski.jpg" alt="Portrait of Józef Piłsudski" attr="Józef Piłsudski, Marshal of Poland. Piłsudski is our hero, even though he is highly polarising and controversial. He is also subject to many rifts between Poland and Ukraine, which will be explored later." target="_blank" >}}
 
 Poland, led by [Józef
 Piłsudski](https://en.wikipedia.org/wiki/J%C3%B3zef_Pi%C5%82sudski),
@@ -367,7 +367,7 @@ Democrats. They preferred outright territorial annexation over a federation of
 equals. The new borders were drawn in a way that essentially carved up Ukraine
 and Belarus between Poland and the Soviet Union.
 
-![Map of the Second Polish Republic in 1933](/ua_intro/second_republic.jpg)
+![Map of the Second Polish Republic in 1933](/images/posts/ua_intro/second_republic.jpg)
 
 To a western observer looking at a map, Poland's victory over the Bolsheviks
 might look like a massive triumph; a miracle, even. Piłsudski, however,
@@ -417,7 +417,7 @@ Volhynia, in the late 1930s, similar things happened to what Israel does today
 in the West Bank. It was not pretty. In fact, my parish prays to the martyrs of
 Chełm and Podlasie, who have been martyred during this period.
 
-{{< figure src="/ua_intro/holodomor.jpg" alt="Photo: Passers-by and the corpse of a starved man on a street in Kharkiv (1932)" attr="What happened to Ukrainians during Holodomor. Shown in this photo are passers-by and the corpse of a starved man on a street in Kharkiv (1932)." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/holodomor.jpg" alt="Photo: Passers-by and the corpse of a starved man on a street in Kharkiv (1932)" attr="What happened to Ukrainians during Holodomor. Shown in this photo are passers-by and the corpse of a starved man on a street in Kharkiv (1932)." target="_blank" >}}
 
 Further in Poland: when Ukrainian and Belorussian minorities, frustrated by
 having no state to call their own, began stirring up rebellion, the Polish
@@ -441,7 +441,7 @@ Piłsudski's government took an even darker step. By presidential order, Poland
 established the [Bereza Kartuska concentration
 camp](https://en.wikipedia.org/wiki/Bereza_Kartuska_Prison).
 
-{{< figure src="/ua_intro/bereza.jpg" alt="Photo from 2010s showing the remains of the Bereza Kartuska concentration camp, main building." attr="Main building of the Bereza Kartuska concentration camp, in which a lot of Ukrainians and Belorussians did not have a good time." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/bereza.jpg" alt="Photo from 2010s showing the remains of the Bereza Kartuska concentration camp, main building." attr="Main building of the Bereza Kartuska concentration camp, in which a lot of Ukrainians and Belorussians did not have a good time." target="_blank" >}}
 
 If you are a westerner reading this, try to put yourself in the shoes of a
 young Ukrainian in the 1930s. You have no state, your people to the east are
@@ -467,7 +467,7 @@ look like saints in comparison.
 
 ## Extermination of everyone
 
-![Map showing the regions of Volhynia and Galicia](/ua_intro/wolyn_map.png)
+![Map showing the regions of Volhynia and Galicia](/images/posts/ua_intro/wolyn_map.png)
 
 What followed was the [Volhynia Massacre, a campaign of systematic ethnic
 cleansing](https://en.wikipedia.org/wiki/Massacres_of_Poles_in_Volhynia_and_Eastern_Galicia)
@@ -476,7 +476,7 @@ to the human mind: to entirely purge Volhynia and Eastern Galicia of
 non-Ukrainians so that, when the war ended, Poland could lay no demographic
 claim to the land.
 
-{{< figure src="/ua_intro/lipniki.jpg" alt="Photo: massacred Poles during the Volhynia Massacre in Lipniki (1943)." attr="Polish civilian victims of massacre committed by UPA, assisted by ordinary Ukrainian peasantry in the village of Lipniki (1943)." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/lipniki.jpg" alt="Photo: massacred Poles during the Volhynia Massacre in Lipniki (1943)." attr="Polish civilian victims of massacre committed by UPA, assisted by ordinary Ukrainian peasantry in the village of Lipniki (1943)." target="_blank" >}}
 
 Because ammunition was scarce and expensive, the UPA rarely used firearms for
 these mass executions. Instead, they relied on agricultural tools. Polish
@@ -504,7 +504,7 @@ churches were set on fire and collapsed on top of them. In Poryck alone,
 roughly 200 parishioners were murdered alongside their priest, who was killed
 while standing at the altar.
 
-{{< figure src="/ua_intro/kisielin.jpg" alt="Photo: ruins of the church in Kisielin where the massacre took place." attr="The Kisielin massacre was a slaughter of Polish worshippers on 11 July 1943 during a Sunday Mass." target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/kisielin.jpg" alt="Photo: ruins of the church in Kisielin where the massacre took place." attr="The Kisielin massacre was a slaughter of Polish worshippers on 11 July 1943 during a Sunday Mass." target="_blank" >}}
 
 By the end of the slaughter -- which actually ended only in 1945 when
 Soviets have regained the territory -- roughly 100,000 Polish civilians had
@@ -577,7 +577,7 @@ back to class.
 
 ## Poland today
 
-![Polish generals graduate from academy](/ua_intro/polska.jpg)
+![Polish generals graduate from academy](/images/posts/ua_intro/polska.jpg)
 
 Another question that is slightly less obvious, but nevertheless worth talking
 about, is what about Poland today? I think a lot of westerners were shocked not
@@ -627,7 +627,7 @@ hypocrites?
 
 ### Stepan Bandera
 
-![Portrait of Stepan Bandera](/ua_intro/stepan.jpg)
+![Portrait of Stepan Bandera](/images/posts/ua_intro/stepan.jpg)
 
 Before we can begin talking about Piłsudski and his rule, it is important to
 establish exactly who the leader of the ONU and UPA was. His name was Stepan
@@ -678,7 +678,7 @@ followers organized massive pogroms against Jews in Western Ukraine, shouting
 slogans like: "Long live Adolf Hitler and Stepan Bandera, death to the Jews and
 the Communists".
 
-{{< figure src="/ua_intro/banderists.jpg" alt="Photo: people in Ukraine honouring Stepan Bandera (2015)." attr="Procession in honour of the 106th anniversary of the birthday of Stepan Bandera (Kyiv, 2015)" target="_blank" >}}
+{{< figure src="/images/posts/ua_intro/banderists.jpg" alt="Photo: people in Ukraine honouring Stepan Bandera (2015)." attr="Procession in honour of the 106th anniversary of the birthday of Stepan Bandera (Kyiv, 2015)" target="_blank" >}}
 
 Eventually, Bandera overplayed his hand by declaring an independent Ukrainian
 state without Hitler's permission. The Germans arrested him, but he was not
@@ -739,7 +739,7 @@ for some Jewish
 pogroms](https://en.wikipedia.org/wiki/Pogroms_during_the_Russian_Civil_War).
 
 ![Piłsudski walking with his generals during the May
-Coup](/ua_intro/sanacja.jpg)
+Coup](/images/posts/ua_intro/sanacja.jpg)
 
 It was only when Piłsudski's political rivals, the National Democrats, usurped
 the peace negotiations in 1921 that this dream was killed. After the war,
@@ -794,7 +794,7 @@ execute his policies could be ruthless, and their actions were far from
 innocent. If we want to have an honest conversation about hypocrisy, we should
 look at a Polish general named Lucjan Żeligowski.
 
-![Photo: Lucjan Żeligowski](/ua_intro/lucjan.jpg)
+![Photo: Lucjan Żeligowski](/images/posts/ua_intro/lucjan.jpg)
 
 In 1920, the status of the city of Vilnius, Lithuania, became a massive
 geopolitical flashpoint. The city was historically tied to the Grand Duchy of
@@ -813,7 +813,7 @@ piece of Lithuanian territory and established a puppet state called the
 Republic of Central Lithuania. Unsurprisingly, just two years later, this
 territory was directly annexed into the Second Polish Republic.
 
-![Map showing the carving of Lithuania](/ua_intro/wilno.png)
+![Map showing the carving of Lithuania](/images/posts/ua_intro/wilno.png)
 
 For tearing a piece of territory away from Lithuania through bloodshed,
 Żeligowski was highly rewarded by Piłsudski and the rest of the Polish military
@@ -882,4 +882,4 @@ doormat.
 
 Hope this helps.
 
-![Polish Eagle](/ua_intro/godlo.jpg)
+![Polish Eagle](/images/posts/ua_intro/godlo.jpg)

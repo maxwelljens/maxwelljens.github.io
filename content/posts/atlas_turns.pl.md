@@ -3,7 +3,7 @@ title: 'Gdy Atlas się odwraca'
 description: "Opowiadanie o dramatycznych przeżyciach między Poncjuszem Piłatem a Jezusem Chrystusem."
 tags: ["twórczość", "chrześcijaństwo"]
 cover:
- image: /atlas_turns/card.jpg
+ image: /images/posts/atlas_turns/card.jpg
 date: 2026-04-24
 aliases:
   - "/pl/posts/atlas_turns/"

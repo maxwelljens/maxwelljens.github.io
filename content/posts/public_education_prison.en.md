@@ -3,7 +3,7 @@ title: "Prison vs. Public Education"
 description: "I have heard statements from ex-convicts that prison is a better environment than public school. I agree."
 tags: ["culture"]
 cover:
-  image: /public_education_prison/card.jpg
+  image: /images/posts/public_education_prison/card.jpg
 date: 2025-09-04
 ---
 
@@ -27,7 +27,7 @@ Kong. If it was night in New Zealand and Australia, it was day in British
 Caribbean. It was an enormous network of territories spanning a quarter of the
 globe.
 
-{{< figure src="/public_education_prison/british_empire.png" attr="British Empire at its greatest extent in 1901." link="/public_education_prison/british_empire.png" target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/british_empire.png" attr="British Empire at its greatest extent in 1901." link="/images/posts/public_education_prison/british_empire.png" target="_blank" >}}
 
 This raises an obvious question: how could the British Empire possibly maintain
 such an empire without the Internet or airplanes? The electrical telegraph did
@@ -84,7 +84,7 @@ repetitive tasks. Critical thought, creativity, and dissent were not just
 unrewarded, they were liabilities to the operation. Which one? Of the grand
 empire. Not yours, stupid.
 
-![](/public_education_prison/landscape_with_figures.jpg)
+![](/images/posts/public_education_prison/landscape_with_figures.jpg)
 
 Of course, as with many things, this development was not exclusively negative.
 Rarely is this the case. Even the atomic bomb paved way for the best method of
@@ -105,7 +105,7 @@ exposed to toxins so potent they caused a condition known as ['phossy
 jaw,'](https://en.wikipedia.org/wiki/Phossy_jaw) where the white phosphorus
 would literally rot the bone from their faces.
 
-![](/public_education_prison/child_labourer.jpg)
+![](/images/posts/public_education_prison/child_labourer.jpg)
 
 Faced with a generation being physically disintegrated by industry, the state’s
 intervention with compulsory education looks less like an act of enlightenment
@@ -124,7 +124,7 @@ the chaotic brutality of the assembly line and placing them onto the
 structured, disciplined production line of the public school. It was a choice
 between two factories, but one of them didn't actively dissolve your bones.
 
-{{< figure src="/public_education_prison/school.jpg" attr="In the 20th century, the Norwegian Sami were subjected to a Norwegianisation policy with the goal of assimilation. The photo shows Sami children at a boarding school for migrant Sami children in Karasjok, 1950. The teaching was in Norwegian. I had to include something mean here, after all." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/school.jpg" attr="In the 20th century, the Norwegian Sami were subjected to a Norwegianisation policy with the goal of assimilation. The photo shows Sami children at a boarding school for migrant Sami children in Karasjok, 1950. The teaching was in Norwegian. I had to include something mean here, after all." target="_blank" >}}
 
 Now to the present. One would expect a lot to have changed over the course of
 120-150 years. Usually, these sorts of developments undergo truly radical
@@ -190,7 +190,7 @@ don't understand. I didn't understand why I had to read novels either, until
 only a few years ago. Turns out, I had to do it because it was never meant for
 me, it was for the girls.
 
-{{< figure src="/public_education_prison/teacher_wages.jpg" attr="Wages (in percentage of yearly average income) for certain sectors in Norway between 1970 and 2010. Pink line is education. It was 115% in 1970, in 2010 it was 97%. Source is Statistics Norway." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/teacher_wages.jpg" attr="Wages (in percentage of yearly average income) for certain sectors in Norway between 1970 and 2010. Pink line is education. It was 115% in 1970, in 2010 it was 97%. Source is Statistics Norway." target="_blank" >}}
 
 Of course, there are a few scholarly domains where sitting down and boring
 yourself with the details is the only way of learning an important topic. There
@@ -304,7 +304,7 @@ by a student in the middle of an ongoing lesson.
 the verge of mental collapse, the natural outlet was pornography, readily
 accessible through the Internet.
 
-{{< figure src="/public_education_prison/head_vi.jpg" attr="Francis Bacon's 'Head VI.' An accurate depiction of what the 'social aspect' of school feels like." target="_blank" >}}
+{{< figure src="/images/posts/public_education_prison/head_vi.jpg" attr="Francis Bacon's 'Head VI.' An accurate depiction of what the 'social aspect' of school feels like." target="_blank" >}}
 
 In my mind, this is the actual social curriculum. It is a fifteen-year
 masterclass in navigating a world without honour, a practicum in mistrust, and

@@ -3,7 +3,7 @@ title: '"I Died Yesterday"'
 description: "A short story detailing the relationship between an Eastern Orthodox layman and his priest, culminating in something beyond this world."
 tags: ["creative", "christianity"]
 cover:
- image: /i_died_yesterday/card.jpg
+ image: /images/posts/i_died_yesterday/card.jpg
 date: 2026-04-05
 ---
 

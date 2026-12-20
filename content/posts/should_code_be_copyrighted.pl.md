@@ -3,7 +3,7 @@ title: "Czy kod powinien podlegać prawu autorskiemu?"
 description: "Rozważania nad tym, czy prawo autorskie, stworzone z myślą o dziełach twórczych, powinno mieć zastosowanie do czegoś tak funkcjonalnego i matematycznego jak kod źródłowy."
 tags: ["oprogramowanie", "technologia", "polityka"]
 cover:
-  image: /should_software_be_copyrighted/card.jpg
+  image: /images/posts/should_software_be_copyrighted/card.jpg
 date: 2026-05-14
 
 ---
@@ -218,7 +218,7 @@ konwencji berneńskiej](https://en.wikipedia.org/wiki/Berne_Convention) (lata
 lat](https://www.lesswrong.com/posts/z766eMZavaTuCqGqL/when-should-copyright-get-shorter),
 a tym bardziej była zbywalna.
 
-{{< figure src="/should_software_be_copyrighted/copyright_graph.png" attr="Wydłużanie czasu trwania ochrony prawnoautorskiej na przestrzeni lat w Stanach Zjednoczonych." >}}
+{{< figure src="/images/posts/should_software_be_copyrighted/copyright_graph.png" attr="Wydłużanie czasu trwania ochrony prawnoautorskiej na przestrzeni lat w Stanach Zjednoczonych." >}}
 
 ### Dlaczego więc nie wyprowadzisz się do Rosji?
 

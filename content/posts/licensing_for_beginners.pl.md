@@ -4,7 +4,7 @@ description: "Jak prawidłowo licencjonować swoje oprogramowanie i co w ogóle 
 date: "2022-03-22"
 tags: ["poradnik", "oprogramowanie"]
 cover:
-  image: /licensing_for_beginners/card.webp
+  image: /images/posts/licensing_for_beginners/card.webp
 lastmod: "2025-02-02"
 
 ---

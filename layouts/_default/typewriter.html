@@ -1,0 +1,144 @@
+{{ define "main" }}
+{{- $isRoot := eq .Kind "section" -}}
+{{- $lang := site.Language.Lang -}}
+{{- $anatomy := hugo.Data.anatomy.parts | default slice -}}
+<main id="main" class="shell page typewriter-page{{ if $isRoot }} is-intro{{ end }}">
+  {{- if $isRoot }}
+  <div class="typewriter-hero">
+    <div class="typewriter-hero-media">
+      <img class="typewriter-cutout" src="/images/typewriters/typewriter.webp" alt="" width="900" height="974" decoding="async">
+    </div>
+    <div class="typewriter-hero-text">
+      <header class="page-header">
+        <h1 class="page-title">{{ .Title }}</h1>
+        {{- with .Params.lead }}
+        <p class="page-lead">{{ . | plainify | htmlUnescape }}</p>
+        {{- end }}
+      </header>
+      {{- with .Params.intro }}
+      <div class="typewriter-intro">{{ . | markdownify }}</div>
+      {{- end }}
+    </div>
+  </div>
+
+  <div class="anatomy-layout">
+    <div class="typewriter-content">
+      {{- with .Content }}
+      <article class="prose typewriter-body">
+        {{ . }}
+      </article>
+      {{- end }}
+      {{- $children := .RegularPagesRecursive.ByTitle -}}
+      {{- if $children }}
+      <section class="doc-section" aria-labelledby="models-heading">
+        <h2 id="models-heading" class="doc-heading">{{ i18n "typewriter_models" }}</h2>
+        <ul class="model-list" role="list">
+          {{- range $children }}
+          <li class="model-card">
+            <a href="{{ .RelPermalink }}">
+              <span class="model-main">
+                <span class="model-title">{{ .Title }}</span>
+                {{- with .Description }}<span class="model-desc">{{ . | plainify | htmlUnescape }}</span>{{ end }}
+              </span>
+              {{ partial "icon.html" (dict "name" "arrow-right" "class" "icon icon-sm") }}
+            </a>
+          </li>
+          {{- end }}
+        </ul>
+      </section>
+      {{- end }}
+    </div>
+
+    {{- if $anatomy }}
+    <aside class="anatomy-widget" aria-labelledby="anatomy-heading">
+      <h2 id="anatomy-heading" class="doc-heading">{{ i18n "typewriter_anatomy" }}</h2>
+      <figure class="anatomy-figure">
+        <img src="/images/typewriters/erika_mod40.svg" alt="{{ i18n "typewriter_anatomy_alt" }}" width="339" height="285" loading="lazy" decoding="async">
+        <svg class="anatomy-pins" viewBox="0 0 339 285" aria-hidden="true" focusable="false">
+          {{- range $i, $part := $anatomy }}
+          {{- $n := add $i 1 -}}
+          {{- $cx := math.Round (div (mul (float $part.x) 339.0) 100.0) -}}
+          {{- $cy := math.Round (div (mul (float $part.y) 285.0) 100.0) -}}
+          {{- $lx := $cx -}}
+          {{- $ly := sub $cy 13 -}}
+          {{- if isset $part "label_x" -}}{{- $lx = math.Round (div (mul (float $part.label_x) 339.0) 100.0) -}}{{- end -}}
+          {{- if isset $part "label_y" -}}{{- $ly = math.Round (div (mul (float $part.label_y) 285.0) 100.0) -}}{{- end -}}
+          {{- $anchor := $part.anchor | default "middle" -}}
+          {{- $name := $part.name -}}
+          {{- if reflect.IsMap $name -}}{{- $name = index $name $lang | default (index $name "pl") -}}{{- end -}}
+          <a class="anatomy-pin" id="pin-{{ $n }}" href="#part-{{ $n }}" tabindex="-1">
+            <circle class="anatomy-pin-dot" cx="{{ $cx }}" cy="{{ $cy }}" r="8"></circle>
+            <text class="anatomy-pin-number" x="{{ $cx }}" y="{{ add $cy 3.5 }}">{{ $n }}</text>
+            <text class="anatomy-pin-label" x="{{ $lx }}" y="{{ $ly }}" text-anchor="{{ $anchor }}">{{ $name }}</text>
+          </a>
+          {{- end }}
+        </svg>
+      </figure>
+      <ol class="anatomy-legend">
+        {{- range $i, $part := $anatomy }}
+        {{- $n := add $i 1 -}}
+        {{- $name := $part.name -}}
+        {{- if reflect.IsMap $name -}}{{- $name = index $name $lang | default (index $name "pl") -}}{{- end -}}
+        {{- $note := $part.note | default "" -}}
+        {{- if reflect.IsMap $note -}}{{- $note = index $note $lang | default (index $note "pl") -}}{{- end -}}
+        <li class="anatomy-item" id="part-{{ $n }}">
+          <span class="anatomy-num" aria-hidden="true">{{ $n }}</span>
+          <span class="anatomy-text">
+            <span class="anatomy-name">{{ $name }}</span>
+            {{- with $note }}<span class="anatomy-note">{{ . }}</span>{{ end }}
+          </span>
+        </li>
+        {{- end }}
+      </ol>
+    </aside>
+    {{- end }}
+  </div>
+  {{- else }}
+  <a class="back-link" href="{{ .Parent.RelPermalink }}">
+    {{ partial "icon.html" (dict "name" "arrow-left" "class" "icon icon-sm") }}
+    <span>{{ .Parent.LinkTitle }}</span>
+  </a>
+  <header class="page-header">
+    {{- if not .Date.IsZero }}
+    <p class="article-meta typewriter-meta">
+      <span class="article-meta-item">
+        {{ partial "icon.html" (dict "name" "calendar" "class" "icon icon-xs") }}
+        <time datetime="{{ .Date.Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat .Date }}</time>
+      </span>
+      {{- if ne (.Lastmod.Format "2006-01-02") (.Date.Format "2006-01-02") }}
+      <span class="article-meta-item">
+        {{ partial "icon.html" (dict "name" "refresh-cw" "class" "icon icon-xs") }}
+        <span>{{ i18n "updated" }} <time datetime="{{ .Lastmod.Format "2006-01-02" }}">{{ time.Format site.Params.dateFormat .Lastmod }}</time></span>
+      </span>
+      {{- end }}
+    </p>
+    {{- end }}
+    <h1 class="page-title">{{ .Title }}</h1>
+    {{- with .Params.lead }}
+    <p class="page-lead">{{ . | plainify | htmlUnescape }}</p>
+    {{- end }}
+  </header>
+
+  {{- $specs := .Params.specs | default slice -}}
+  <div class="typewriter-grid{{ if not $specs }} typewriter-grid--solo{{ end }}">
+    {{- with $specs }}
+    <aside class="typewriter-rail" aria-label="{{ i18n "typewriter_specs" }}">
+      <dl class="spec-list">
+        {{- range . }}
+        <div class="spec-item">
+          <dt>{{ .label }}</dt>
+          <dd>{{ .value }}</dd>
+        </div>
+        {{- end }}
+      </dl>
+    </aside>
+    {{- end }}
+    {{- with .Content }}
+    <article class="prose typewriter-body typewriter-main">
+      {{ . }}
+    </article>
+    {{- end }}
+  </div>
+  {{- end }}
+</main>
+{{ end }}

@@ -5,9 +5,13 @@ css:
     sh scripts/build-css.sh
 
 # Build the production site into docs/ and validate it
-build: css
+build: css doc-thumbs
     hugo --gc
     python3 scripts/check-site.py
+
+# Generate WebP page thumbnails for PDFs used by the documents shortcode
+doc-thumbs:
+    python3 scripts/build-doc-thumbs.py
 
 # Validate the built docs/ output
 check:

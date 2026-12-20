@@ -2,8 +2,8 @@
 {{- $postsPage := site.GetPage "/posts" -}}
 {{- $experiencePage := site.GetPage "/experience" -}}
 {{- $recent := first 5 (where site.RegularPages "Section" "posts") -}}
-{{- $saintURL := "/st_tsar_nicholas_ii_icon.jpg" -}}
-{{- with resources.Get "st_tsar_nicholas_ii_icon.jpg" -}}
+{{- $saintURL := "/images/site/st_tsar_nicholas_ii_icon.jpg" -}}
+{{- with resources.Get "images/site/st_tsar_nicholas_ii_icon.jpg" -}}
   {{- $saintURL = (.Resize "360x webp q82").RelPermalink -}}
 {{- end -}}
 <main id="main">
@@ -40,7 +40,7 @@
           </div>
           <div class="poster-stage">
             <span class="poster-star" aria-hidden="true">{{ partial "icon.html" (dict "name" "asterisk" "class" "poster-star-icon" "stroke" 2.4) }}</span>
-            <img class="poster-portrait" src="/me.jpg" alt="{{ i18n "portrait_alt" }}" width="200" height="200">
+            <img class="poster-portrait" src="/images/site/me.jpg" alt="{{ i18n "portrait_alt" }}" width="200" height="200">
           </div>
           <figcaption class="poster-foot">
             <span class="poster-name">Maxwell Jensen</span>

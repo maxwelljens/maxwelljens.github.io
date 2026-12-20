@@ -3,7 +3,7 @@ title: 'Atlas Turns'
 description: "A short story detailing the dramatic encounter between Pontius Pilatus and Jesus Christ."
 tags: ["creative", "christianity"]
 cover:
- image: /atlas_turns/card.jpg
+ image: /images/posts/atlas_turns/card.jpg
 date: 2026-04-24
 ---
 

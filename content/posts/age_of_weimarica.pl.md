@@ -3,7 +3,7 @@ title: "Epoka Weimeryki"
 description: "Wraz z zabójstwem Charliego Kirka wyczułem nadejście wielkiego zła."
 tags: ["polityka", "kultura", "chrześcijaństwo"]
 cover:
-  image: /age_of_weimarica/card.jpg
+  image: /images/posts/age_of_weimarica/card.jpg
 date: 2025-09-13
 
 ---
@@ -28,7 +28,7 @@ wstrząśnięty. Jego żona Erika została wdową, a dwoje dzieci straciło ojca
 Ostatnim słowem, jakie wypowiedział na tym świecie, była „przemoc” – i przemoc
 faktycznie nadeszła.
 
-{{< figure src="/age_of_weimarica/mourning.webp" attr="Mieszkańcy Arizony opłakują założyciela Turning Point USA, Charliego Kirka, przed siedzibą organizacji w Phoenix w Arizonie." >}}
+{{< figure src="/images/posts/age_of_weimarica/mourning.webp" attr="Mieszkańcy Arizony opłakują założyciela Turning Point USA, Charliego Kirka, przed siedzibą organizacji w Phoenix w Arizonie." >}}
 
 Z jakiegoś powodu, mimo że nigdy wcześniej nie śledziłem zbytnio działalności
 Charliego ani specjalnie się nią nie interesowałem, poczułem nagle, że świat
@@ -84,7 +84,7 @@ nas siedzenie za stołem oznacza nużącą pracę biurową albo wątpliwe moraln
 politykierstwo, stół Charliego był prawdopodobnie najważniejszym stołem w całym
 świecie Zachodu. Był to stół demokracji – stół debaty.
 
-![](/age_of_weimarica/prove_me_wrong.jpg)
+![](/images/posts/age_of_weimarica/prove_me_wrong.jpg)
 
 Można by więc sądzić, że gdy zamordowano tak umiarkowanego i życzliwego – choć
 może nieco osobliwego – amerykańskiego konserwatystę, jego śmierć nie pozostawi
@@ -120,7 +120,7 @@ oczyścić naród i przywrócić mityczną przeszłość. W tak rozbitym społec
 polityczne rozwiązania stały się niemożliwe, a scena została przygotowana pod
 wojnę.
 
-![](/age_of_weimarica/weimar.webp)
+![](/images/posts/age_of_weimarica/weimar.webp)
 
 Kiedy umiera debata, arbitrem staje się ulica. Przemoc polityczna w Republice
 Weimarskiej nie była abstrakcją; była przerażająca i brutalna. Była to wojna
@@ -142,7 +142,7 @@ mające podtrzymywać cywilizację – medycyna, prawo, porządek – zamieniał
 przedłużenie politycznej walki. Wszelkie pozory wspólnoty zniknęły. Zostało
 tylko własne plemię i broń.
 
-![](/age_of_weimarica/wounded_soldier.webp)
+![](/images/posts/age_of_weimarica/wounded_soldier.webp)
 
 Jeśli więc Charlie Kirk – człowiek, którego cała kariera opierała się na
 wyrzeczeniu się przemocy i na dialogu – zostaje stracony za swoje słowa, jaka
@@ -186,7 +186,7 @@ jest wezwaniem do odrzucenia tej pokusy. Jest wezwaniem do odwagi, nakazem
 porzucenia letniej wiary, z której tak łatwo rezygnujemy pod naporem doczesnych
 spraw.
 
-{{< figure src="/age_of_weimarica/resurrection.jpg" attr="Ikona Zmartwychwstania Pana Jezusa Chrystusa. Nawet śmierć nie ma nad Nim władzy." >}}
+{{< figure src="/images/posts/age_of_weimarica/resurrection.jpg" attr="Ikona Zmartwychwstania Pana Jezusa Chrystusa. Nawet śmierć nie ma nad Nim władzy." >}}
 
 Nie płaczcie nad Charliem Kirkiem. On zdobył już swój wieniec. Płaczcie raczej
 nad światem, który morduje swoich rozjemców. A potem chwyćcie za broń, którą

@@ -3,7 +3,7 @@ title: "Norway vs. EU: Shooting Itself in the Foot?"
 description: "Does Norway staying out of the EU ultimately fail to achieve Norway's self-stated goal of 'independence' and 'liberty?' I think so. Here's why."
 tags: ["economics", "politics", "norway", "european union"]
 cover:
-  image: /norway_vs_eu/card.jpg
+  image: /images/posts/norway_vs_eu/card.jpg
 date: 2025-07-28
 ---
 
@@ -43,7 +43,7 @@ As someone from Mandal who prefers rural life, I can resonate with this fear,
 even if I still think it was misplaced. In my experience, Brussels or not, the
 government is going to have its way with you.
 
-{{< figure src="/norway_vs_eu/1994_referendums.png" caption="Results of 1994 European Union referendums in Norway and Sweden. Statistics based on Statistics Norway." >}}
+{{< figure src="/images/posts/norway_vs_eu/1994_referendums.png" caption="Results of 1994 European Union referendums in Norway and Sweden. Statistics based on Statistics Norway." >}}
 
 These voter motivations more or less align with what I know from Norwegians,
 as someone who lived there my whole life. Throughout many
@@ -100,7 +100,7 @@ one must ask if the trade-off was worth it. Has Norway truly protected its
 independence and liberty, or has it simply exchanged a seat at the table for a
 stool in the hallway?
 
-![Stanczyk by Jan Matejko](/norway_vs_eu/stanczyk.jpg)
+![Stanczyk by Jan Matejko](/images/posts/norway_vs_eu/stanczyk.jpg)
 
 Of course, critics of this view have valid rebuttals. They will argue that the
 quarter of EU legislation Norway *doesn't* adopt makes all the difference,
@@ -136,7 +136,7 @@ concerns](https://www.euractiv.com/section/politics/news/hungarys-orban-says-he-
 His ultimatum highlighted his willingness to use Hungary’s unanimity vote as
 leverage.
 
-{{< figure src="/norway_vs_eu/orban_putin.webp" caption="Viktor Orbán (left) meeting Vladimir Putin (right). From [BBC News](https://www.bbc.com/news/articles/cml29r8d2zxo)" >}}
+{{< figure src="/images/posts/norway_vs_eu/orban_putin.webp" caption="Viktor Orbán (left) meeting Vladimir Putin (right). From [BBC News](https://www.bbc.com/news/articles/cml29r8d2zxo)" >}}
 ![]()
 
 Norway, in contrast, has no such lever. When the EU formulates a common foreign
@@ -159,7 +159,7 @@ Legions. Very little could have been done to prevent Gaul's demise, but one
 thing that absolutely would have stopped all of Caesar's ambitions would be
 simple: joining the Roman Republic.
 
-![Vercingetorix Throws Down His Arms at the Feet of Julius Caesar by Lionel Royer](/norway_vs_eu/caesar.jpg)
+![Vercingetorix Throws Down His Arms at the Feet of Julius Caesar by Lionel Royer](/images/posts/norway_vs_eu/caesar.jpg)
 
 Luckily, the EU is nowhere near as fearsome as Julius Caesar and his Legions,
 but the same principle applies in Norway's situation. The point also isn't to

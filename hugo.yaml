@@ -4,6 +4,7 @@ copyright: "Maxwell Jensen"
 timezone: "Europe/Warsaw"
 
 publishDir: "docs"
+enableGitInfo: true
 build:
   cleanDestinationDir:
     enable: true
@@ -115,6 +116,10 @@ languages:
           name: "Biblioteka"
           pageRef: "/library"
           weight: 40
+        - identifier: typewriters
+          name: "Maszyny do pisania"
+          pageRef: "/maszyny-do-pisania"
+          weight: 45
         - identifier: search
           name: "Szukaj"
           pageRef: "/search"
@@ -144,6 +149,10 @@ languages:
           name: "Library"
           pageRef: "/library"
           weight: 40
+        - identifier: typewriters
+          name: "Typewriters"
+          pageRef: "/maszyny-do-pisania"
+          weight: 45
         - identifier: search
           name: "Search"
           pageRef: "/search"

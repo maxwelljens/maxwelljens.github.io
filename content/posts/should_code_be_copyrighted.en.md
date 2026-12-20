@@ -3,7 +3,7 @@ title: "Should Code be Copyrighted?"
 description: "An exploration of whether copyright law, designed for creative works, should apply to something as functional and mathematical as source code."
 tags: ["software", "technology", "politics"]
 cover:
-  image: /should_software_be_copyrighted/card.jpg
+  image: /images/posts/should_software_be_copyrighted/card.jpg
 date: 2026-05-14
 ---
 
@@ -202,7 +202,7 @@ Convention](https://en.wikipedia.org/wiki/Berne_Convention) (1880s) imagined
 copyright [lasting more than 100
 years](https://www.lesswrong.com/posts/z766eMZavaTuCqGqL/when-should-copyright-get-shorter), let alone be transferable.
 
-{{< figure src="/should_software_be_copyrighted/copyright_graph.png" attr="Copyright length extensions over the years in the United States." >}}
+{{< figure src="/images/posts/should_software_be_copyrighted/copyright_graph.png" attr="Copyright length extensions over the years in the United States." >}}
 
 ### Why Don't You Move to Russia?
 

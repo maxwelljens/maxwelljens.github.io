@@ -2,67 +2,67 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Posts · Maxwell Jensen</title>
-    <link>https://maxwelljensen.eu/en/posts/</link>
+    <link>http://localhost:1313/en/posts/</link>
     <description>Essays, guides, and stories.</description>
     <generator>Hugo</generator>
     <language>en-GB</language>
     <copyright>Maxwell Jensen</copyright>
     <lastBuildDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</lastBuildDate>
-    <atom:link href="https://maxwelljensen.eu/en/posts/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="http://localhost:1313/en/posts/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>Introduction to the East for Western Friends</title>
-      <link>https://maxwelljensen.eu/en/posts/ua_intro/</link>
+      <link>http://localhost:1313/en/posts/ua_intro/</link>
       <pubDate>Wed, 15 Jul 2026 09:20:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/ua_intro/</guid>
+      <guid>http://localhost:1313/en/posts/ua_intro/</guid>
       <description>In light of recent events that led to a serious divide between Poland and Ukraine, it is essential to understand cursory history of the region.</description>
     </item>
     <item>
       <title>Should Code be Copyrighted?</title>
-      <link>https://maxwelljensen.eu/en/posts/should_code_be_copyrighted/</link>
+      <link>http://localhost:1313/en/posts/should_code_be_copyrighted/</link>
       <pubDate>Thu, 14 May 2026 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/should_code_be_copyrighted/</guid>
+      <guid>http://localhost:1313/en/posts/should_code_be_copyrighted/</guid>
       <description>An exploration of whether copyright law, designed for creative works, should apply to something as functional and mathematical as source code.</description>
     </item>
     <item>
       <title>Atlas Turns</title>
-      <link>https://maxwelljensen.eu/en/posts/atlas_turns/</link>
+      <link>http://localhost:1313/en/posts/atlas_turns/</link>
       <pubDate>Fri, 24 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/atlas_turns/</guid>
+      <guid>http://localhost:1313/en/posts/atlas_turns/</guid>
       <description>A short story detailing the dramatic encounter between Pontius Pilatus and Jesus Christ.</description>
     </item>
     <item>
       <title>&#34;I Died Yesterday&#34;</title>
-      <link>https://maxwelljensen.eu/en/posts/i_died_yesterday/</link>
+      <link>http://localhost:1313/en/posts/i_died_yesterday/</link>
       <pubDate>Sun, 05 Apr 2026 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/i_died_yesterday/</guid>
+      <guid>http://localhost:1313/en/posts/i_died_yesterday/</guid>
       <description>A short story detailing the relationship between an Eastern Orthodox layman and his priest, culminating in something beyond this world.</description>
     </item>
     <item>
       <title>Age of Weimarica</title>
-      <link>https://maxwelljensen.eu/en/posts/age_of_weimarica/</link>
+      <link>http://localhost:1313/en/posts/age_of_weimarica/</link>
       <pubDate>Sat, 13 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/age_of_weimarica/</guid>
+      <guid>http://localhost:1313/en/posts/age_of_weimarica/</guid>
       <description>With the assassination of Charlie Kirk, I sensed the start of a great evil to come.</description>
     </item>
     <item>
       <title>Prison vs. Public Education</title>
-      <link>https://maxwelljensen.eu/en/posts/public_education_prison/</link>
+      <link>http://localhost:1313/en/posts/public_education_prison/</link>
       <pubDate>Thu, 04 Sep 2025 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/public_education_prison/</guid>
+      <guid>http://localhost:1313/en/posts/public_education_prison/</guid>
       <description>I have heard statements from ex-convicts that prison is a better environment than public school. I agree.</description>
     </item>
     <item>
       <title>Norway vs. EU: Shooting Itself in the Foot?</title>
-      <link>https://maxwelljensen.eu/en/posts/norway_vs_eu/</link>
+      <link>http://localhost:1313/en/posts/norway_vs_eu/</link>
       <pubDate>Mon, 28 Jul 2025 00:00:00 &#43;0200</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/norway_vs_eu/</guid>
+      <guid>http://localhost:1313/en/posts/norway_vs_eu/</guid>
       <description>Does Norway staying out of the EU ultimately fail to achieve Norway&#39;s self-stated goal of &#39;independence&#39; and &#39;liberty?&#39; I think so. Here&#39;s why.</description>
     </item>
     <item>
       <title>Licensing for Beginners</title>
-      <link>https://maxwelljensen.eu/en/posts/licensing_for_beginners/</link>
+      <link>http://localhost:1313/en/posts/licensing_for_beginners/</link>
       <pubDate>Tue, 22 Mar 2022 00:00:00 &#43;0100</pubDate>
-      <guid>https://maxwelljensen.eu/en/posts/licensing_for_beginners/</guid>
+      <guid>http://localhost:1313/en/posts/licensing_for_beginners/</guid>
       <description>Here&#39;s how to correctly licence your software, and what licensing means to begin with.</description>
     </item>
   </channel>

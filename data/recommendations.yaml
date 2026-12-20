@@ -1,6 +1,6 @@
 - name: "Janrik Oberholzer"
   title: "Line Manager & Teacher for Network and IT Security programme at Noroff"
-  image: "/images/janrik_portrait.jpg"
+  image: "/images/cv/janrik_portrait.jpg"
   url: "https://www.linkedin.com/in/janrik/"
   quote: |-
     I've had the pleasure of working alongside Maxwell Jensen at Noroff Education,
@@ -26,7 +26,7 @@
     organization would be lucky to have him.
 - name: "Marco Høyvang"
   title: "Student at Network and IT Security programme at Noroff"
-  image: "/images/marco_portrait.jpg"
+  image: "/images/cv/marco_portrait.jpg"
   url: "https://www.linkedin.com/in/marco-h%C3%B8yvang/"
   quote: |-
     I started studying Network and System Administration through Noroff in January

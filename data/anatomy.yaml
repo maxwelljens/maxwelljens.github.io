@@ -1,0 +1,85 @@
+# Interactive anatomy diagram on /maszyny-do-pisania/ and /en/typewriters/.
+#
+# x / y        pin centre as a percentage of the drawing (0–100; 0,0 = top-left)
+# label_x / y  optional label position in percent (default: just above the pin)
+# anchor       optional label text anchor: start | middle | end (default: middle)
+# name / note  a plain string (used in both languages) or a map with pl / en
+#
+# Positions follow the numbered callouts (rys. 1) in the Erika Mod. 40 manual.
+parts:
+  - x: 91.1
+    y: 10.8
+    label_x: 88
+    label_y: 11.2
+    anchor: end
+    name:
+      pl: "Zwalniacz wózka"
+      en: "Carriage release"
+    note:
+      pl: "Dźwignia zwalniająca wózek, pozwala przesunąć go ręką."
+      en: "Lever that frees the carriage so it can be moved by hand."
+  - x: 91.1
+    y: 19.1
+    label_x: 88
+    label_y: 19.5
+    anchor: end
+    name:
+      pl: "Zwalniacz papieru"
+      en: "Paper release"
+    note:
+      pl: "Dźwignia zwalniająca papier, by wyrównać arkusz przed pisaniem."
+      en: "Lever that releases the paper so the sheet can be straightened."
+  - x: 16.4
+    y: 19.9
+    name:
+      pl: "Wierszak"
+      en: "Line spacing lever"
+    note:
+      pl: "Dźwignia ustawiająca odstęp między wierszami."
+      en: "Lever that sets the line spacing."
+  - x: 52.8
+    y: 94.8
+    name:
+      pl: "Odstępnik"
+      en: "Space bar"
+    note:
+      pl: "Klawisz przesuwający wózek o jedną spację; służy też do korekty opuszczonych liter."
+      en: "Advances the carriage one space; also used to correct missing letters."
+  - x: 4.1
+    y: 47.6
+    anchor: start
+    name:
+      pl: "Wierszownica/powrotnik"
+      en: "Carriage return lever"
+    note:
+      pl: "Dźwignia wracająca wózek na początek wiersza i podająca nową linię."
+      en: "Lever that returns the carriage to the start of a new line."
+  - x: 25.2
+    y: 3.9
+    label_x: 31
+    label_y: 8.5
+    anchor: start
+    name:
+      pl: "Lewy nastawiacz marginesu"
+      en: "Left margin stop"
+    note:
+      pl: "Ustawia lewy margines, zatrzymując wózek w wyznaczonym miejscu."
+      en: "Sets the left margin by stopping the carriage at the chosen point."
+  - x: 84.9
+    y: 5.4
+    label_y: 12.5
+    anchor: end
+    name:
+      pl: "Prawy nastawiacz marginesu"
+      en: "Right margin stop"
+    note:
+      pl: "Ustawia prawy margines i wyzwala dzwonek przed końcem wiersza."
+      en: "Sets the right margin and triggers the bell before the line ends."
+  - x: 26.4
+    y: 13.2
+    name:
+      pl: "Prowadnica papieru"
+      en: "Paper guide"
+    note:
+      pl: "Przesuwna prowadnica na szynie, po której wyrównuje się brzeg arkusza."
+      en: "Sliding guide on the rail that aligns the edge of the sheet."

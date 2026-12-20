@@ -3,7 +3,7 @@ title: "„Umarłem wczoraj”"
 description: "Opowiadanie o relacji prawosławnego laika i jego spowiednika, której kulminacją jest doświadczenie nie z tego świata."
 tags: ["twórczość", "chrześcijaństwo"]
 cover:
- image: /i_died_yesterday/card.jpg
+ image: /images/posts/i_died_yesterday/card.jpg
 date: 2026-04-05
 aliases:
   - "/pl/posts/i_died_yesterday/"

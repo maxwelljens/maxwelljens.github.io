@@ -3,7 +3,7 @@ title: "Norwegia kontra UE: strzał we własną stopę?"
 description: "Czy pozostanie Norwegii poza UE ostatecznie kłóci się z jej własnym celem – »niezależnością« i »wolnością«? Moim zdaniem tak. Oto dlaczego."
 tags: ["ekonomia", "polityka", "norwegia", "unia europejska"]
 cover:
-  image: /norway_vs_eu/card.jpg
+  image: /images/posts/norway_vs_eu/card.jpg
 date: 2025-07-28
 
 ---
@@ -47,7 +47,7 @@ ten lęk zrozumieć – nawet jeśli uważam, że był skierowany w niewłaściw
 stronę. Z mojego doświadczenia wynika, że z Brukselą czy bez niej, rząd i tak
 zawsze postawi na swoim.
 
-{{< figure src="/norway_vs_eu/1994_referendums.png" caption="Wyniki referendów akcesyjnych do Unii Europejskiej z 1994 roku w Norwegii i Szwecji. Dane na podstawie Norweskiego Urzędu Statystycznego." >}}
+{{< figure src="/images/posts/norway_vs_eu/1994_referendums.png" caption="Wyniki referendów akcesyjnych do Unii Europejskiej z 1994 roku w Norwegii i Szwecji. Dane na podstawie Norweskiego Urzędu Statystycznego." >}}
 
 Te motywacje wyborców mniej więcej pokrywają się z tym, co znam z własnych
 obserwacji Norwegów – jako ktoś, kto spędził tam całe dotychczasowe
@@ -107,7 +107,7 @@ Brukseli, trzeba zadać sobie pytanie, czy ten kompromis był tego wart. Czy
 Norwegia naprawdę obroniła swoją niezależność i wolność, czy jedynie zamieniła
 miejsce przy stole na taboret na korytarzu?
 
-![„Stańczyk” Jana Matejki](/norway_vs_eu/stanczyk.jpg)
+![„Stańczyk” Jana Matejki](/images/posts/norway_vs_eu/stanczyk.jpg)
 
 Oczywiście krytycy takiego spojrzenia mają swoje trafne kontrargumenty.
 Wskazują, że ta jedna czwarta unijnych przepisów, których Norwegia *nie*
@@ -147,7 +147,7 @@ praworządność](https://www.euractiv.com/section/politics/news/hungarys-orban-
 Jego ultimatum dobitnie pokazało gotowość do użycia zasady jednomyślności jako
 karty przetargowej.
 
-{{< figure src="/norway_vs_eu/orban_putin.webp" caption="Viktor Orbán (po lewej) podczas spotkania z Władimirem Putinem (po prawej). Źródło: [BBC News](https://www.bbc.com/news/articles/cml29r8d2zxo)" >}}
+{{< figure src="/images/posts/norway_vs_eu/orban_putin.webp" caption="Viktor Orbán (po lewej) podczas spotkania z Władimirem Putinem (po prawej). Źródło: [BBC News](https://www.bbc.com/news/articles/cml29r8d2zxo)" >}}
 ![]()
 
 Norwegia natomiast nie ma żadnej takiej dźwigni. Kiedy UE formułuje wspólną
@@ -171,7 +171,7 @@ mieli większych szans. Niewiele dało się zrobić, by zapobiec upadkowi Galii,
 ale była jedna rzecz, która z całą pewnością powstrzymałaby wszelkie ambicje
 Cezara – i była ona bardzo prosta: przyłączenie się do Republiki Rzymskiej.
 
-![„Wercyngetoryks rzuca broń u stóp Juliusza Cezara” pędzla Lionela Royera](/norway_vs_eu/caesar.jpg)
+![„Wercyngetoryks rzuca broń u stóp Juliusza Cezara” pędzla Lionela Royera](/images/posts/norway_vs_eu/caesar.jpg)
 
 Na szczęście UE nie jest nawet w ułamku tak przerażająca jak Juliusz Cezar i
 jego legiony, ale w sytuacji Norwegii działa ta sama zasada. Nie chodzi rzecz
