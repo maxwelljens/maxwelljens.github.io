@@ -21,7 +21,7 @@
 #         url: "https://lubimyczytac.pl/ksiazka/..."
 #       - label: "Recenzja"
 #         url: "/posts/tytul/"
-updated: "2026-12-19"   # date of the last change to the library
+updated: "2026-12-20"   # date of the last change to the library
 books:
   - title: "Epistemologia ogólna, czyli krytyka poznania"
     author: "Roger Verneaux"
@@ -121,4 +121,133 @@ books:
     publisher: "Studio Emka"
     year: 2018
     pages: 192
+    pagesRead: 0
+  - title: "Obóz swiętych"
+    author: "Jean Raspail"
+    description:
+      pl: "Opublikowany po raz pierwszy w 1973 roku „Obóz Świętych” należy do najgłośniejszych i najczęściej dyskutowanych powieści politycznych XX wieku. Dla jednych pozostaje literacką prowokacją, dla innych proroczą diagnozą kryzysu Zachodu. Sam Raspail, wracając do swojej książki po niemal czterdziestu latach, pisał: „Teraźniejszość zawiera przyszłość i już dziś ją zapowiada”."
+      en: "First published in 1973, *The Camp of the Saints* stands as one of the most notorious and widely discussed political novels of the 20th century. To some, it remains a literary provocation; to others, a prophetic diagnosis of the crisis of the West. Reflecting on his book nearly forty years later, Raspail himself wrote: 'The present contains the future and already foreshadows it today.'"
+    cover: /images/library/oboz_swietych.jpg
+    isbn: "978-83-68942-00-2"
+    publisher: "Dębogóra"
+    year: 2026
+    pages: 544
+    pagesRead: 170
+  - title: "Cesarz"
+    author: "Ryszard Kapuściński"
+    description:
+      pl: "Wciągająca podróż w głąb mechanizmów władzy autorytarnej – to właśnie oferuje „Cesarz” Ryszarda Kapuścińskiego, dzieło, które na trwałe wpisało się w kanon światowego reportażu. Jeśli szukasz książki, która nie tylko opowiada historię, ale zmusza do głębokiej refleksji nad naturą rządzenia, ludzką psychiką i moralnością, to ta pozycja jest dla Ciebie."
+      en: "An immersive journey into the inner workings of authoritarian power—that is what Ryszard Kapuściński’s *The Emperor* offers; a work that has firmly established itself in the canon of world reportage. If you are looking for a book that does more than just tell a story—one that compels deep reflection on the nature of governance, the human psyche, and morality—then this is the book for you."
+    cover: /images/library/cesarz.jpg
+    isbn: "83-07-02823-X"
+    publisher: "Czytelnik"
+    year: 2025
+    pages: 172
+    pagesRead: 0
+  - title: "Imperium"
+    author: "Ryszard Kapuściński"
+    description:
+      pl: "Wyrusz w niezwykłą podróż w głąb jednego z najbardziej enigmatycznych tworów politycznych XX wieku, śledząc świadectwo rozpadającego się Związku Radzieckiego. Książka „Imperium” Ryszarda Kapuścińskiego to mistrzowskie dzieło reportażu, które pozwala nie tylko zrozumieć mechanizmy funkcjonowania imperium euroazjatyckiego, ale przede wszystkim poznać losy ludzi, którzy je tworzyli i przeżywali jego upadek. To opowieść, która zaczyna się osobiście, we wrześniu 1939 roku, kiedy to rodzinny Pińsk Kapuścińskiego został zajęty przez Armię Czerwoną, przynosząc ze sobą terror, głód i brutalność enkawudzistów. To właśnie te wczesne doświadczenia ukształtowały jego reporterską wrażliwość i głębokie pragnienie zrozumienia tej skomplikowanej rzeczywistości."
+      en: "Embark on an extraordinary journey into the heart of one of the most enigmatic political entities of the 20th century, tracing the story of the crumbling Soviet Union. Ryszard Kapuściński's book 'Empire' is a masterful work of reportage that allows us not only to understand the mechanisms of the functioning of the Eurasian empire, but above all to learn about the fate of the people who created it and experienced its fall. The narrative begins on a personal note: in September 1939, when Kapuściński’s hometown of Pinsk was occupied by the Red Army, bringing with it terror, famine, and the brutality of the NKVD. It was these early experiences that shaped his sensibilities as a reporter and fueled his profound desire to understand such a complex reality."
+    cover: /images/library/imperium.jpg
+    isbn: "978-83-07-03101-9"
+    publisher: "Czytelnik"
+    year: 2024
+    pages: 362
+    pagesRead: 30
+  - title: "Zbrodnia i kara"
+    author: "Fiodor Dostojewski"
+    description:
+      pl: "Słynna powieść Fiodora Dostojewskiego opowiada o losach byłego studenta Rodiona Raskolnikowa, który postanawia zamordować i obrabować bogatą lichwiarkę. Za jego decyzją kryją się zarówno trudna sytuacja finansowa, jak i bunt wobec porządku świata."
+      en: "Fyodor Dostoevsky’s famous novel follows the story of a former student, Rodion Raskolnikov, who decides to murder and rob a wealthy pawnbroker. His decision is driven both by his dire financial situation and by a rebellion against the established world order."
+    isbn: "83-7153-029-3"
+    publisher: "Kama"
+    year: 1996
+    pages: 630
+    pagesRead: 35
+  - title: "Dzieci Norwegii, o państwie (nad)opiekuńczym"
+    author: "Maciej Czarnecki"
+    description:
+      pl: "Barnevernet – instytucja siejąca postrach, przed którą imigranci z Europy Wschodniej ostrzegają się na forach internetowych: zabiera dzieci, rozdziela rodziny, posądza rodziców o niestabilność psychiczną, podburza małoletnich do zeznawania przeciwko bliskim."
+      en: "Barnevernet – an institution that strikes fear, and against which immigrants from Eastern Europe warn one another on online forums: it takes children away, tears families apart, accuses parents of mental instability, and incites minors to testify against their own loved ones."
+    cover: /images/library/dzieci_norwegii.jpg
+    isbn: "978-83-8049-373-5"
+    publisher: "Czarne"
+    year: 2016
+    pages: 240
+    pagesRead: 93
+  - title: "Pseudo-Platon"
+    author: "Leopold Regner, inni"
+    description:
+      pl: "W tym drugim tomie przekładów wątpliwych i nieautentycznych tekstów starożytnego greckiego filozofa Platona (ok. 427 – ok. 347 p.n.e.) i w pierwszej części pt. Alkibiades I i inne pisma (Wydawnictwo Aletheia, Warszawa 2021) Leopold Regner (1912–1997) przetłumaczył w zasadzie całego „Pseudo-Platona”, tzn. siedem głównych tekstów z dziewięciu tetralogii Trazyllosa. Z 35 tekstów tam wymienionych 10 uchodzi dziś za wątpliwe lub nieautentyczne. Regner pominął najmniej wątpliwe, Hippiasza Większego i Hippiasza Mniejszego oraz Epinomis, jakby dodatkową (XIII) księgę Praw."
+      en: "In this second volume of translations—comprising works of questionable or spurious authorship attributed to the ancient Greek philosopher Plato (c. 427–c. 347 BC)—and in the preceding volume, titled *Alcibiades I and Other Writings* (Aletheia Publishing, Warsaw 2021), Leopold Regner (1912–1997) has translated essentially the entire 'Pseudo-Plato' corpus—that is, seven of the major texts found within the nine tetralogies established by Thrasyllus. Of the 35 texts listed therein, 10 are considered today to be of questionable or spurious authenticity. Regner omitted those least in doubt—*Hippias Major*, *Hippias Minor*, and the *Epinomis* (which functions as a kind of additional, thirteenth book of the *Laws*)."
+    cover: /images/library/pseudo_platon.jpg
+    isbn: "83-01-05484-0"
+    publisher: "Państwowe Wydawnictwo Naukowe"
+    year: 1985
+    pages: 148
+    pagesRead: 0
+  - title: "Zachęta do filozofii, fizyka"
+    author: "Arystoteles"
+    description:
+      pl: "Fizyka, słynne i kontrowersyjne dzieło Arystotelesa, pozwala poznać wyobrażenie starożytnych o świecie natury. Przedmiotem fizyki jest wszystko, co wiąże się z ciałem, powstawaniem, ruchem i zmianą, co składa się na kipiące bogactwo świata naturalnego, jakby domagając się uporządkowania w perypatetyckich ogrodach. Wywody i opisy są wyrazem fascynacji złożonością natury i jej tworów, szczególnie zjawiska ruchu. Zdają też sprawę z naszego doświadczenia natury, ze sposobu, w jaki przedstawia się ona naszemu zdrowemu rozsądkowi."
+      en: "*Physics*, a famous and controversial work by Aristotle, offers insight into how the ancients conceived of the natural world. The subject of physics is everything that is related to the body, generation, movement and change, which constitutes the seething richness of the natural world, as if demanding order in the Peripatetic gardens. The arguments and descriptions presented reflect a fascination with the complexity of nature and its creations, especially the phenomenon of motion. They also account for our own experience of nature—the way it manifests itself to our common sense."
+    cover: /images/library/arystoteles.jpg
+    isbn: "978-83-01-16198-9"
+    publisher: "Państwowe Wydawnictwo Naukowe"
+    year: 2010
+    pages: 355
+    pagesRead: 0
+  - title: "Pożegnanie z Afryką"
+    author: "Karen Blixen"
+    description:
+      pl: "Autobiograficzna książka Karen Blixen wraca do czasu spędzonego na farmie w Kenii. Autorka opisuje codzienne życie w Afryce, przygląda się miejscowemu krajobrazowi i kulturze, a własne doświadczenia łączy z refleksją nad przywiązaniem do miejsca, które stało się jej bliskie."
+      en: "In this autobiographical book, Karen Blixen looks back on her time spent on a farm in Kenya. The author describes daily life in Africa, explores the local landscape and culture, and weaves her personal experiences together with reflections on her deep attachment to a place that became so dear to her."
+    cover: /images/library/pozegnanie_z_afryka.jpg
+    isbn: "83-89651-56-4"
+    publisher: "Mediasat Poland"
+    year: 2004
+    pages: 288
+    pagesRead: 0
+  - title: "Historia Polski 1795-1918"
+    author: "Stefan Kieniewicz"
+    description:
+      pl: "Niniejszy wykład dziejów porozbiorowych to jeden z nielicznych trwałych punktów w naszej szybko zmieniającej się współczesności. Zjawisko naprawdę wyjątkowe w czasach, gdy książka staje się przestarzała zanim dotrze do rąk czytelnika lub co gorzej - razi swą skrajną tendencyjnością, będąc drobnym elementem w kolejnych bataliach partii czy aktualnych orientacji politycznych."
+      en: "This account of history following the partitions stands as one of the few enduring reference points in our rapidly changing contemporary world. It is a truly exceptional phenomenon in an era when a book may become obsolete before it even reaches the reader’s hands—or, worse, prove jarringly and blatantly biased, serving merely as a minor instrument in the ongoing skirmishes between political parties or competing ideological factions."
+    isbn: "83-01-01204-8"
+    publisher: "Państwowe Wydawnictwo Naukowe"
+    year: 1983
+    pages: 616
+    pagesRead: 0
+  - title: "Zarys historii filozofii"
+    author: "Jan Legowicz"
+    description:
+      pl: "Zarys historii filozofii powstał z dwóch głównych powodów. Po pierwsze, z potrzeby podsumowania pracy badawczej i dydaktycznej oraz ukazania dziejowego konfliktu między spekulatywną filozofią idealistyczną a naukowym materializmem, opartym na obiektywnych prawach rzeczywistości. Po drugie, w odpowiedzi na zapotrzebowanie na zwięzłą i systematyczną syntezę dziejów myśli filozoficznej, która ułatwi zrozumienie jej rozwoju i pomoże czytelnikowi ukształtować własny światopogląd."
+      en: "This outline of the history of philosophy was created for two main reasons. First, it stems from the need to summarize research and teaching work, and to highlight the historical conflict between speculative, idealistic philosophy and scientific materialism—a materialism grounded in the objective laws of reality. Second, it addresses the demand for a concise and systematic synthesis of the history of philosophical thought, designed to facilitate an understanding of its development and assist the reader in shaping their own worldview."
+    cover: /images/library/zarys_historii_filozofii.jpg
+    isbn: "83-21-40168-6"
+    publisher: "Wiedza Powszechna"
+    year: 1964
+    pages: 633
+    pagesRead: 0
+  - title: "Stara Afryka na nowo odkryta"
+    author: "Basil Davidson"
+    description:
+      pl: "Książka poświęcona historii Afryki. Autor ukazuje, że Czarny Ląd miał bogatą historię przed przybyciem Europejczyków. Przedstawia różnorodność kultur afrykańskich, wielkie miasta i potężne cywilizacje. Książka jest ważna, ponieważ pokazuje całość dotychczasowych osiągnięć w badaniach nad historią Afryki"
+      en: "A book dedicated to the history of Africa. The author demonstrates that the 'Dark Continent' possessed a rich history long before the arrival of Europeans. He presents the diversity of African cultures, great cities, and powerful civilizations. This book is significant because it provides a comprehensive overview of the achievements made thus far in the study of African history."
+    cover: /images/library/stara_afryka.jpg
+    publisher: "Państwowy Instytut Wydawniczy"
+    year: 1961
+    pages: 864
+    pagesRead: 0
+  - title: "Rosja i narody, ósmy kontynent"
+    author: "Wojciech Zajączkowski"
+    description:
+      pl: "Dla każdego, kto pragnie zrozumieć Rosję minioną i współczesną, Rosja i narody Wojciecha Zajączkowskiego – historyka, dyplomaty, wieloletniego ambasadora w Rosji – jest pozycją obowiązkową. Zajączkowski pokazuje historię powstawania imperium rosyjskiego jako proces zawłaszczania i integrowania sąsiednich narodów. Z punktu widzenia Moskwy jest to proces dla tych krain i narodów wręcz zbawienny."
+      en: "For anyone who wants to understand Russia past and present, Russia and Nations by Wojciech Zajączkowski – historian, diplomat, and long-time ambassador to Russia – is a must-read. Zajączkowski presents the history of the Russian Empire’s formation as a process of appropriating and integrating neighboring nations. From Moscow’s perspective, this process is viewed as nothing short of a godsend for those lands and peoples."
+    isbn: "978-83-61297-60-4"
+    cover: /images/library/rosja_i_narody.jpg
+    publisher: "MG"
+    year: 2019
+    pages: 254
     pagesRead: 0
